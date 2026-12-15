@@ -292,12 +292,12 @@
           h("span", { class: "etiquette", text: t(c.titre || "") }), h("p", { html: avecTrous(c.phrase) }), boutonCopier(t(c.phrase), "Copier")));
         dis.append(grille);
       }
-      for (const p of phrases) {
-        dis.append(h("div", { class: "phrase" },
+      phrases.forEach((p, i) => {
+        dis.append(h("div", { class: "phrase", id: i ? null : "phrases" },
           h("p", { class: "phrase-texte", html: avecTrous(p) }),
           h("div", { class: "phrase-pied" }, boutonCopier(t(p)),
             /\[[^\]]+\]/.test(p) ? h("p", { class: "note-trous", text: "Remplace les mots en couleur par les tiens." }) : null)));
-      }
+      });
       page.append(dis);
     }
     if (b.a_toi && !b.mission) page.append(h("p", { class: "a-toi" }, icone("main"), h("span", {}, h("b", { text: t("À toi : ") }), t(b.a_toi))));
