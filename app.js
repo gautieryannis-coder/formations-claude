@@ -282,7 +282,8 @@
         h("h2", { class: "titre dis-titre", id: "titre-dis", text: t("Dis-moi ça :") }));
       if (demande) dis.append(blocDemande(demande));
       if (cartes.length) {
-        dis.append(h("p", { class: "dis-sous", text: "Choisis la carte de ce qui change. Copie-la, remplace les mots en couleur par les tiens, puis envoie." }));
+        if (b.cartes_titre) dis.append(h("h3", { class: "titre cartes-titre", text: t(b.cartes_titre) }));
+        dis.append(h("p", { class: "dis-sous", text: b.cartes_intro ? t(b.cartes_intro) : "Choisis la carte de ce qui change. Copie-la, remplace les mots en couleur par les tiens, puis envoie." }));
         const grille = h("div", { class: "cartes" });
         for (const c of cartes) grille.append(h("div", { class: "carte" },
           h("span", { class: "etiquette", text: t(c.titre || "") }), h("p", { html: avecTrous(c.phrase) }), boutonCopier(t(c.phrase), "Copier")));

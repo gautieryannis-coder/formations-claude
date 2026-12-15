@@ -322,3 +322,5 @@ body.en-lecture .suite { transform: translateY(115%); opacity: 0; pointer-events
 .demande-bascule:hover { border-color: var(--ocre); }
 .demande + .phrase { margin-top: 14px; }
 @media (min-width: 760px) { .demande .phrase-pied { grid-template-columns: auto auto; justify-content: start; } }
+
+.cartes-titre { font-size: clamp(1.5rem, 4vw, 2.1rem); margin: 44px 0 6px; }
