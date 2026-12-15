@@ -11,10 +11,10 @@
     {
      "titre": "Regarde ce que je vais faire pour toi",
      "phrase": "Ce n'est pas toi qui vas faire ton site, c'est moi. Regarde comment.",
-     "video": "",
-     "affiche": "",
-     "soustitres": "",
-     "duree": 0,
+     "video": "SITE-B1-Regarde-ce-que-je-vais-faire-pour-toi.mp4",
+     "affiche": "SITE-B1-Regarde-ce-que-je-vais-faire-pour-toi.jpg",
+     "soustitres": "SITE-B1-Regarde-ce-que-je-vais-faire-pour-toi.srt",
+     "duree": 105,
      "dis_moi": [
       "Bonjour Claude. Je veux créer mon site et je débute. Explique-moi en trois phrases ce que tu vas faire pour moi."
      ],
