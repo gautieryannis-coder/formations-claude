@@ -1,0 +1,197 @@
+1
+00:00:01,600 --> 00:00:02,810
+Ton site est en ligne.
+
+2
+00:00:02,880 --> 00:00:05,520
+Maintenant, il va vivre :
+un prix qui change,
+
+3
+00:00:05,560 --> 00:00:07,610
+une nouvelle photo, une page à ajouter.
+
+4
+00:00:07,760 --> 00:00:09,610
+Tu me le demandes, et je m'en occupe.
+
+5
+00:00:09,680 --> 00:00:11,960
+Une chose à savoir :
+je travaille sur ton site
+
+6
+00:00:12,000 --> 00:00:13,800
+quand tu me le demandes, pas tout seul.
+
+7
+00:00:13,840 --> 00:00:17,130
+Pour me retrouver, même dans six mois,
+ouvre l'application Claude.
+
+8
+00:00:17,200 --> 00:00:18,570
+Clique sur « Code ».
+
+9
+00:00:18,720 --> 00:00:20,570
+Choisis ton dossier « Documents ».
+
+10
+00:00:20,747 --> 00:00:22,650
+Puis écris : « On reprend mon site. »
+
+11
+00:00:22,720 --> 00:00:25,930
+Je relis mes notes, rangées
+dans ton dossier, et je sais où on en est.
+
+12
+00:00:26,080 --> 00:00:28,970
+Ensuite, écris-moi avec tes mots
+ce que tu veux changer.
+
+13
+00:00:29,040 --> 00:00:32,410
+Par exemple : « Change le prix
+de mon cours : 45 euros. »
+
+14
+00:00:32,560 --> 00:00:35,210
+Je change le prix sur ton site,
+et je te montre la page.
+
+15
+00:00:35,280 --> 00:00:37,800
+Le changement part en ligne
+seulement quand tu dis oui.
+
+16
+00:00:37,840 --> 00:00:39,050
+Le changement ne te plaît pas ?
+
+17
+00:00:39,200 --> 00:00:41,130
+Je garde les anciennes versions
+de ton site.
+
+18
+00:00:41,280 --> 00:00:43,210
+Écris : « Remets la version d'avant. »
+
+19
+00:00:43,360 --> 00:00:45,210
+Je la remets, et je te la montre.
+
+20
+00:00:45,280 --> 00:00:48,330
+Une fois par mois, demande-moi
+la visite d'entretien de ton site.
+
+21
+00:00:48,480 --> 00:00:50,170
+C'est comme le contrôle de ta voiture.
+
+22
+00:00:50,240 --> 00:00:51,530
+Je vérifie chaque lien.
+
+23
+00:00:51,680 --> 00:00:53,370
+J'essaie ton formulaire de contact.
+
+24
+00:00:53,440 --> 00:00:56,090
+Je regarde ton site
+comme il s'affiche sur un téléphone.
+
+25
+00:00:56,240 --> 00:01:00,010
+Je cherche ce qui a vieilli :
+une date passée, une offre terminée.
+
+26
+00:01:00,080 --> 00:01:01,530
+Puis je te dis ce que j'ai trouvé.
+
+27
+00:01:01,600 --> 00:01:04,730
+Quelque chose ne marche plus
+sur ton site ? Décris-moi ce que tu vois.
+
+28
+00:01:04,880 --> 00:01:07,770
+Je cherche la cause,
+je répare, et je vérifie.
+
+29
+00:01:07,840 --> 00:01:09,370
+Tu veux apparaître sur Google ?
+
+30
+00:01:09,600 --> 00:01:12,200
+Sur chaque page de ton site,
+je soigne déjà le titre
+
+31
+00:01:12,240 --> 00:01:14,490
+et le petit résumé
+que Google peut afficher.
+
+32
+00:01:14,560 --> 00:01:16,440
+Ensuite, Google met de quelques jours
+
+33
+00:01:16,480 --> 00:01:18,890
+à quelques semaines
+pour commencer à montrer ton site.
+
+34
+00:01:18,960 --> 00:01:21,210
+Garde aussi une copie
+de sauvegarde de ton site,
+
+35
+00:01:21,280 --> 00:01:23,050
+sur une clé USB par exemple.
+
+36
+00:01:23,120 --> 00:01:26,090
+Branche ta clé, et écris :
+« Fais une copie sur ma clé. »
+
+37
+00:01:26,293 --> 00:01:27,770
+Deux choses restent à ta charge.
+
+38
+00:01:27,920 --> 00:01:30,570
+D'abord, IONOS prélève
+tout seul ton hébergement,
+
+39
+00:01:30,640 --> 00:01:33,130
+chaque mois, et ton nom de domaine,
+chaque année.
+
+40
+00:01:33,320 --> 00:01:35,370
+Ensuite, pour que je travaille
+sur ton site,
+
+41
+00:01:35,440 --> 00:01:38,880
+il te faut l'abonnement Claude Pro,
+20 dollars par mois hors taxes.
+
+42
+00:01:38,920 --> 00:01:42,170
+Tu peux l'arrêter entre deux changements :
+ton site reste en ligne.
+
+43
+00:01:42,240 --> 00:01:44,170
+Les phrases à copier
+sont sous cette vidéo.
+
