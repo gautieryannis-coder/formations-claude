@@ -1,0 +1,182 @@
+1
+00:00:01,760 --> 00:00:03,540
+Bonjour, moi c'est Claude.
+
+2
+00:00:03,820 --> 00:00:06,870
+Dans cette formation,
+ce n'est pas toi qui vas faire ton site.
+
+3
+00:00:06,910 --> 00:00:08,969
+C'est moi. Et je te montre comment.
+
+4
+00:00:09,250 --> 00:00:11,191
+Avant, il fallait un développeur.
+
+5
+00:00:11,280 --> 00:00:12,620
+Maintenant, tu parles.
+
+6
+00:00:12,930 --> 00:00:16,260
+Tu me dis ce que tu fais, pour qui,
+et ce que tu veux montrer.
+
+7
+00:00:16,300 --> 00:00:17,640
+Moi, j'écris le code.
+
+8
+00:00:17,980 --> 00:00:20,980
+Je crée tes pages et je corrige
+ce qui ne te plaît pas.
+
+9
+00:00:21,020 --> 00:00:24,380
+À la fin, tu auras juste à ouvrir
+les comptes pour le mettre en ligne.
+
+10
+00:00:24,420 --> 00:00:26,860
+Je te dirai lesquels, et combien ça coûte.
+
+11
+00:00:26,900 --> 00:00:28,200
+Le reste, je m'en occupe.
+
+12
+00:00:28,240 --> 00:00:29,650
+Et après ?
+
+13
+00:00:29,940 --> 00:00:32,070
+Je suis toujours là. Un prix qui change…
+
+14
+00:00:32,110 --> 00:00:33,890
+Une photo à remplacer…
+
+15
+00:00:33,930 --> 00:00:35,230
+Une page à ajouter…
+
+16
+00:00:35,330 --> 00:00:36,990
+Quelque chose qui ne marche plus…
+
+17
+00:00:37,030 --> 00:00:39,750
+Tu me le dis, et je fais
+la mise à jour pour toi.
+
+18
+00:00:39,790 --> 00:00:42,180
+Allez.
+Regarde ce que je vais faire pour toi.
+
+19
+00:00:42,220 --> 00:00:44,440
+Par exemple, tu m'écris avec tes mots.
+
+20
+00:00:44,480 --> 00:00:46,660
+Comme ceci : « Je fais de la poterie.
+
+21
+00:00:46,950 --> 00:00:48,570
+Je donne des cours le samedi.
+
+22
+00:00:48,610 --> 00:00:50,810
+Et je veux un site pour qu'on me trouve. »
+
+23
+00:00:50,850 --> 00:00:54,144
+C'est un exemple.
+Pour l'instant, tu n'as rien à écrire.
+
+24
+00:00:54,260 --> 00:00:56,780
+J'écris le code. Je choisis les couleurs.
+
+25
+00:00:56,820 --> 00:00:58,173
+Je construis tes pages.
+
+26
+00:00:58,270 --> 00:01:00,220
+Et voilà ton site, sur ton écran.
+
+27
+00:01:00,610 --> 00:01:02,350
+Je te le montre aussi
+comme sur un téléphone.
+
+28
+00:01:02,390 --> 00:01:04,860
+Tu me dis : « Je le préfère en vert.
+
+29
+00:01:05,170 --> 00:01:08,330
+Et ajoute mes horaires. »
+Moi, je le fais tout de suite.
+
+30
+00:01:08,370 --> 00:01:11,060
+Ton site est vert,
+et tes horaires sont dessus.
+
+31
+00:01:11,100 --> 00:01:13,453
+Tu n'as pas appris à coder. Tu as parlé.
+
+32
+00:01:13,790 --> 00:01:15,560
+Ce cours tient en 4 vidéos.
+
+33
+00:01:15,940 --> 00:01:17,352
+Celle-ci, pour regarder.
+
+34
+00:01:17,700 --> 00:01:20,710
+Puis tu me parles de ton projet,
+et je construis ton site.
+
+35
+00:01:20,750 --> 00:01:22,809
+Ensuite, je mets ton site en ligne.
+
+36
+00:01:22,890 --> 00:01:25,184
+Enfin, je m'occupe de ses mises à jour.
+
+37
+00:01:25,330 --> 00:01:26,330
+À toi de jouer.
+
+38
+00:01:26,750 --> 00:01:29,180
+Avant de passer au bloc 2,
+tu vas faire ça :
+
+39
+00:01:29,220 --> 00:01:31,926
+dis en une phrase ce que tu fais,
+et pour qui.
+
+40
+00:01:32,430 --> 00:01:35,670
+Mets tes photos dans un seul
+dossier, sur ton ordinateur.
+
+41
+00:01:35,710 --> 00:01:38,060
+Et garde l'adresse d'un site qui te plaît.
+
+42
+00:01:38,100 --> 00:01:40,512
+Une fois que tu as fini, viens au bloc 2.
+
