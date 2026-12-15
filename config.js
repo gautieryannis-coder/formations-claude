@@ -7,7 +7,7 @@
                  "https://<compte>.github.io/<depot-des-medias>/" (même origine : les sous-titres se chargent).
    mediasLocal : la même chose quand le portail est ouvert sur l'ordinateur (localhost), pour tester. */
 window.CREA_CONFIG = {
-  version: "20261215g",
+  version: "20261215h",
   medias: "medias/",
   mediasLocal: "medias/"
 };
