@@ -1,0 +1,225 @@
+1
+00:00:01,590 --> 00:00:02,884
+Ton site est en ligne.
+
+2
+00:00:03,100 --> 00:00:05,930
+Maintenant, il va vivre :
+un prix qui change,
+
+3
+00:00:06,000 --> 00:00:08,530
+une nouvelle photo, une page à ajouter.
+
+4
+00:00:09,170 --> 00:00:11,346
+Tu me le demandes, et je m'en occupe.
+
+5
+00:00:11,660 --> 00:00:13,980
+Une chose à savoir :
+je travaille sur ton site
+
+6
+00:00:14,020 --> 00:00:16,314
+quand tu me le demandes, pas tout seul.
+
+7
+00:00:16,690 --> 00:00:20,572
+Pour me retrouver, même dans six mois,
+ouvre l'application Claude.
+
+8
+00:00:20,760 --> 00:00:22,030
+Clique sur « Code ».
+
+9
+00:00:22,600 --> 00:00:24,600
+Choisis ton dossier « Documents ».
+
+10
+00:00:24,890 --> 00:00:27,370
+Puis écris : « On reprend mon site. »
+
+11
+00:00:28,140 --> 00:00:32,258
+Je relis mes notes, rangées
+dans ton dossier, et je sais où on en est.
+
+12
+00:00:32,540 --> 00:00:35,640
+Ensuite, écris-moi avec tes mots
+ce que tu veux changer.
+
+13
+00:00:35,680 --> 00:00:39,250
+Par exemple : « Change le prix
+de mon cours : 45 euros. »
+
+14
+00:00:40,110 --> 00:00:43,400
+Je change le prix sur ton site,
+et je te montre la page.
+
+15
+00:00:43,440 --> 00:00:46,630
+Le changement part en ligne
+seulement quand tu dis oui.
+
+16
+00:00:46,670 --> 00:00:48,180
+Le changement ne te plaît pas ?
+
+17
+00:00:48,220 --> 00:00:50,650
+Je garde les anciennes versions
+de ton site.
+
+18
+00:00:50,690 --> 00:00:52,925
+Écris : « Remets la version d'avant. »
+
+19
+00:00:53,440 --> 00:00:55,381
+Je la remets, et je te la montre.
+
+20
+00:00:56,030 --> 00:00:59,560
+Une fois par mois, demande-moi
+la visite d'entretien de ton site.
+
+21
+00:00:59,600 --> 00:01:01,550
+C'est comme le contrôle de ta voiture.
+
+22
+00:01:01,590 --> 00:01:02,943
+Je vérifie chaque lien.
+
+23
+00:01:03,300 --> 00:01:05,359
+J'essaie ton formulaire de contact.
+
+24
+00:01:05,420 --> 00:01:08,570
+Je regarde ton site
+comme il s'affiche sur un téléphone.
+
+25
+00:01:08,610 --> 00:01:12,910
+Je cherche ce qui a vieilli :
+une date passée, une offre terminée.
+
+26
+00:01:13,360 --> 00:01:15,360
+Puis je te dis ce que j'ai trouvé.
+
+27
+00:01:15,590 --> 00:01:17,830
+Quelque chose ne marche plus
+sur ton site ?
+
+28
+00:01:17,870 --> 00:01:19,399
+Décris-moi ce que tu vois.
+
+29
+00:01:19,510 --> 00:01:22,470
+Je cherche la cause,
+je répare, et je vérifie.
+
+30
+00:01:23,220 --> 00:01:25,044
+Tu veux apparaître sur Google ?
+
+31
+00:01:25,300 --> 00:01:28,000
+Sur chaque page de ton site,
+je soigne déjà le titre
+
+32
+00:01:28,040 --> 00:01:30,628
+et le petit résumé
+que Google peut afficher.
+
+33
+00:01:31,040 --> 00:01:32,860
+Ensuite, Google met de quelques jours
+
+34
+00:01:32,900 --> 00:01:36,076
+à quelques semaines
+pour commencer à montrer ton site.
+
+35
+00:01:36,160 --> 00:01:38,240
+Garde aussi une copie
+de sauvegarde de ton site,
+
+36
+00:01:38,280 --> 00:01:40,150
+sur une clé USB par exemple.
+
+37
+00:01:40,760 --> 00:01:44,310
+Branche ta clé, et écris :
+« Fais une copie sur ma clé. »
+
+38
+00:01:45,040 --> 00:01:46,922
+Deux choses restent à ta charge.
+
+39
+00:01:47,150 --> 00:01:49,880
+D'abord, IONOS prélève
+tout seul ton hébergement,
+
+40
+00:01:49,920 --> 00:01:52,950
+chaque mois, et ton nom de domaine,
+chaque année.
+
+41
+00:01:53,710 --> 00:01:55,700
+Ensuite, pour que je travaille
+sur ton site,
+
+42
+00:01:55,740 --> 00:01:59,681
+il te faut l'abonnement Claude Pro,
+20 dollars par mois hors taxes.
+
+43
+00:02:00,310 --> 00:02:04,251
+Tu peux l'arrêter entre deux changements :
+ton site reste en ligne.
+
+44
+00:02:04,330 --> 00:02:05,270
+À toi de jouer.
+
+45
+00:02:05,310 --> 00:02:09,310
+Pour finir, tu vas faire ça :
+demande-moi un premier changement.
+
+46
+00:02:09,930 --> 00:02:12,459
+Fais une copie de ton site
+sur une clé USB.
+
+47
+00:02:12,880 --> 00:02:15,645
+Envoie l'adresse de ton site
+à trois personnes.
+
+48
+00:02:15,810 --> 00:02:19,281
+Et note la visite d'entretien
+dans ton agenda, chaque mois.
+
+49
+00:02:19,400 --> 00:02:23,400
+Quand c'est fait, bravo : tu as ton site,
+et tu sais le faire vivre.
+

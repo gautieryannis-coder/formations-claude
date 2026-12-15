@@ -1,0 +1,263 @@
+1
+00:00:01,590 --> 00:00:03,000
+Maintenant, on fait ton site.
+
+2
+00:00:03,040 --> 00:00:05,490
+D'abord, trois choses à préparer.
+
+3
+00:00:05,700 --> 00:00:07,288
+Tu les fais une seule fois.
+
+4
+00:00:07,650 --> 00:00:09,650
+Un : l'abonnement Claude Pro.
+
+5
+00:00:10,070 --> 00:00:12,482
+Il coûte 20 dollars par mois, hors taxes.
+
+6
+00:00:12,840 --> 00:00:15,428
+Sans lui, je ne peux pas
+fabriquer ton site.
+
+7
+00:00:15,650 --> 00:00:17,500
+Deux : l'application Claude.
+
+8
+00:00:17,540 --> 00:00:21,080
+Va sur claude.com,
+télécharge-la, installe-la,
+
+9
+00:00:21,120 --> 00:00:22,390
+et connecte-toi.
+
+10
+00:00:23,000 --> 00:00:25,940
+Trois : dans l'application,
+clique sur « Code »,
+
+11
+00:00:25,980 --> 00:00:28,274
+puis choisis ton dossier « Documents ».
+
+12
+00:00:28,570 --> 00:00:29,600
+C'est là que je range ton site.
+
+13
+00:00:29,640 --> 00:00:33,050
+Voilà, tout est prêt.
+On peut parler de ton site.
+
+14
+00:00:33,560 --> 00:00:35,820
+Voici tout ce que je peux faire pour toi.
+
+15
+00:00:35,860 --> 00:00:38,650
+Tes couleurs :
+je te les propose, tu choisis.
+
+16
+00:00:39,130 --> 00:00:40,830
+Ton logo : je le dessine.
+
+17
+00:00:41,330 --> 00:00:43,490
+Une image pour ta page : je la crée.
+
+18
+00:00:43,960 --> 00:00:46,390
+Une petite vidéo animée : je la fabrique.
+
+19
+00:00:46,970 --> 00:00:49,852
+Tes photos : je les range
+dans une belle galerie.
+
+20
+00:00:50,100 --> 00:00:52,700
+Une newsletter,
+pour donner de tes nouvelles.
+
+21
+00:00:52,740 --> 00:00:54,799
+Un formulaire, pour qu'on t'écrive.
+
+22
+00:00:55,190 --> 00:00:57,080
+Tes tarifs. La prise de rendez-vous.
+
+23
+00:00:57,120 --> 00:00:58,500
+Le paiement en ligne.
+
+24
+00:00:58,540 --> 00:01:00,440
+Un plan, pour venir te voir.
+
+25
+00:01:00,480 --> 00:01:04,190
+Et un site responsive,
+c'est-à-dire beau sur téléphone,
+
+26
+00:01:04,240 --> 00:01:06,030
+tablette et ordinateur.
+
+27
+00:01:06,420 --> 00:01:10,302
+Parfois, il faut un outil en plus :
+je te dis lequel, et son prix.
+
+28
+00:01:10,690 --> 00:01:13,866
+Alors, choisis ce que tu veux,
+juste sous cette vidéo.
+
+29
+00:01:14,250 --> 00:01:16,640
+Ton panier se met tout
+seul dans ton message.
+
+30
+00:01:16,680 --> 00:01:20,209
+Copie-le, colle-le dans l'application,
+et appuie sur Entrée.
+
+31
+00:01:20,660 --> 00:01:23,542
+Ensuite, je te pose des questions,
+une à la fois.
+
+32
+00:01:23,830 --> 00:01:24,990
+Quel est ton métier ?
+
+33
+00:01:25,030 --> 00:01:26,324
+Qui sont tes clients ?
+
+34
+00:01:26,410 --> 00:01:29,420
+Et quand quelqu'un arrive sur ton site,
+qu'est-ce qu'il doit faire :
+
+35
+00:01:29,460 --> 00:01:31,410
+t'appeler, t'écrire ou acheter ?
+
+36
+00:01:31,910 --> 00:01:33,450
+Tu me réponds avec tes mots.
+
+37
+00:01:33,490 --> 00:01:36,420
+Si tu ne sais pas, dis-moi :
+« Choisis pour moi. »
+
+38
+00:01:36,460 --> 00:01:38,048
+Je choisis, et on continue.
+
+39
+00:01:38,690 --> 00:01:42,350
+Avec tes réponses, j'écris les textes,
+et je construis les pages.
+
+40
+00:01:42,390 --> 00:01:45,360
+S'il me manque un prix ou un horaire,
+je laisse la place en jaune.
+
+41
+00:01:45,400 --> 00:01:46,610
+Je n'invente rien.
+
+42
+00:01:47,210 --> 00:01:51,420
+Tes photos, je les recadre sur une copie :
+tes originaux ne bougent pas.
+
+43
+00:01:51,460 --> 00:01:53,872
+Pas encore de photos ? Je garde la place.
+
+44
+00:01:54,260 --> 00:01:56,600
+Très vite, tu vois ton site,
+sur l'ordinateur,
+
+45
+00:01:56,640 --> 00:01:58,169
+et comme sur un téléphone.
+
+46
+00:01:58,710 --> 00:02:01,040
+Tu veux changer quelque chose ?
+Dis-le-moi.
+
+47
+00:02:01,080 --> 00:02:04,310
+« Mets du vert. »
+« Enlève cette phrase. » Je corrige.
+
+48
+00:02:04,430 --> 00:02:06,640
+Pour l'instant, ton site
+est dans ton ordinateur,
+
+49
+00:02:06,680 --> 00:02:08,490
+et personne ne peut le voir.
+
+50
+00:02:08,930 --> 00:02:10,636
+Ensuite, je le mets en ligne.
+
+51
+00:02:10,710 --> 00:02:11,710
+À toi de jouer.
+
+52
+00:02:11,900 --> 00:02:14,488
+Avant de passer au bloc 3,
+tu vas faire ça :
+
+53
+00:02:14,650 --> 00:02:17,570
+prends l'abonnement Pro,
+et installe mon application.
+
+54
+00:02:17,610 --> 00:02:18,728
+Remplis ton panier.
+
+55
+00:02:19,020 --> 00:02:21,900
+Copie ton message,
+et colle-le dans l'application.
+
+56
+00:02:21,940 --> 00:02:23,352
+Réponds à mes questions.
+
+57
+00:02:23,400 --> 00:02:25,800
+Puis regarde ton site,
+dis-moi ce qu'il faut changer,
+
+58
+00:02:25,840 --> 00:02:28,605
+et demande-moi :
+« Rends mon site responsive. »
+
+59
+00:02:29,480 --> 00:02:31,892
+Une fois que tu as fini, viens au bloc 3.
+

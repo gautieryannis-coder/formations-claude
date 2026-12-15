@@ -40,10 +40,10 @@
     {
      "titre": "Parle-moi de ton projet, je construis ton site",
      "phrase": "Tu me dis qui tu es, ce que tu fais et pour qui. Je pose les questions, j'écris les textes et je fabrique les pages.",
-     "video": "SITE-B2-Parle-moi-de-ton-projet-v6.mp4",
-     "affiche": "SITE-B2-Parle-moi-de-ton-projet-v6.jpg",
-     "soustitres": "SITE-B2-Parle-moi-de-ton-projet-v6.srt",
-     "duree": 155,
+     "video": "SITE-B2-Parle-moi-de-ton-projet-v7.mp4",
+     "affiche": "SITE-B2-Parle-moi-de-ton-projet-v7.jpg",
+     "soustitres": "SITE-B2-Parle-moi-de-ton-projet-v7.srt",
+     "duree": 154,
      "dis_moi": [
       "Rends mon site responsive : beau et facile à lire sur téléphone, sur tablette et sur ordinateur. Vérifie chaque page sur les trois, corrige, puis montre-moi.",
       "Reviens comme avant."
@@ -318,10 +318,10 @@
     {
      "titre": "La maintenance et les mises à jour, c'est moi aussi",
      "phrase": "Ton site change ? Tu me le dis, je m'en occupe.",
-     "video": "SITE-B4-La-maintenance-c-est-moi-aussi-v6.mp4",
-     "affiche": "SITE-B4-La-maintenance-c-est-moi-aussi-v6.jpg",
-     "soustitres": "SITE-B4-La-maintenance-c-est-moi-aussi-v6.srt",
-     "duree": 140,
+     "video": "SITE-B4-La-maintenance-c-est-moi-aussi-v7.mp4",
+     "affiche": "SITE-B4-La-maintenance-c-est-moi-aussi-v7.jpg",
+     "soustitres": "SITE-B4-La-maintenance-c-est-moi-aussi-v7.srt",
+     "duree": 145,
      "cartes": [
       {
        "titre": "Reprendre",
