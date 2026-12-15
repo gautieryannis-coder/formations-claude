@@ -11,10 +11,10 @@
     {
      "titre": "Regarde ce que je vais faire pour toi",
      "phrase": "Ce n'est pas toi qui vas faire ton site, c'est moi. Regarde comment.",
-     "video": "SITE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v3.mp4",
-     "affiche": "SITE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v3.jpg",
-     "soustitres": "SITE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v3.srt",
-     "duree": 94,
+     "video": "SITE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v5.mp4",
+     "affiche": "SITE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v5.jpg",
+     "soustitres": "SITE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v5.srt",
+     "duree": 100,
      "dis_moi": [],
      "a_toi": "Rien pour l'instant : regarde. Dans la vidéo suivante, tu me parles de ton projet, et je construis ton site.",
      "perdu": "Je ne sais pas par où commencer. Guide-moi, une seule question à la fois.",
@@ -43,7 +43,7 @@
      "video": "SITE-B2-Parle-moi-de-ton-projet-v5.mp4",
      "affiche": "SITE-B2-Parle-moi-de-ton-projet-v5.jpg",
      "soustitres": "SITE-B2-Parle-moi-de-ton-projet-v5.srt",
-     "duree": 143,
+     "duree": 144,
      "dis_moi": [
       "Rends mon site responsive : beau et facile à lire sur téléphone, sur tablette et sur ordinateur. Vérifie chaque page sur les trois, corrige, puis montre-moi.",
       "Reviens comme avant."
@@ -276,10 +276,10 @@
     {
      "titre": "Je mets ton site en ligne",
      "phrase": "Tu ouvres ton compte IONOS et tu paies. Moi, je mets ton site en ligne et je vérifie tout.",
-     "video": "SITE-B3-Je-mets-ton-site-en-ligne-v4.mp4",
-     "affiche": "SITE-B3-Je-mets-ton-site-en-ligne-v4.jpg",
-     "soustitres": "SITE-B3-Je-mets-ton-site-en-ligne-v4.srt",
-     "duree": 109,
+     "video": "SITE-B3-Je-mets-ton-site-en-ligne-v5.mp4",
+     "affiche": "SITE-B3-Je-mets-ton-site-en-ligne-v5.jpg",
+     "soustitres": "SITE-B3-Je-mets-ton-site-en-ligne-v5.srt",
+     "duree": 116,
      "dis_moi": [
       "C'est bon, il me plaît. Mets mon site en ligne.",
       "Mon idée d'adresse : [ton idée].fr. Elle est libre ?",
@@ -318,10 +318,10 @@
     {
      "titre": "La maintenance et les mises à jour, c'est moi aussi",
      "phrase": "Ton site change ? Tu me le dis, je m'en occupe.",
-     "video": "SITE-B4-La-maintenance-c-est-moi-aussi-v3.mp4",
-     "affiche": "SITE-B4-La-maintenance-c-est-moi-aussi-v3.jpg",
-     "soustitres": "SITE-B4-La-maintenance-c-est-moi-aussi-v3.srt",
-     "duree": 108,
+     "video": "SITE-B4-La-maintenance-c-est-moi-aussi-v5.mp4",
+     "affiche": "SITE-B4-La-maintenance-c-est-moi-aussi-v5.jpg",
+     "soustitres": "SITE-B4-La-maintenance-c-est-moi-aussi-v5.srt",
+     "duree": 114,
      "cartes": [
       {
        "titre": "Reprendre",
