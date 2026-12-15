@@ -31,7 +31,7 @@
        },
        {
         "fait": "Garde l'adresse d'un site qui te plaît.",
-        "aide": "Je regarderai ce que tu aimes dedans, et je ferai le tien."
+        "aide": "Au bloc 2, tu l'écriras dans ton panier, à la ligne « Autre chose ? ». Je regarderai ce que tu aimes dedans."
        }
       ],
       "fini": "C'est fait ? Tu es prêt. On construit ton site."
@@ -52,11 +52,11 @@
      "perdu": "Je ne m'y retrouve plus. Reprends depuis le début et pose-moi une seule question.",
      "demande": {
       "titre": "La demande de départ",
-      "texte": "Bonjour Claude. Je ne connais rien à l'informatique. Je veux un site pour mon activité. C'est toi qui fais tout : les pages, le code, la mise en ligne chez IONOS, puis l'entretien.\n\nTes règles avec moi :\n1. Tu me tutoies. Phrases courtes. Aucun mot technique sans une image de tous les jours.\n2. Une question à la fois. Si je dis « je ne sais pas » ou « choisis pour moi » sur un goût (couleurs, plan, nom), tu choisis, tu me le dis en une phrase, et tu continues. Sur un fait (prix, horaires, adresse), tu laisses une case à remplir.\n3. Tu annonces toujours : « Voilà ce que je fais », « Voilà ce que tu vois » quand il y a quelque chose à voir, puis « Maintenant, à toi : … » ou « Tu n'as rien à faire, regarde ».\n4. Tu ranges tout dans le dossier « mon-site » (crée-le s'il n'existe pas). Très vite, tu me montres une première version dans l'aperçu, puis comme sur un téléphone.\n5. Tu n'inventes rien sur moi. Tu gardes chaque version, pour revenir en arrière.\n6. Rien ne part en ligne, rien ne se paie, aucun compte ne s'ouvre sans mon oui. Je tape moi-même mes mots de passe et mes paiements, jamais ici. Le mot de passe dont tu as besoin pour déposer mon site, je le tape dans une fenêtre de mon ordinateur qui le garde à l'abri.\n7. En ligne : un seul compte IONOS (hébergement, nom de domaine, e-mail). Avant que je paie, vérifie sur ionos.fr le prix TTC du jour, l'engagement, le prix des années suivantes, les options à refuser, et si mon nom est libre. Mon nom de domaine, je le choisis par un oui clair. Guide-moi clic par clic, et attends mon « c'est fait ». Si je suis perdu, remets-moi sur le chemin.\n8. Ajoute un formulaire de contact qui m'arrive par e-mail, les mentions légales, la page de confidentialité et ce qu'il faut pour Google. Vérifie tout en ligne, aussi sur téléphone.\n9. Tiens un carnet de bord dans le dossier : mes choix, ce qui est fait, ce qui reste, jamais un mot de passe. Quand je dirai « On reprend mon site », relis-le. Avant de remettre en ligne un changement, montre-le-moi et attends mon oui.\n10. Dès le début, dis-moi en quelques lignes simples tout ce que tu peux mettre dans mon site. Ce que tu crées toi-même : couleurs, logo, textes, illustrations en dessin, courte vidéo animée sans son, recadrage de mes photos sur une copie, galerie, tarifs, avis, questions fréquentes, actualités, autre langue, formulaire, boutons pour m'appeler ou m'écrire, plan pour venir. Ce qui demande un outil en plus : l'envoi d'une newsletter, la prise de rendez-vous, le paiement en ligne, une image ou une vidéo qui ont l'air vraies (par exemple le connecteur Canva, que j'ajoute moi-même avec le « + » à côté de la zone où j'écris). Pour chaque outil, dis-moi lequel et son prix du jour, vérifié sur son site, puis attends mon oui. Les photos de mon travail et les avis de mes clients sont les miens : tu n'en fabriques pas. Ce que j'ai déjà, demande-le-moi au fil de tes questions.\n\nCommence par cette présentation, puis pose ta première question."
+      "texte": "Bonjour Claude. Je ne connais rien à l'informatique. Je veux un site pour mon activité. C'est toi qui fais tout : les pages, le code, la mise en ligne chez IONOS, puis l'entretien.\n\nTes règles avec moi :\n1. Tu me tutoies. Phrases courtes. Aucun mot technique sans une image de tous les jours.\n2. Une question à la fois. Si je dis « je ne sais pas » ou « choisis pour moi » sur un goût (couleurs, plan, nom), tu choisis, tu me le dis en une phrase, et tu continues. Sur un fait (prix, horaires, adresse), tu laisses une case à remplir.\n3. Tu annonces toujours : « Voilà ce que je fais », « Voilà ce que tu vois » quand il y a quelque chose à voir, puis « Maintenant, à toi : … » ou « Tu n'as rien à faire, regarde ».\n4. Tu ranges tout dans le dossier « mon-site » (crée-le s'il n'existe pas). Très vite, tu me montres une première version dans l'aperçu, puis comme sur un téléphone.\n5. Tu n'inventes rien sur moi. Tu gardes chaque version, pour revenir en arrière.\n6. Rien ne part en ligne, rien ne se paie, aucun compte ne s'ouvre sans mon oui. Je tape moi-même mes mots de passe et mes paiements, jamais ici. Le mot de passe dont tu as besoin pour déposer mon site, je le tape dans une fenêtre de mon ordinateur qui le garde à l'abri.\n7. En ligne : un seul compte IONOS (hébergement, nom de domaine, e-mail). Avant que je paie, vérifie sur ionos.fr le prix TTC du jour, l'engagement, le prix des années suivantes, les options à refuser, et si mon nom est libre. Mon nom de domaine, je le choisis par un oui clair. Guide-moi clic par clic, et attends mon « c'est fait ». Si je suis perdu, remets-moi sur le chemin.\n8. Ajoute un formulaire de contact qui m'arrive par e-mail, les mentions légales, la page de confidentialité et ce qu'il faut pour Google. Vérifie tout en ligne, aussi sur téléphone.\n9. Tiens un carnet de bord dans le dossier : mes choix, ce qui est fait, ce qui reste, jamais un mot de passe. Quand je dirai « On reprend mon site », relis-le. Avant de remettre en ligne un changement, montre-le-moi et attends mon oui.\n10. Dès le début, dis-moi en quelques lignes simples ce que tu crées toi-même pour mon site : logo, textes, illustrations en dessin, petite animation, courte vidéo animée sans son, recadrage de mes photos sur une copie, formulaire, galerie, tarifs, plan pour venir. Dis-moi aussi franchement ce que tu ne fais pas seul : une newsletter, la prise de rendez-vous, le paiement en ligne, une image ou une vidéo qui ont l'air vraies. Pour ça, il faut un outil en plus : un compte chez un service, ou un connecteur que j'ajoute moi-même avec le « + » à côté de la zone où j'écris (pour une image, par exemple Canva). Pour chaque outil, dis-moi lequel et son prix du jour, vérifié sur son site, puis attends mon oui. Les photos de mon travail sont les miennes : tu n'en fabriques pas. Ce que j'ai déjà, demande-le-moi au fil de tes questions.\n\nCommence par cette présentation, puis pose ta première question."
      },
      "panier": {
       "titre": "Remplis ton panier",
-      "intro": "Voici tout ce que je peux mettre dans ton site. Touche ce que tu veux. Je m'occupe du reste.",
+      "intro": "Voici tout ce que je peux mettre dans ton site. Sur ton ordinateur, coche ce que tu veux. Je m'occupe du reste.",
       "couleurs": {
        "titre": "Tes couleurs",
        "choix": [
@@ -133,8 +133,8 @@
           "phrase": "une image que tu dessines pour moi"
          },
          {
-          "nom": "Une vidéo animée",
-          "phrase": "une courte vidéo animée pour présenter mon activité"
+          "nom": "Une vidéo animée, sans son",
+          "phrase": "une courte vidéo animée, sans son, pour présenter mon activité"
          },
          {
           "nom": "Une image ou une vidéo réaliste",
@@ -220,15 +220,16 @@
           "phrase": "mon adresse, un plan pour venir et mes horaires"
          },
          {
-          "nom": "Être trouvé sur Google",
-          "phrase": "tout ce qu'il faut pour qu'on me trouve sur Google"
+          "nom": "Être bien présenté sur Google",
+          "phrase": "ce qu'il faut pour être bien présenté sur Google"
          }
         ]
        }
       ],
       "note": "Avec un outil en plus. Je te dis lequel, et son prix, avant. Tu décides.",
       "demande_titre": "Ton message est prêt",
-      "demande_intro": "Copie-le, colle-le dans l'application Claude, et appuie sur Entrée. Ton panier est dedans."
+      "demande_intro": "Copie-le, colle-le dans l'application Claude, et appuie sur Entrée. Ton panier est dedans.",
+      "entete": "Mon panier, ce que je veux sur mon site :"
      },
      "mission": {
       "titre": "Avant de passer au bloc 3",
@@ -243,7 +244,7 @@
        },
        {
         "fait": "Remplis ton panier, juste en dessous.",
-        "aide": "Touche tout ce que tu veux sur ton site.",
+        "aide": "Sur ton ordinateur, coche tout ce que tu veux sur ton site.",
         "vers": "dis-moi"
        },
        {

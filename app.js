@@ -373,7 +373,7 @@
       const l = lignes();
       if (!l.length) return t(d.texte);
       const i = d.texte.lastIndexOf("\n\nCommence par");
-      return t(d.texte.slice(0, i) + "\n\nMon panier, ce que je veux sur mon site :\n" + l.map(x => "- " + x).join("\n") + d.texte.slice(i));
+      return t(d.texte.slice(0, i) + "\n\n" + (pa.entete || "Mon panier, ce que je veux :") + "\n" + l.map(x => "- " + x).join("\n") + d.texte.slice(i));
     };
     const maj = () => {
       const l = lignes(); sauve();
