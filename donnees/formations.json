@@ -1,0 +1,129 @@
+{
+ "version": "15/12/2026",
+ "formations": [
+  {
+   "slug": "site",
+   "titre": "Crée ton site avec Claude",
+   "phrase": "Tu parles de ton projet. Claude construit ton site et le met en ligne.",
+   "etat": "ouvert",
+   "fin": "Tu as parlé, Claude a fait le reste. Et quand ton site change, tu sais quoi lui dire.",
+   "blocs": [
+    {
+     "titre": "Regarde ce que je vais faire pour toi",
+     "phrase": "Ce n'est pas toi qui vas faire ton site, c'est moi. Regarde comment.",
+     "video": "",
+     "affiche": "",
+     "soustitres": "",
+     "duree": 0,
+     "dis_moi": [
+      "Bonjour Claude. Je veux créer mon site et je débute. Explique-moi en trois phrases ce que tu vas faire pour moi."
+     ],
+     "a_toi": "",
+     "perdu": "Je ne sais pas par où commencer. Guide-moi, une seule question à la fois."
+    },
+    {
+     "titre": "Parle-moi de ton projet, je construis ton site",
+     "phrase": "Tu me dis qui tu es, ce que tu fais et pour qui. Je pose les questions, j'écris les textes et je fabrique les pages.",
+     "video": "",
+     "affiche": "",
+     "soustitres": "",
+     "duree": 0,
+     "dis_moi": [
+      "Je suis [ton métier] à [ta ville]. Je veux un site pour [ce que tu veux]. Pose-moi tes questions une à une, puis construis mon site."
+     ],
+     "a_toi": "Ouvre Claude, connecte-toi, colle ta phrase. Ensuite, réponds juste à mes questions.",
+     "perdu": "Je ne m'y retrouve plus. Reprends depuis le début et pose-moi une seule question."
+    },
+    {
+     "titre": "Je mets ton site en ligne",
+     "phrase": "Tu ouvres ton compte IONOS, je fais le reste : ton adresse, ton site, les vérifications.",
+     "video": "",
+     "affiche": "",
+     "soustitres": "",
+     "duree": 0,
+     "dis_moi": [
+      "Mets mon site en ligne chez IONOS. Dis-moi où appuyer, une étape à la fois."
+     ],
+     "a_toi": "Crée ton compte IONOS et paie ton offre quand je te le dis. C'est tout.",
+     "perdu": "Je bloque. Voici ce que je vois à l'écran : [ce que tu vois]. Dis-moi la prochaine étape, une seule."
+    },
+    {
+     "titre": "Ton site change ? Dis-le-moi",
+     "phrase": "La maintenance et les mises à jour, c'est moi aussi. Tu me le dis, je m'en occupe.",
+     "video": "",
+     "affiche": "",
+     "soustitres": "",
+     "duree": 0,
+     "cartes": [
+      {
+       "titre": "Un prix",
+       "phrase": "Change le prix de [ton produit] : il passe à [nouveau prix]."
+      },
+      {
+       "titre": "Une photo",
+       "phrase": "Remplace la photo de la page d'accueil par celle que je t'envoie."
+      },
+      {
+       "titre": "Une page",
+       "phrase": "Ajoute une page « [nom de la page] » avec ce texte : [ton texte]."
+      },
+      {
+       "titre": "Tes horaires",
+       "phrase": "Mets à jour mes horaires : [tes nouveaux horaires]."
+      },
+      {
+       "titre": "Une faute",
+       "phrase": "Corrige cette phrase sur la page « [nom de la page] » : [la phrase]."
+      },
+      {
+       "titre": "L'entretien",
+       "phrase": "Fais la visite d'entretien de mon site : vérifie tout, corrige, et dis-moi ce que tu as fait."
+      }
+     ],
+     "a_toi": "",
+     "perdu": "Je veux changer [ce que tu veux changer] sur mon site, mais je ne sais pas comment te le dire."
+    }
+   ]
+  },
+  {
+   "slug": "appli",
+   "titre": "Crée ton application avec Claude",
+   "phrase": "",
+   "etat": "preparation",
+   "blocs": [
+    {
+     "titre": ""
+    },
+    {
+     "titre": ""
+    },
+    {
+     "titre": ""
+    },
+    {
+     "titre": ""
+    }
+   ]
+  },
+  {
+   "slug": "youtube",
+   "titre": "Crée et automatise ta chaîne YouTube avec Claude",
+   "phrase": "",
+   "etat": "preparation",
+   "blocs": [
+    {
+     "titre": ""
+    },
+    {
+     "titre": ""
+    },
+    {
+     "titre": ""
+    },
+    {
+     "titre": ""
+    }
+   ]
+  }
+ ]
+}
