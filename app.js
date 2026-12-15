@@ -35,6 +35,7 @@
   const ICI = {
     fleche: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
     retour: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>',
+    accueil: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5M10 20v-5.5h4V20"/></svg>',
     copier: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>',
     coche: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
     jouer: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>',
@@ -229,7 +230,7 @@
   function vueFormation(f) {
     document.title = `${t(f.titre)} · Créa Digital`;
     const page = h("div", { class: "page" });
-    page.append(h("a", { class: "retour", href: "#/" }, icone("retour"), h("span", { text: "Les formations" })));
+    page.append(h("a", { class: "retour", href: "#/" }, icone("accueil"), h("span", { text: "Accueil" })));
     page.append(h("header", { class: "cours-tete" },
       h("span", { class: "etiquette", text: `Formation ${String(F.indexOf(f) + 1).padStart(2, "0")} · ${f.blocs.length} blocs` }),
       h("h1", { class: "titre", text: t(f.titre) }),
@@ -267,12 +268,13 @@
     document.title = `Bloc ${n} · ${t(b.titre)} · ${t(f.titre)}`;
     const page = h("div", { class: "page bloc-page" });
     page.append(h("div", { class: "bloc-nav" },
-      h("a", { class: "retour", href: "#/" + f.slug }, icone("retour"), h("span", { text: t(f.titre) })),
-      h("div", { class: "ou" }, h("span", { class: "etiquette" }, "Bloc ", h("b", { text: String(n) }), ` sur ${N}`), pointsProg(f, n, true))));
+      h("a", { class: "retour", href: "#/" + f.slug }, icone("retour"), h("span", { text: `Voir les ${N} blocs` })),
+      h("div", { class: "ou" }, h("span", { class: "etiquette" }, "Bloc ", h("b", { text: String(n) }), ` sur ${N}`), etapes(f, n))));
     page.append(h("header", { class: "bloc-tete" },
       h("h1", { class: "titre", text: t(b.titre) }),
       b.phrase ? h("p", { text: t(b.phrase) }) : null));
     page.append(ecran(f, b, n));
+    const finMission = b.mission ? blocMission(f, b, n, page) : null;
 
     const phrases = (b.dis_moi || []).filter(Boolean).slice(0, 3);
     const cartes = (b.cartes || []).filter(c => c && c.phrase);
@@ -280,7 +282,8 @@
     if (phrases.length || cartes.length || demande) {
       const dis = h("section", { class: "dis", id: "dis-moi", "aria-labelledby": "titre-dis" },
         h("h2", { class: "titre dis-titre", id: "titre-dis", text: t("Dis-moi ça :") }));
-      if (demande) dis.append(blocDemande(demande));
+      if (b.panier && demande) { dis.querySelector("#titre-dis").textContent = t(b.panier.titre); dis.append(...blocPanier(f, n, b.panier, demande)); }
+      else if (demande) dis.append(blocDemande(demande));
       if (cartes.length) {
         if (b.cartes_titre) dis.append(h("h3", { class: "titre cartes-titre", text: t(b.cartes_titre) }));
         dis.append(h("p", { class: "dis-sous", text: b.cartes_intro ? t(b.cartes_intro) : "Choisis la carte de ce qui change. Copie-la, remplace les mots en couleur par les tiens, puis envoie." }));
@@ -297,14 +300,14 @@
       }
       page.append(dis);
     }
-    if (b.a_toi) page.append(h("p", { class: "a-toi" }, icone("main"), h("span", {}, h("b", { text: t("À toi : ") }), t(b.a_toi))));
+    if (b.a_toi && !b.mission) page.append(h("p", { class: "a-toi" }, icone("main"), h("span", {}, h("b", { text: t("À toi : ") }), t(b.a_toi))));
+    if (finMission) page.append(finMission);
     if (b.perdu) page.append(blocPerdu(b.perdu));
 
     const suivant = n < N
       ? { href: `#/${f.slug}/${n + 1}`, haut: "Bloc suivant", bas: `Bloc ${n + 1} · ${t(f.blocs[n].titre)}` }
       : { href: `#/${f.slug}/fin`, haut: "J’ai fini", bas: "La fin de la formation" };
-    page.append(barreSuite(n > 1 ? `#/${f.slug}/${n - 1}` : `#/${f.slug}`, n > 1 ? `Bloc précédent : ${t(f.blocs[n - 2].titre)}` : `Retour à la formation`,
-      suivant, () => marqueFait(f.slug, n)));
+    page.append(barreSuite(suivant, () => marqueFait(f.slug, n)));
     return page;
   }
   // La demande de départ : un long texte à copier en entier, affiché replié (« Afficher tout » / « Replier »)
@@ -323,6 +326,97 @@
     });
     return carte;
   }
+  // La mission du bloc : l'élève regarde, il fait, il coche ; ensuite seulement il passe au bloc suivant.
+  function blocMission(f, b, n, page) {
+    const m = b.mission, N = f.blocs.length, pr = prog(f.slug);
+    if (!pr.mission) pr.mission = {};
+    const coches = pr.mission[n] = pr.mission[n] || [];
+    const va = id => { const e = document.getElementById(id); if (e) e.scrollIntoView({ behavior: MOINS_DE_MOUVEMENT.matches ? "auto" : "smooth" }); };
+    const liste = h("ol", { class: "mission-liste" });
+    const reste = h("p", { class: "mission-reste", role: "status" });
+    const fin = h("section", { class: "mission-fin", "aria-label": "Quand c'est fait" });
+    const maj = () => {
+      const r = m.etapes.length - m.etapes.filter((e, i) => coches.includes(i)).length;
+      reste.textContent = !r ? "Tout est fait. Bravo !" : r === 1 ? "Il te reste 1 chose à faire." : `Il te reste ${r} choses à faire.`;
+      fin.classList.toggle("prete", !r);
+    };
+    m.etapes.forEach((e, i) => {
+      const b1 = h("button", { type: "button", class: "mission-case", role: "checkbox", "aria-checked": String(coches.includes(i)), "aria-label": t(e.fait) }, h("span", { class: "case" }, icone("coche")));
+      b1.addEventListener("click", () => { const k = coches.indexOf(i); if (k < 0) coches.push(i); else coches.splice(k, 1); b1.setAttribute("aria-checked", String(k < 0)); sauve(); maj(); });
+      const txt = h("div", { class: "mission-texte" }, h("b", { text: t(e.fait) }), e.aide ? h("p", { text: t(e.aide) }) : null,
+        e.vers ? h("button", { type: "button", class: "mission-lien", onclick: () => va(e.vers) }, h("span", { text: "J’y vais" }), icone("bas")) : null);
+      txt.firstChild.addEventListener("click", () => b1.click());
+      liste.append(h("li", {}, b1, txt));
+    });
+    page.append(h("section", { class: "mission", id: "mission", "aria-labelledby": "titre-mission" },
+      h("span", { class: "etiquette", text: t("À toi de jouer") }), h("h2", { class: "titre dis-titre", id: "titre-mission", text: t(m.titre) }), liste, reste));
+    const suite = lienPrincipal(n < N ? `#/${f.slug}/${n + 1}` : `#/${f.slug}/fin`, n < N ? `Je passe au bloc ${n + 1}` : "J’ai fini");
+    suite.addEventListener("click", () => marqueFait(f.slug, n));
+    fin.append(h("p", { class: "titre", text: t(m.fini) }), suite);
+    maj();
+    return fin;
+  }
+  // Le panier : l'élève touche ce qu'il veut sur son site, le message à copier se remplit tout seul.
+  function blocPanier(f, n, pa, d) {
+    const pr = prog(f.slug); const choix = pr.panier = Object.assign({ couleur: "", items: [], autre: "" }, pr.panier);
+    const compte = h("span", { class: "panier-compte", role: "status" });
+    const apercu = h("ul", { class: "panier-liste" });
+    const tous = pa.groupes.flatMap(g => g.items);
+    const lignes = () => {
+      const c = pa.couleurs.choix.find(x => x.nom === choix.couleur);
+      const l = c ? [c.phrase] : [];
+      for (const it of tous) if (choix.items.includes(it.nom)) l.push(it.phrase);
+      if (choix.autre.trim()) l.push(choix.autre.trim());
+      return l;
+    };
+    const message = () => {
+      const l = lignes();
+      if (!l.length) return t(d.texte);
+      const i = d.texte.lastIndexOf("\n\nCommence par");
+      return t(d.texte.slice(0, i) + "\n\nMon panier, ce que je veux sur mon site :\n" + l.map(x => "- " + x).join("\n") + d.texte.slice(i));
+    };
+    const maj = () => {
+      const l = lignes(); sauve();
+      compte.textContent = !l.length ? "Ton panier est vide. Tu peux aussi copier sans rien choisir : je te proposerai." : l.length === 1 ? "1 chose dans ton panier" : `${l.length} choses dans ton panier`;
+      apercu.replaceChildren(...l.map(x => h("li", {}, icone("coche"), h("span", { text: t(x) }))));
+      apercu.hidden = !l.length;
+    };
+    const boite = h("div", { class: "panier" });
+    const teintes = h("div", { class: "teintes" });
+    for (const c of pa.couleurs.choix) {
+      const b = h("button", { type: "button", class: "teinte", "aria-pressed": String(choix.couleur === c.nom) },
+        h("span", { class: "nuances", "aria-hidden": "true" }, ...c.teintes.map(x => h("i", { style: `background:${x}` }))), h("span", { text: t(c.nom) }));
+      b.addEventListener("click", () => {
+        choix.couleur = choix.couleur === c.nom ? "" : c.nom;
+        teintes.querySelectorAll(".teinte").forEach((e, i) => e.setAttribute("aria-pressed", String(pa.couleurs.choix[i].nom === choix.couleur))); maj();
+      });
+      teintes.append(b);
+    }
+    boite.append(h("h3", { class: "panier-rayon", text: t(pa.couleurs.titre) }), teintes);
+    for (const g of pa.groupes) {
+      const rangee = h("div", { class: "articles" });
+      for (const it of g.items) {
+        const b = h("button", { type: "button", class: "article", "aria-pressed": String(choix.items.includes(it.nom)) },
+          h("span", { class: "case", "aria-hidden": "true" }, icone("coche")), h("span", { class: "nom" }, t(it.nom), it.outil ? h("span", { class: "outil", text: "outil en plus" }) : null));
+        b.addEventListener("click", () => {
+          const i = choix.items.indexOf(it.nom); if (i < 0) choix.items.push(it.nom); else choix.items.splice(i, 1);
+          b.setAttribute("aria-pressed", String(i < 0)); maj();
+        });
+        rangee.append(b);
+      }
+      boite.append(h("h3", { class: "panier-rayon", text: t(g.titre) }), rangee);
+    }
+    const autre = h("input", { type: "text", id: "panier-autre", maxlength: "300", placeholder: "Écris-le avec tes mots", autocomplete: "off" });
+    autre.value = choix.autre; autre.addEventListener("input", () => { choix.autre = autre.value; maj(); });
+    boite.append(h("label", { class: "panier-rayon", for: "panier-autre", text: t("Autre chose ?") }), autre,
+      h("p", { class: "panier-note" }, h("span", { class: "outil", text: "outil en plus" }), " " + t(pa.note)));
+    const copier = h("button", { type: "button", class: "copier" }, icone("copier"), h("span", { text: "Copier mon message" }));
+    copier.addEventListener("click", () => copie(message(), copier, "Copier mon message"));
+    const carte = h("div", { class: "phrase panier-fin" }, compte, apercu, h("div", { class: "phrase-pied" }, copier));
+    maj();
+    return [h("p", { class: "dis-sous", text: t(pa.intro) }), boite,
+      h("h2", { class: "titre cartes-titre", id: "message", text: t(pa.demande_titre) }), h("p", { class: "dis-sous", text: t(pa.demande_intro) }), carte];
+  }
   function blocPerdu(phrase) {
     const boite = h("div", { class: "perdu-boite", id: "perdu-boite", hidden: true },
       h("p", { text: "Dis-moi simplement :" }), h("p", { class: "citation", html: "« " + avecTrous(phrase) + " »" }), boutonCopier(t(phrase)));
@@ -330,12 +424,23 @@
     btn.addEventListener("click", () => { const o = boite.hidden; boite.hidden = !o; btn.setAttribute("aria-expanded", String(o)); });
     return h("div", { class: "perdu" }, btn, boite);
   }
-  function barreSuite(hrefPrec, libPrec, s, avant) {
+  // Les numéros des blocs : on touche un numéro, on y va.
+  function etapes(f, ici) {
+    const nav = h("nav", { class: "etapes", "aria-label": "Les blocs de la formation" });
+    f.blocs.forEach((b, i) => {
+      const n = i + 1, fait = estFait(f.slug, n);
+      nav.append(h("a", { class: "etape" + (n === ici ? " ici" : fait ? " fait" : ""), href: `#/${f.slug}/${n}`, "aria-current": n === ici ? "page" : null,
+        "aria-label": `Bloc ${n} : ${t(b.titre)}${fait ? ", fait" : ""}`, title: t(b.titre) }, h("span", { text: String(n) })));
+    });
+    return nav;
+  }
+  // En bas de chaque page : à gauche l'accueil, à droite la suite.
+  function barreSuite(s, avant) {
     const suiv = h("a", { class: "suivant", href: s.href },
       h("span", { class: "haut", text: s.haut }), h("span", { class: "bas", text: s.bas }), h("span", { class: "fleche" }, icone("fleche")));
     if (avant) suiv.addEventListener("click", avant);
     return h("nav", { class: "suite", "aria-label": "Avancer" }, h("div", { class: "suite-in" },
-      hrefPrec ? h("a", { class: "prec", href: hrefPrec, "aria-label": libPrec, title: libPrec }, icone("retour")) : null, suiv));
+      s.href !== "#/" ? h("a", { class: "chez", href: "#/" }, icone("accueil"), h("span", { text: "Accueil" })) : null, suiv));
   }
 
   // ---------- La vidéo ----------
@@ -366,12 +471,15 @@
     v.addEventListener("timeupdate", () => { if (Math.abs(v.currentTime - dernier) > 3) { dernier = v.currentTime; prog(f.slug).pos[n] = Math.floor(dernier); sauve(); } });
     v.addEventListener("ended", () => {
       prog(f.slug).pos[n] = 0; sauve();
-      const voir = document.getElementById("dis-moi");
+      // En plein écran, on en sort : la suite se choisit sur la page.
+      try { if (document.fullscreenElement) document.exitFullscreen(); else if (v.webkitDisplayingFullscreen) v.webkitExitFullscreen(); } catch (e) {}
+      const voir = document.getElementById("mission") || document.getElementById("dis-moi");
       const panneau = h("div", { class: "fin-video" }, h("div", { class: "contenu" },
-        h("p", { class: "titre", text: voir ? "Maintenant, à toi." : "La suite ?" }),
+        h("p", { class: "titre", text: b.mission ? t("À toi de jouer !") : voir ? "Maintenant, à toi." : "La suite ?" }),
         h("div", { class: "actions" },
-          voir ? h("button", { type: "button", class: "btn principal", onclick: () => { panneau.remove(); voir.scrollIntoView({ behavior: MOINS_DE_MOUVEMENT.matches ? "auto" : "smooth" }); } }, h("span", { text: t("Dis-moi ça") }), icone("bas"))
-            : n < f.blocs.length ? h("a", { class: "btn principal", href: `#/${f.slug}/${n + 1}`, onclick: () => marqueFait(f.slug, n) }, h("span", { text: "Bloc suivant" }), icone("fleche")) : null,
+          voir ? h("button", { type: "button", class: "btn principal", onclick: () => { panneau.remove(); voir.scrollIntoView({ behavior: MOINS_DE_MOUVEMENT.matches ? "auto" : "smooth" }); } }, h("span", { text: t(b.mission ? "Voir ma mission" : "Dis-moi ça") }), icone("bas"))
+            : null,
+          h("a", { class: voir ? "btn" : "btn principal", href: n < f.blocs.length ? `#/${f.slug}/${n + 1}` : `#/${f.slug}/fin`, onclick: () => marqueFait(f.slug, n) }, h("span", { text: n < f.blocs.length ? "Bloc suivant" : "J’ai fini" }), icone("fleche")),
           h("button", { type: "button", class: "btn", onclick: () => { panneau.remove(); v.currentTime = 0; v.play(); } }, icone("revoir"), h("span", { text: "Revoir" })))));
       box.append(panneau);
     });
@@ -395,7 +503,7 @@
     document.title = `C’est fini · ${t(f.titre)}`;
     const N = f.blocs.length, faits = nbFaits(f), manque = prochain(f);
     const page = h("div", { class: "page" });
-    page.append(h("a", { class: "retour", href: "#/" + f.slug }, icone("retour"), h("span", { text: t(f.titre) })));
+    page.append(h("a", { class: "retour", href: "#/" + f.slug }, icone("retour"), h("span", { text: `Voir les ${N} blocs` })));
     const reste = N - faits;
     page.append(h("section", { class: "fin" },
       manque ? null : h("span", { html: SCEAU }),
@@ -407,8 +515,7 @@
         : `Tu as fait ${faits} ${faits > 1 ? "blocs" : "bloc"} sur ${N}. Reprends au bloc ${manque}.` }),
       h("div", {}, pointsProg(f))));
     const autre = F.find(x => x !== f && ouverte(x));
-    page.append(barreSuite(`#/${f.slug}/${N}`, `Bloc précédent : ${t(f.blocs[N - 1].titre)}`,
-      manque ? { href: `#/${f.slug}/${manque}`, haut: `Faire le bloc ${manque}`, bas: t(f.blocs[manque - 1].titre) }
+    page.append(barreSuite(manque ? { href: `#/${f.slug}/${manque}`, haut: `Faire le bloc ${manque}`, bas: t(f.blocs[manque - 1].titre) }
              : autre ? { href: "#/" + autre.slug, haut: "Formation suivante", bas: t(autre.titre) }
                      : { href: "#/", haut: "Les formations", bas: "Retour à l’accueil" }));
     return page;

@@ -17,7 +17,25 @@
      "duree": 94,
      "dis_moi": [],
      "a_toi": "Rien pour l'instant : regarde. Dans la vidéo suivante, tu me parles de ton projet, et je construis ton site.",
-     "perdu": "Je ne sais pas par où commencer. Guide-moi, une seule question à la fois."
+     "perdu": "Je ne sais pas par où commencer. Guide-moi, une seule question à la fois.",
+     "mission": {
+      "titre": "Avant de passer au bloc 2",
+      "etapes": [
+       {
+        "fait": "Dis en une phrase ce que tu fais, et pour qui.",
+        "aide": "Par exemple : « Je donne des cours de poterie pour les débutants. » Note-la, tu me la donneras au bloc 2."
+       },
+       {
+        "fait": "Mets tes photos dans un seul dossier, sur ton ordinateur.",
+        "aide": "Ton logo aussi, si tu en as un. Tu n'as rien ? Ce n'est pas grave, je m'en occupe."
+       },
+       {
+        "fait": "Garde l'adresse d'un site qui te plaît.",
+        "aide": "Je regarderai ce que tu aimes dedans, et je ferai le tien."
+       }
+      ],
+      "fini": "C'est fait ? Tu es prêt. On construit ton site."
+     }
     },
     {
      "titre": "Parle-moi de ton projet, je construis ton site",
@@ -34,52 +52,216 @@
      "perdu": "Je ne m'y retrouve plus. Reprends depuis le début et pose-moi une seule question.",
      "demande": {
       "titre": "La demande de départ",
-      "texte": "Bonjour Claude. Je ne connais rien à l'informatique. Je veux un site pour mon activité. C'est toi qui fais tout : les pages, le code, la mise en ligne chez IONOS, puis l'entretien.\n\nTes règles avec moi :\n1. Tu me tutoies. Phrases courtes. Aucun mot technique sans une image de tous les jours.\n2. Une question à la fois. Si je dis « je ne sais pas » ou « choisis pour moi » sur un goût (couleurs, plan, nom), tu choisis, tu me le dis en une phrase, et tu continues. Sur un fait (prix, horaires, adresse), tu laisses une case à remplir.\n3. Tu annonces toujours : « Voilà ce que je fais », « Voilà ce que tu vois » quand il y a quelque chose à voir, puis « Maintenant, à toi : … » ou « Tu n'as rien à faire, regarde ».\n4. Tu ranges tout dans le dossier « mon-site » (crée-le s'il n'existe pas). Très vite, tu me montres une première version dans l'aperçu, puis comme sur un téléphone.\n5. Tu n'inventes rien sur moi. Tu gardes chaque version, pour revenir en arrière.\n6. Rien ne part en ligne, rien ne se paie, aucun compte ne s'ouvre sans mon oui. Je tape moi-même mes mots de passe et mes paiements, jamais ici. Le mot de passe dont tu as besoin pour déposer mon site, je le tape dans une fenêtre de mon ordinateur qui le garde à l'abri.\n7. En ligne : un seul compte IONOS (hébergement, nom de domaine, e-mail). Avant que je paie, vérifie sur ionos.fr le prix TTC du jour, l'engagement, le prix des années suivantes, les options à refuser, et si mon nom est libre. Mon nom de domaine, je le choisis par un oui clair. Guide-moi clic par clic, et attends mon « c'est fait ». Si je suis perdu, remets-moi sur le chemin.\n8. Ajoute un formulaire de contact qui m'arrive par e-mail, les mentions légales, la page de confidentialité et ce qu'il faut pour Google. Vérifie tout en ligne, aussi sur téléphone.\n9. Tiens un carnet de bord dans le dossier : mes choix, ce qui est fait, ce qui reste, jamais un mot de passe. Quand je dirai « On reprend mon site », relis-le. Avant de remettre en ligne un changement, montre-le-moi et attends mon oui.\n10. Dès le début, dis-moi en quelques lignes simples ce que tu crées toi-même pour mon site : logo, textes, illustrations en dessin, petite animation, courte vidéo animée sans son, recadrage de mes photos sur une copie, formulaire, galerie, tarifs, plan pour venir. Dis-moi aussi franchement ce que tu ne fais pas seul : une image ou une vidéo qui ont l'air vraies. Pour ça, il faut un outil en plus, par exemple le connecteur Canva, que j'ajoute moi-même avec le « + » à côté de la zone où j'écris. Dis-moi lequel et son prix du jour, vérifié sur son site, puis attends mon oui. Les photos de mon travail sont les miennes : tu n'en fabriques pas. Ce que j'ai déjà, demande-le-moi au fil de tes questions.\n\nCommence par cette présentation, puis pose ta première question."
+      "texte": "Bonjour Claude. Je ne connais rien à l'informatique. Je veux un site pour mon activité. C'est toi qui fais tout : les pages, le code, la mise en ligne chez IONOS, puis l'entretien.\n\nTes règles avec moi :\n1. Tu me tutoies. Phrases courtes. Aucun mot technique sans une image de tous les jours.\n2. Une question à la fois. Si je dis « je ne sais pas » ou « choisis pour moi » sur un goût (couleurs, plan, nom), tu choisis, tu me le dis en une phrase, et tu continues. Sur un fait (prix, horaires, adresse), tu laisses une case à remplir.\n3. Tu annonces toujours : « Voilà ce que je fais », « Voilà ce que tu vois » quand il y a quelque chose à voir, puis « Maintenant, à toi : … » ou « Tu n'as rien à faire, regarde ».\n4. Tu ranges tout dans le dossier « mon-site » (crée-le s'il n'existe pas). Très vite, tu me montres une première version dans l'aperçu, puis comme sur un téléphone.\n5. Tu n'inventes rien sur moi. Tu gardes chaque version, pour revenir en arrière.\n6. Rien ne part en ligne, rien ne se paie, aucun compte ne s'ouvre sans mon oui. Je tape moi-même mes mots de passe et mes paiements, jamais ici. Le mot de passe dont tu as besoin pour déposer mon site, je le tape dans une fenêtre de mon ordinateur qui le garde à l'abri.\n7. En ligne : un seul compte IONOS (hébergement, nom de domaine, e-mail). Avant que je paie, vérifie sur ionos.fr le prix TTC du jour, l'engagement, le prix des années suivantes, les options à refuser, et si mon nom est libre. Mon nom de domaine, je le choisis par un oui clair. Guide-moi clic par clic, et attends mon « c'est fait ». Si je suis perdu, remets-moi sur le chemin.\n8. Ajoute un formulaire de contact qui m'arrive par e-mail, les mentions légales, la page de confidentialité et ce qu'il faut pour Google. Vérifie tout en ligne, aussi sur téléphone.\n9. Tiens un carnet de bord dans le dossier : mes choix, ce qui est fait, ce qui reste, jamais un mot de passe. Quand je dirai « On reprend mon site », relis-le. Avant de remettre en ligne un changement, montre-le-moi et attends mon oui.\n10. Dès le début, dis-moi en quelques lignes simples tout ce que tu peux mettre dans mon site. Ce que tu crées toi-même : couleurs, logo, textes, illustrations en dessin, courte vidéo animée sans son, recadrage de mes photos sur une copie, galerie, tarifs, avis, questions fréquentes, actualités, autre langue, formulaire, boutons pour m'appeler ou m'écrire, plan pour venir. Ce qui demande un outil en plus : l'envoi d'une newsletter, la prise de rendez-vous, le paiement en ligne, une image ou une vidéo qui ont l'air vraies (par exemple le connecteur Canva, que j'ajoute moi-même avec le « + » à côté de la zone où j'écris). Pour chaque outil, dis-moi lequel et son prix du jour, vérifié sur son site, puis attends mon oui. Les photos de mon travail et les avis de mes clients sont les miens : tu n'en fabriques pas. Ce que j'ai déjà, demande-le-moi au fil de tes questions.\n\nCommence par cette présentation, puis pose ta première question."
      },
-     "cartes": [
-      {
-       "titre": "Un logo",
-       "phrase": "Dessine-moi un logo pour [ton activité]. Montre-moi trois idées, et je choisis."
+     "panier": {
+      "titre": "Remplis ton panier",
+      "intro": "Voici tout ce que je peux mettre dans ton site. Touche ce que tu veux. Je m'occupe du reste.",
+      "couleurs": {
+       "titre": "Tes couleurs",
+       "choix": [
+        {
+         "nom": "Chaleur",
+         "phrase": "des couleurs chaudes : terre cuite, crème et brun",
+         "teintes": [
+          "#B5532A",
+          "#F2E3CC",
+          "#4A2A1A"
+         ]
+        },
+        {
+         "nom": "Nature",
+         "phrase": "des couleurs nature : vert, sable et blanc",
+         "teintes": [
+          "#2E6B4A",
+          "#E9DFC7",
+          "#FFFFFF"
+         ]
+        },
+        {
+         "nom": "Océan",
+         "phrase": "des couleurs océan : bleu nuit, bleu clair et blanc",
+         "teintes": [
+          "#12355B",
+          "#8FC1E3",
+          "#FFFFFF"
+         ]
+        },
+        {
+         "nom": "Douceur",
+         "phrase": "des couleurs douces : rose poudré, beige et prune",
+         "teintes": [
+          "#E3A6A1",
+          "#F6EBE4",
+          "#5E3A4E"
+         ]
+        },
+        {
+         "nom": "Énergie",
+         "phrase": "des couleurs vives : rouge, jaune et noir",
+         "teintes": [
+          "#D8342B",
+          "#F7C531",
+          "#1A1A1A"
+         ]
+        },
+        {
+         "nom": "Élégance",
+         "phrase": "des couleurs élégantes : noir, blanc et gris",
+         "teintes": [
+          "#111111",
+          "#FFFFFF",
+          "#9A9A9A"
+         ]
+        }
+       ]
       },
-      {
-       "titre": "Mes photos",
-       "phrase": "J'ai des photos dans [quel dossier]. Choisis les plus belles, recadre-les et place-les sur mon site."
-      },
-      {
-       "titre": "Une image",
-       "phrase": "Il me manque une image de [ce que tu veux montrer]. Dessine-la. Pour une image qui a l'air vraie, dis-moi d'abord quel outil il faut, et son prix."
-      },
-      {
-       "titre": "Une vidéo",
-       "phrase": "Je veux une petite vidéo pour présenter [ton activité] sur mon site. Dis-moi ce que tu peux créer, et à quel prix s'il faut un outil en plus."
-      },
-      {
-       "titre": "Les textes",
-       "phrase": "Écris tous les textes de mon site. Pose-moi les questions qu'il te faut."
-      },
-      {
-       "titre": "Un formulaire",
-       "phrase": "Ajoute un formulaire pour que mes visiteurs puissent m'écrire."
-      },
-      {
-       "titre": "Une galerie",
-       "phrase": "Ajoute une galerie avec les photos de [ce que tu fais]. Elles sont dans [quel dossier]."
-      },
-      {
-       "titre": "Les tarifs",
-       "phrase": "Ajoute une page avec mes tarifs : [tes prix]."
-      },
-      {
-       "titre": "Venir me voir",
-       "phrase": "Ajoute mon adresse, un plan et mes horaires : [ton adresse et tes horaires]."
-      },
-      {
-       "titre": "Je n'ai pas d'idée",
-       "phrase": "Qu'est-ce que tu peux créer pour mon site ? Propose-moi cinq idées pour [ton activité]."
-      }
-     ],
-     "cartes_titre": "Tout ce que tu peux me demander",
-     "cartes_intro": "Tu n'as rien à chercher de ton côté. Choisis une carte, copie-la, remplace les mots en couleur par les tiens, puis envoie."
+      "groupes": [
+       {
+        "titre": "Ton image",
+        "items": [
+         {
+          "nom": "Un logo",
+          "phrase": "un logo : montre-moi trois idées, et je choisis"
+         },
+         {
+          "nom": "Mes photos",
+          "phrase": "mes photos, recadrées et bien placées : je te dirai dans quel dossier elles sont"
+         },
+         {
+          "nom": "Une image dessinée",
+          "phrase": "une image que tu dessines pour moi"
+         },
+         {
+          "nom": "Une vidéo animée",
+          "phrase": "une courte vidéo animée pour présenter mon activité"
+         },
+         {
+          "nom": "Une image ou une vidéo réaliste",
+          "phrase": "une image ou une vidéo qui a l'air vraie",
+          "outil": true
+         }
+        ]
+       },
+       {
+        "titre": "Tes pages",
+        "items": [
+         {
+          "nom": "Tous les textes",
+          "phrase": "tous les textes, écrits par toi avec mes réponses"
+         },
+         {
+          "nom": "Une galerie photos",
+          "phrase": "une galerie photos"
+         },
+         {
+          "nom": "Mes tarifs",
+          "phrase": "une page avec mes tarifs"
+         },
+         {
+          "nom": "Les avis de mes clients",
+          "phrase": "les avis de mes clients, que je te donnerai"
+         },
+         {
+          "nom": "Les questions fréquentes",
+          "phrase": "une page de questions fréquentes"
+         },
+         {
+          "nom": "Mes actualités",
+          "phrase": "une page pour mes actualités"
+         },
+         {
+          "nom": "Une autre langue",
+          "phrase": "mon site dans une autre langue aussi"
+         }
+        ]
+       },
+       {
+        "titre": "Garder le contact",
+        "items": [
+         {
+          "nom": "Une newsletter",
+          "phrase": "une newsletter : un endroit où mes visiteurs laissent leur e-mail pour recevoir mes nouvelles",
+          "outil": true
+         },
+         {
+          "nom": "Un formulaire pour m'écrire",
+          "phrase": "un formulaire pour m'écrire"
+         },
+         {
+          "nom": "Un bouton pour m'appeler",
+          "phrase": "un bouton pour m'appeler en un geste"
+         },
+         {
+          "nom": "Un bouton WhatsApp",
+          "phrase": "un bouton WhatsApp"
+         },
+         {
+          "nom": "Mes réseaux sociaux",
+          "phrase": "les liens vers mes réseaux sociaux"
+         }
+        ]
+       },
+       {
+        "titre": "Vendre et accueillir",
+        "items": [
+         {
+          "nom": "La prise de rendez-vous",
+          "phrase": "la prise de rendez-vous en ligne",
+          "outil": true
+         },
+         {
+          "nom": "Le paiement en ligne",
+          "phrase": "le paiement en ligne",
+          "outil": true
+         },
+         {
+          "nom": "Mon adresse, un plan, mes horaires",
+          "phrase": "mon adresse, un plan pour venir et mes horaires"
+         },
+         {
+          "nom": "Être trouvé sur Google",
+          "phrase": "tout ce qu'il faut pour qu'on me trouve sur Google"
+         }
+        ]
+       }
+      ],
+      "note": "Avec un outil en plus. Je te dis lequel, et son prix, avant. Tu décides.",
+      "demande_titre": "Ton message est prêt",
+      "demande_intro": "Copie-le, colle-le dans l'application Claude, et appuie sur Entrée. Ton panier est dedans."
+     },
+     "mission": {
+      "titre": "Avant de passer au bloc 3",
+      "etapes": [
+       {
+        "fait": "Prends l'abonnement Claude Pro sur claude.com.",
+        "aide": "20 dollars par mois, hors taxes. Le prix en euros s'affiche avant que tu paies. Tu peux l'arrêter quand tu veux."
+       },
+       {
+        "fait": "Installe l'application Claude sur ton ordinateur.",
+        "aide": "Ouvre-la, clique sur « Code », puis choisis ton dossier « Documents »."
+       },
+       {
+        "fait": "Remplis ton panier, juste en dessous.",
+        "aide": "Touche tout ce que tu veux sur ton site.",
+        "vers": "dis-moi"
+       },
+       {
+        "fait": "Copie ton message et colle-le dans l'application.",
+        "aide": "Appuie sur Entrée. Je commence tout de suite.",
+        "vers": "message"
+       },
+       {
+        "fait": "Réponds à mes questions.",
+        "aide": "Avec tes mots. Si tu ne sais pas, écris : « Choisis pour moi. »"
+       },
+       {
+        "fait": "Regarde ton site, et dis-moi ce qu'il faut changer.",
+        "aide": "Autant de fois que tu veux, jusqu'à ce qu'il te plaise."
+       }
+      ],
+      "fini": "Ton site est prêt et il te plaît ? On le met en ligne."
+     }
     },
     {
      "titre": "Je mets ton site en ligne",
@@ -94,7 +276,34 @@
       "C'est fait."
      ],
      "a_toi": "Ouvre ton compte IONOS et paie le premier mois : 3,60 € (prix de décembre 2026). Crée ton accès de mise en ligne et active le cadenas. Je te guide clic par clic, et tes mots de passe, c'est toi qui les tapes, jamais ici.",
-     "perdu": "Je bloque. Voici ce que je vois à l'écran : [ce que tu vois]. Dis-moi la prochaine étape, une seule."
+     "perdu": "Je bloque. Voici ce que je vois à l'écran : [ce que tu vois]. Dis-moi la prochaine étape, une seule.",
+     "mission": {
+      "titre": "Avant de passer au bloc 4",
+      "etapes": [
+       {
+        "fait": "Dans l'application, écris-moi : « Mets mon site en ligne. »",
+        "aide": "Les phrases à copier sont en dessous.",
+        "vers": "dis-moi"
+       },
+       {
+        "fait": "Choisis l'adresse de ton site.",
+        "aide": "Donne-moi ton idée. Je regarde si elle est libre."
+       },
+       {
+        "fait": "Ouvre ton compte IONOS et paie le premier mois.",
+        "aide": "3,60 € à la commande, et 64,80 € en tout sur la première année (prix de décembre 2026). Je te guide clic par clic."
+       },
+       {
+        "fait": "Crée ton accès de mise en ligne et active le cadenas.",
+        "aide": "Tes mots de passe, c'est toi qui les tapes, jamais dans notre conversation."
+       },
+       {
+        "fait": "Ouvre l'adresse de ton site sur ton téléphone.",
+        "aide": "Si rien ne s'affiche, attends un peu : une adresse neuve peut demander un moment."
+       }
+      ],
+      "fini": "Tu vois ton site sur ton téléphone ? Il est en ligne."
+     }
     },
     {
      "titre": "La maintenance et les mises à jour, c'est moi aussi",
@@ -146,7 +355,30 @@
       }
      ],
      "a_toi": "Payer IONOS : il prélève tout seul ton hébergement chaque mois et ton nom de domaine chaque année. Et garder l'abonnement Claude Pro (20 dollars par mois hors taxes) quand tu veux une mise à jour. Tu peux l'arrêter entre deux changements : ton site reste en ligne.",
-     "perdu": "Je veux changer [ce que tu veux changer] sur mon site, mais je ne sais pas comment te le dire."
+     "perdu": "Je veux changer [ce que tu veux changer] sur mon site, mais je ne sais pas comment te le dire.",
+     "mission": {
+      "titre": "Pour finir",
+      "etapes": [
+       {
+        "fait": "Demande-moi un premier changement.",
+        "aide": "Un prix, une photo, une phrase. Choisis une carte en dessous.",
+        "vers": "dis-moi"
+       },
+       {
+        "fait": "Fais une copie de ton site sur une clé USB.",
+        "aide": "Branche ta clé, et écris-moi : « Fais une copie de sauvegarde de mon site sur ma clé. »"
+       },
+       {
+        "fait": "Envoie l'adresse de ton site à trois personnes.",
+        "aide": "Elles te diront ce qu'elles comprennent. Tu me le répètes, et je corrige."
+       },
+       {
+        "fait": "Note la visite d'entretien dans ton agenda, une fois par mois.",
+        "aide": "Ce jour-là, écris-moi : « Fais la visite d'entretien de mon site. »"
+       }
+      ],
+      "fini": "Bravo. Tu as ton site, en ligne, et tu sais le faire vivre."
+     }
     }
    ]
   },
