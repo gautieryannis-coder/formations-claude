@@ -276,9 +276,11 @@
 
     const phrases = (b.dis_moi || []).filter(Boolean).slice(0, 3);
     const cartes = (b.cartes || []).filter(c => c && c.phrase);
-    if (phrases.length || cartes.length) {
+    const demande = b.demande && b.demande.texte ? b.demande : null;
+    if (phrases.length || cartes.length || demande) {
       const dis = h("section", { class: "dis", id: "dis-moi", "aria-labelledby": "titre-dis" },
         h("h2", { class: "titre dis-titre", id: "titre-dis", text: t("Dis-moi ça :") }));
+      if (demande) dis.append(blocDemande(demande));
       if (cartes.length) {
         dis.append(h("p", { class: "dis-sous", text: "Choisis la carte de ce qui change. Copie-la, remplace les mots en couleur par les tiens, puis envoie." }));
         const grille = h("div", { class: "cartes" });
@@ -304,6 +306,22 @@
       suivant, () => marqueFait(f.slug, n)));
     return page;
   }
+  // La demande de départ : un long texte à copier en entier, affiché replié (« Afficher tout » / « Replier »)
+  function blocDemande(d) {
+    const corps = h("div", { class: "demande-corps", id: "demande-corps" },
+      ...d.texte.split(/\n+/).filter(Boolean).map(l => h("p", { text: t(l) })));
+    const bascule = h("button", { type: "button", class: "demande-bascule", "aria-expanded": "false", "aria-controls": "demande-corps" },
+      h("span", { text: "Afficher tout" }), icone("bas"));
+    const carte = h("div", { class: "phrase demande" },
+      h("span", { class: "etiquette demande-titre", text: t(d.titre || "La demande de départ") }), corps,
+      h("div", { class: "phrase-pied" }, boutonCopier(t(d.texte), "Copier la demande"), bascule));
+    bascule.addEventListener("click", () => {
+      const o = carte.classList.toggle("ouverte");
+      bascule.setAttribute("aria-expanded", String(o));
+      bascule.firstChild.textContent = o ? "Replier" : "Afficher tout";
+    });
+    return carte;
+  }
   function blocPerdu(phrase) {
     const boite = h("div", { class: "perdu-boite", id: "perdu-boite", hidden: true },
       h("p", { text: "Dis-moi simplement :" }), h("p", { class: "citation", html: "« " + avecTrous(phrase) + " »" }), boutonCopier(t(phrase)));
@@ -325,9 +343,9 @@
   function ecran(f, b, n) {
     const box = h("div", { class: "ecran", id: "video" });
     if (!b.video) {
-      box.append(h("div", { class: "ecran-prepa", role: "img", "aria-label": "Vidéo en préparation" },
+      box.append(h("div", { class: "ecran-prepa", role: "img", "aria-label": "Cette vidéo arrive bientôt" },
         h("span", { class: "fantome", "aria-hidden": "true", text: String(n) }),
-        h("div", { class: "contenu", "aria-hidden": "true" }, h("span", { class: "anneau", html: ICI.jouer }), h("span", { class: "etiquette", text: "Vidéo en préparation" }))));
+        h("div", { class: "contenu", "aria-hidden": "true" }, h("span", { class: "etiquette", text: "Cette vidéo arrive bientôt" }))));
       return box;
     }
     const pos = prog(f.slug).pos[n] || 0;
@@ -351,7 +369,8 @@
       const panneau = h("div", { class: "fin-video" }, h("div", { class: "contenu" },
         h("p", { class: "titre", text: voir ? "Maintenant, à toi." : "La suite ?" }),
         h("div", { class: "actions" },
-          voir ? h("button", { type: "button", class: "btn principal", onclick: () => { panneau.remove(); voir.scrollIntoView({ behavior: MOINS_DE_MOUVEMENT.matches ? "auto" : "smooth" }); } }, h("span", { text: t("Dis-moi ça") }), icone("bas")) : null,
+          voir ? h("button", { type: "button", class: "btn principal", onclick: () => { panneau.remove(); voir.scrollIntoView({ behavior: MOINS_DE_MOUVEMENT.matches ? "auto" : "smooth" }); } }, h("span", { text: t("Dis-moi ça") }), icone("bas"))
+            : n < f.blocs.length ? h("a", { class: "btn principal", href: `#/${f.slug}/${n + 1}`, onclick: () => marqueFait(f.slug, n) }, h("span", { text: "Bloc suivant" }), icone("fleche")) : null,
           h("button", { type: "button", class: "btn", onclick: () => { panneau.remove(); v.currentTime = 0; v.play(); } }, icone("revoir"), h("span", { text: "Revoir" })))));
       box.append(panneau);
     });

@@ -15,72 +15,93 @@
      "affiche": "SITE-B1-Regarde-ce-que-je-vais-faire-pour-toi.jpg",
      "soustitres": "SITE-B1-Regarde-ce-que-je-vais-faire-pour-toi.srt",
      "duree": 105,
-     "dis_moi": [
-      "Bonjour Claude. Je veux créer mon site et je débute. Explique-moi en trois phrases ce que tu vas faire pour moi."
-     ],
-     "a_toi": "",
+     "dis_moi": [],
+     "a_toi": "Rien pour l'instant : regarde. Dans la vidéo suivante, tu me parles de ton projet, et je construis ton site.",
      "perdu": "Je ne sais pas par où commencer. Guide-moi, une seule question à la fois."
     },
     {
      "titre": "Parle-moi de ton projet, je construis ton site",
      "phrase": "Tu me dis qui tu es, ce que tu fais et pour qui. Je pose les questions, j'écris les textes et je fabrique les pages.",
-     "video": "",
-     "affiche": "",
-     "soustitres": "",
-     "duree": 0,
+     "video": "SITE-B2-Parle-moi-de-ton-projet-v3.mp4",
+     "affiche": "SITE-B2-Parle-moi-de-ton-projet-v3.jpg",
+     "soustitres": "SITE-B2-Parle-moi-de-ton-projet-v3.srt",
+     "duree": 106,
      "dis_moi": [
-      "Je suis [ton métier] à [ta ville]. Je veux un site pour [ce que tu veux]. Pose-moi tes questions une à une, puis construis mon site."
+      "Montre-le-moi comme sur un téléphone.",
+      "Reviens comme avant."
      ],
-     "a_toi": "Ouvre Claude, connecte-toi, colle ta phrase. Ensuite, réponds juste à mes questions.",
-     "perdu": "Je ne m'y retrouve plus. Reprends depuis le début et pose-moi une seule question."
+     "a_toi": "Une seule fois : l'offre Pro de Claude (20 dollars par mois hors taxes, ou 17 dollars par mois si tu paies l'année d'un coup ; le prix en euros s'affiche avant que tu paies), puis l'application Claude sur ton ordinateur. Ensuite, tu parles, tu regardes, tu dis oui ou non.",
+     "perdu": "Je ne m'y retrouve plus. Reprends depuis le début et pose-moi une seule question.",
+     "demande": {
+      "titre": "La demande de départ",
+      "texte": "Bonjour Claude. Je ne connais rien à l'informatique. Je veux un site pour mon activité. C'est toi qui fais tout : les pages, le code, la mise en ligne chez IONOS, puis l'entretien.\n\nTes règles avec moi :\n1. Tu me tutoies. Phrases courtes. Aucun mot technique sans une image de tous les jours.\n2. Une question à la fois. Si je dis « je ne sais pas » ou « choisis pour moi » sur un goût (couleurs, plan, nom), tu choisis, tu me le dis en une phrase, et tu continues. Sur un fait (prix, horaires, adresse), tu laisses une case à remplir.\n3. Tu annonces toujours : « Voilà ce que je fais », « Voilà ce que tu vois » quand il y a quelque chose à voir, puis « Maintenant, à toi : … » ou « Tu n'as rien à faire, regarde ».\n4. Tu ranges tout dans le dossier « mon-site » (crée-le s'il n'existe pas). Très vite, tu me montres une première version dans l'aperçu, puis comme sur un téléphone.\n5. Tu n'inventes rien sur moi. Tu gardes chaque version, pour revenir en arrière.\n6. Rien ne part en ligne, rien ne se paie, aucun compte ne s'ouvre sans mon oui. Je tape moi-même mes mots de passe et mes paiements, jamais ici. Le mot de passe dont tu as besoin pour déposer mon site, je le tape dans une fenêtre de mon ordinateur qui le garde à l'abri.\n7. En ligne : un seul compte IONOS (hébergement, nom de domaine, e-mail). Avant que je paie, vérifie sur ionos.fr le prix TTC du jour, l'engagement, le prix des années suivantes, les options à refuser, et si mon nom est libre. Mon nom de domaine, je le choisis par un oui clair. Guide-moi clic par clic, et attends mon « c'est fait ». Si je suis perdu, remets-moi sur le chemin.\n8. Ajoute un formulaire de contact qui m'arrive par e-mail, les mentions légales, la page de confidentialité et ce qu'il faut pour Google. Vérifie tout en ligne, aussi sur téléphone.\n9. Tiens un carnet de bord dans le dossier : mes choix, ce qui est fait, ce qui reste, jamais un mot de passe. Quand je dirai « On reprend mon site », relis-le. Avant de remettre en ligne un changement, montre-le-moi et attends mon oui.\n\nCommence par ta première question."
+     }
     },
     {
      "titre": "Je mets ton site en ligne",
-     "phrase": "Tu ouvres ton compte IONOS, je fais le reste : ton adresse, ton site, les vérifications.",
+     "phrase": "Tu ouvres ton compte IONOS et tu paies. Moi, je mets ton site en ligne et je vérifie tout.",
      "video": "",
      "affiche": "",
      "soustitres": "",
      "duree": 0,
      "dis_moi": [
-      "Mets mon site en ligne chez IONOS. Dis-moi où appuyer, une étape à la fois."
+      "C'est bon, il me plaît. Mets mon site en ligne.",
+      "Mon idée d'adresse : [ton idée].fr. Elle est libre ?",
+      "C'est fait."
      ],
-     "a_toi": "Crée ton compte IONOS et paie ton offre quand je te le dis. C'est tout.",
+     "a_toi": "Ouvre ton compte IONOS et paie le premier mois : 3,60 € (prix de décembre 2026). Crée ton accès de mise en ligne et active le cadenas. Je te guide clic par clic, et tes mots de passe, c'est toi qui les tapes, jamais ici.",
      "perdu": "Je bloque. Voici ce que je vois à l'écran : [ce que tu vois]. Dis-moi la prochaine étape, une seule."
     },
     {
-     "titre": "Ton site change ? Dis-le-moi",
-     "phrase": "La maintenance et les mises à jour, c'est moi aussi. Tu me le dis, je m'en occupe.",
+     "titre": "La maintenance et les mises à jour, c'est moi aussi",
+     "phrase": "Ton site change ? Tu me le dis, je m'en occupe.",
      "video": "",
      "affiche": "",
      "soustitres": "",
      "duree": 0,
      "cartes": [
       {
+       "titre": "Reprendre",
+       "phrase": "On reprend mon site."
+      },
+      {
        "titre": "Un prix",
-       "phrase": "Change le prix de [ton produit] : il passe à [nouveau prix]."
+       "phrase": "Change le prix de [quoi] : [nouveau prix]."
       },
       {
        "titre": "Une photo",
-       "phrase": "Remplace la photo de la page d'accueil par celle que je t'envoie."
+       "phrase": "Remplace la photo de [quelle page] par la nouvelle photo qui est dans [où elle est]."
       },
       {
        "titre": "Une page",
-       "phrase": "Ajoute une page « [nom de la page] » avec ce texte : [ton texte]."
+       "phrase": "Ajoute une page « [nom de la page] » qui dit : [ce qu'elle doit dire]."
       },
       {
-       "titre": "Tes horaires",
-       "phrase": "Mets à jour mes horaires : [tes nouveaux horaires]."
+       "titre": "Un article",
+       "phrase": "Écris un petit article sur [sujet] et ajoute-le à mon site."
       },
       {
-       "titre": "Une faute",
-       "phrase": "Corrige cette phrase sur la page « [nom de la page] » : [la phrase]."
+       "titre": "Revenir en arrière",
+       "phrase": "Remets la version d'avant."
       },
       {
        "titre": "L'entretien",
-       "phrase": "Fais la visite d'entretien de mon site : vérifie tout, corrige, et dis-moi ce que tu as fait."
+       "phrase": "Fais la visite d'entretien de mon site."
+      },
+      {
+       "titre": "Une panne",
+       "phrase": "Quelque chose ne marche plus : [ce que je vois]. Répare."
+      },
+      {
+       "titre": "Google",
+       "phrase": "Aide-moi à être trouvé sur Google."
+      },
+      {
+       "titre": "Une sauvegarde",
+       "phrase": "Ma clé USB est branchée. Fais une copie de sauvegarde de mon site dessus."
       }
      ],
-     "a_toi": "",
+     "a_toi": "Payer IONOS : il prélève tout seul ton hébergement chaque mois et ton nom de domaine chaque année. Et garder l'abonnement Claude Pro (20 dollars par mois hors taxes) quand tu veux une mise à jour. Tu peux l'arrêter entre deux changements : ton site reste en ligne.",
      "perdu": "Je veux changer [ce que tu veux changer] sur mon site, mais je ne sais pas comment te le dire."
     }
    ]
@@ -107,7 +128,47 @@
   },
   {
    "slug": "youtube",
-   "titre": "Crée et automatise ta chaîne YouTube avec Claude",
+   "titre": "Monte tes vidéos YouTube avec Claude",
+   "phrase": "",
+   "etat": "preparation",
+   "blocs": [
+    {
+     "titre": ""
+    },
+    {
+     "titre": ""
+    },
+    {
+     "titre": ""
+    },
+    {
+     "titre": ""
+    }
+   ]
+  },
+  {
+   "slug": "mails",
+   "titre": "Envoie tes mails avec Claude",
+   "phrase": "",
+   "etat": "preparation",
+   "blocs": [
+    {
+     "titre": ""
+    },
+    {
+     "titre": ""
+    },
+    {
+     "titre": ""
+    },
+    {
+     "titre": ""
+    }
+   ]
+  },
+  {
+   "slug": "reseaux",
+   "titre": "Automatise tes réseaux avec Claude",
    "phrase": "",
    "etat": "preparation",
    "blocs": [

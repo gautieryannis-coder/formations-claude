@@ -308,3 +308,17 @@ body.en-lecture .suite { transform: translateY(115%); opacity: 0; pointer-events
   .barre-mot::after { transform: scaleX(1); }
   .marqueur::after { transform: rotate(-1.4deg) scaleX(1); }
 }
+
+/* La demande de départ (bloc 2) : repliée, copiée en entier */
+.demande .demande-titre { display: block; padding: 24px 26px 0; color: var(--ocre); }
+.demande-corps { position: relative; max-height: 9.6em; overflow: hidden; padding: 12px 26px 6px; font: 500 clamp(17px, 2.2vw, 19px)/1.5 var(--texte);
+  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent); mask-image: linear-gradient(to bottom, #000 55%, transparent); }
+.demande-corps p + p { margin-top: .55em; }
+.demande.ouverte .demande-corps { max-height: none; -webkit-mask-image: none; mask-image: none; }
+.demande-bascule { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 54px; padding: 0 18px; border: 1.5px solid rgba(245,242,236,.35);
+  border-radius: 16px; background: transparent; color: var(--papier); font: 650 18px/1 var(--texte); cursor: pointer; }
+.demande-bascule svg { width: 20px; height: 20px; transition: transform .25s var(--ease); }
+.demande.ouverte .demande-bascule svg { transform: rotate(180deg); }
+.demande-bascule:hover { border-color: var(--ocre); }
+.demande + .phrase { margin-top: 14px; }
+@media (min-width: 760px) { .demande .phrase-pied { grid-template-columns: auto auto; justify-content: start; } }
