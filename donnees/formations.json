@@ -764,20 +764,328 @@
   {
    "slug": "youtube",
    "titre": "Monte tes vidéos YouTube avec Claude",
-   "phrase": "",
-   "etat": "preparation",
+   "phrase": "Tu filmes avec ton téléphone. Claude monte ta vidéo, écrit les sous-titres, prépare la miniature, les titres et un Short ; tu l'envoies sur YouTube.",
+   "etat": "ouvert",
+   "fin": "Tu as filmé et parlé, Claude a monté. Et pour ta prochaine vidéo, tu sais quoi lui dire.",
    "blocs": [
     {
-     "titre": ""
+     "titre": "Regarde ce que je vais faire pour toi",
+     "phrase": "Ce n'est pas toi qui vas monter tes vidéos, c'est moi. Regarde comment.",
+     "dis_moi": [],
+     "a_toi": "Rien pour l'instant : regarde. Puis filme une vidéo, et vérifie ton ordinateur et ton abonnement Claude Pro.",
+     "perdu": "Je ne sais pas par où commencer. Guide-moi, une seule question à la fois.",
+     "mission": {
+      "titre": "Avant de passer au bloc 2",
+      "etapes": [
+       {
+        "fait": "Filme une vidéo avec ton téléphone.",
+        "aide": "Quelques minutes suffisent. Parle comme à un ami. Les ratés, je les coupe."
+       },
+       {
+        "fait": "Vérifie ton ordinateur.",
+        "aide": "Un Mac avec une puce Apple et macOS 15 ou plus récent (menu Pomme › « À propos de ce Mac » : tu y lis « Puce » et le numéro de macOS), ou un PC sous Windows."
+       },
+       {
+        "fait": "Vérifie ton abonnement Claude Pro.",
+        "aide": "20 dollars par mois, hors taxes, avec l'application Claude. Tu as suivi le cours Site ? Tu as déjà les deux. Sinon, regarde le début du bloc 2 du cours Site."
+       }
+      ],
+      "fini": "C'est fait ? Tu es prêt. Je monte ta vidéo."
+     },
+     "video": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v1.mp4",
+     "affiche": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v1.jpg",
+     "soustitres": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v1.srt",
+     "duree": 151
     },
     {
-     "titre": ""
+     "titre": "Donne-moi ta vidéo, je la monte",
+     "phrase": "Tu mets ta vidéo dans Documents. J'installe deux outils gratuits avec toi, je coupe les blancs et les ratés, puis j'écris les sous-titres.",
+     "dis_moi": [
+      "Je ne sais pas mettre ma vidéo sur mon ordinateur. J'ai un [iPhone / téléphone Android] et un [Mac / PC]. Guide-moi.",
+      "À [minute : seconde], j'ai dit « [le bon mot] ». Corrige.",
+      "Montre-moi ma vidéo avec les sous-titres."
+     ],
+     "a_toi": "Mettre ta vidéo dans Documents, remplir ton panier, copier ton message, dire oui aux deux outils gratuits, puis regarder ta vidéo sous-titrée en entier.",
+     "perdu": "Je suis perdu dans l'installation. Voici ce que je vois : [copie le texte du Terminal, ou une capture d'écran]. Dis-moi quoi faire, une étape à la fois.",
+     "demande": {
+      "titre": "La demande de départ",
+      "texte": "Bonjour Claude. Je ne connais rien au montage. Je filme mes vidéos, et c'est toi qui les montes pour YouTube : les coupes, les sous-titres, la miniature, le titre, la description et un Short.\n\nTes règles avec moi :\n1. Tu me tutoies. Phrases courtes. Aucun mot technique sans une image de tous les jours.\n2. Une question à la fois. Si je dis « je ne sais pas » ou « choisis pour moi », tu choisis, tu me le dis en une phrase, et tu continues.\n3. Tu annonces toujours : « Voilà ce que je fais », « Voilà ce que tu vois » quand il y a quelque chose à voir, puis « Maintenant, à toi : … » ou « Tu n'as rien à faire, regarde ».\n4. Tu ranges tout dans le dossier « mes-videos » (crée-le s'il n'existe pas). Tu ne touches jamais à ma vidéo d'origine : tu travailles sur une copie.\n5. S'il te faut un outil gratuit, dis-moi son nom, à quoi il sert, sa taille et combien de temps ça prend, et attends mon oui. Installe-le toi-même si tu peux. Si un mot de passe est demandé, guide-moi : c'est moi qui le tape, jamais ici.\n6. Tu ne peux pas regarder une vidéo comme moi : dis-moi comment tu fais pour la comprendre.\n7. Tu enlèves les blancs et les ratés, sans couper mes mots, et tu le vérifies. Tu me dis ce que tu as coupé, et tu me montres le résultat.\n8. Tu fais les sous-titres en français. Chaque mot dont tu n'es pas sûr, tu me le signales avec l'heure, pour que je l'écoute.\n9. Tu me proposes 3 titres, une miniature, une description avec des chapitres, et un Short vertical tiré du meilleur moment.\n10. Rien ne part sur internet sans moi. C'est moi qui envoie la vidéo sur YouTube : tu me prépares une fiche à copier-coller, et tu me dis quoi répondre à la question sur l'IA.\n11. Tu tiens un carnet de bord dans le dossier : mes choix, mon style, ce qui est fait. Quand je dirai « Monte ma nouvelle vidéo », tu le relis et tu fais pareil.\n12. Dès le début, dis-moi en quelques lignes simples ce que tu crées toi-même pour ma chaîne : logo, bannière, petite intro animée sans musique, miniatures, Shorts, sous-titres dans d'autres langues, images dessinées. Dis-moi aussi franchement ce que tu ne fais pas seul : une image ou une vidéo qui ont l'air vraies. Pour ça, il faut un outil en plus, par exemple le connecteur Canva, que j'ajoute moi-même avec le « + » à côté de la zone où j'écris. Dis-moi lequel, son prix du jour vérifié sur son site, et ce que je réponds à la question sur l'IA, puis attends mon oui. C'est moi qui ouvre le compte et qui paie. La musique, on la prend dans la bibliothèque audio gratuite de YouTube.\n\nCommence par cette présentation, puis demande-moi où est ma vidéo."
+     },
+     "panier": {
+      "titre": "Remplis ton panier",
+      "intro": "Voici tout ce que je peux faire pour ta vidéo et ta chaîne. Coche ce que tu veux. Je m'occupe du reste.",
+      "couleurs": {
+       "titre": "Tes couleurs",
+       "choix": [
+        {
+         "nom": "Chaleur",
+         "phrase": "des couleurs chaudes : terre cuite, crème et brun",
+         "teintes": [
+          "#B5532A",
+          "#F2E3CC",
+          "#4A2A1A"
+         ]
+        },
+        {
+         "nom": "Nature",
+         "phrase": "des couleurs nature : vert, sable et blanc",
+         "teintes": [
+          "#2E6B4A",
+          "#E9DFC7",
+          "#FFFFFF"
+         ]
+        },
+        {
+         "nom": "Océan",
+         "phrase": "des couleurs océan : bleu nuit, bleu clair et blanc",
+         "teintes": [
+          "#12355B",
+          "#8FC1E3",
+          "#FFFFFF"
+         ]
+        },
+        {
+         "nom": "Douceur",
+         "phrase": "des couleurs douces : rose poudré, beige et prune",
+         "teintes": [
+          "#E3A6A1",
+          "#F6EBE4",
+          "#5E3A4E"
+         ]
+        },
+        {
+         "nom": "Énergie",
+         "phrase": "des couleurs vives : rouge, jaune et noir",
+         "teintes": [
+          "#D8342B",
+          "#F7C531",
+          "#1A1A1A"
+         ]
+        },
+        {
+         "nom": "Élégance",
+         "phrase": "des couleurs élégantes : noir, blanc et gris",
+         "teintes": [
+          "#111111",
+          "#FFFFFF",
+          "#9A9A9A"
+         ]
+        }
+       ]
+      },
+      "groupes": [
+       {
+        "titre": "Ta vidéo",
+        "items": [
+         {
+          "nom": "Les sous-titres",
+          "phrase": "les sous-titres en français"
+         },
+         {
+          "nom": "Une autre langue",
+          "phrase": "des sous-titres dans une autre langue aussi"
+         },
+         {
+          "nom": "Un Short",
+          "phrase": "un Short vertical, tiré du meilleur moment"
+         },
+         {
+          "nom": "Une musique sous ma voix",
+          "phrase": "une musique sous ma voix : je la choisirai dans la bibliothèque audio de YouTube Studio, une fois ma chaîne créée"
+         }
+        ]
+       },
+       {
+        "titre": "Ta chaîne",
+        "items": [
+         {
+          "nom": "Un logo",
+          "phrase": "un logo pour ma chaîne : montre-moi trois idées, et je choisis"
+         },
+         {
+          "nom": "Une bannière",
+          "phrase": "la bannière du haut de ma chaîne"
+         },
+         {
+          "nom": "Une intro animée",
+          "phrase": "une intro de quelques secondes, sans musique, avec mon nom qui s'anime"
+         }
+        ]
+       },
+       {
+        "titre": "Pour YouTube",
+        "items": [
+         {
+          "nom": "Une miniature lisible sur téléphone",
+          "phrase": "une miniature qui se lit en tout petit, sur téléphone : montre-moi deux idées"
+         },
+         {
+          "nom": "Trois titres",
+          "phrase": "trois titres, et je choisis"
+         },
+         {
+          "nom": "La description",
+          "phrase": "une description avec des chapitres"
+         }
+        ]
+       },
+       {
+        "titre": "Des images en plus",
+        "items": [
+         {
+          "nom": "Une image dessinée",
+          "phrase": "une image que tu dessines pour ma vidéo"
+         },
+         {
+          "nom": "Une image ou une vidéo réaliste",
+          "phrase": "une image ou quelques secondes de vidéo qui ont l'air vraies, et ce que je réponds à la question de YouTube sur l'IA",
+          "outil": true
+         }
+        ]
+       }
+      ],
+      "note": "Avec un outil en plus. Je te dis lequel, et son prix, avant. Tu décides.",
+      "demande_titre": "Ton message est prêt",
+      "demande_intro": "Copie-le, colle-le dans l'application Claude, et appuie sur Entrée. Ton panier est dedans.",
+      "entete": "Mon panier, ce que je veux pour ma vidéo et ma chaîne :"
+     },
+     "mission": {
+      "titre": "Avant de passer au bloc 3",
+      "etapes": [
+       {
+        "fait": "Mets ta vidéo dans ton dossier « Documents ».",
+        "aide": "Tu ne sais pas faire ? Écris-le-moi dans l'application Claude : je te guide."
+       },
+       {
+        "fait": "Remplis ton panier, juste en dessous.",
+        "aide": "Sur ton ordinateur, coche tout ce que tu veux pour ta vidéo et ta chaîne.",
+        "vers": "dis-moi"
+       },
+       {
+        "fait": "Copie ton message et colle-le dans l'application.",
+        "aide": "Clique sur « Code », choisis « Documents », colle, puis Entrée. Je te demande où est ta vidéo : réponds « Documents ».",
+        "vers": "message"
+       },
+       {
+        "fait": "Dis oui aux deux outils gratuits.",
+        "aide": "Sur Mac : ouvre le Terminal (Commande + Espace, tape « Terminal », Entrée), colle la ligne que je te donne, puis Entrée. Le Mac demande le mot de passe de ta session : tape-le dans le Terminal. Rien ne s'affiche, c'est normal. Puis Entrée à chaque demande, et attends. Ton mot de passe ne va jamais dans notre conversation."
+       },
+       {
+        "fait": "Écoute chaque passage que je te signale.",
+        "aide": "Dis-moi le bon mot, et je corrige le sous-titre."
+       },
+       {
+        "fait": "Regarde ta vidéo sous-titrée, en entier.",
+        "aide": "Rythmée ou posée ? Dis-le-moi une fois : je le note dans mon carnet."
+       }
+      ],
+      "fini": "Ta vidéo est montée et sous-titrée ? On prépare tout pour YouTube."
+     },
+     "video": "YOUTUBE-B2-Donne-moi-ta-video-je-la-monte-v1.mp4",
+     "affiche": "YOUTUBE-B2-Donne-moi-ta-video-je-la-monte-v1.jpg",
+     "soustitres": "YOUTUBE-B2-Donne-moi-ta-video-je-la-monte-v1.srt",
+     "duree": 160
     },
     {
-     "titre": ""
+     "titre": "Je prépare tout pour YouTube",
+     "phrase": "Miniature, trois titres, description avec chapitres, Short : je range tout dans une fiche. Toi, tu crées ta chaîne et tu envoies ta vidéo.",
+     "dis_moi": [
+      "Fais-moi la miniature, trois titres, la description avec les chapitres, et un Short.",
+      "Je n'ai pas encore de chaîne. Guide-moi pas à pas.",
+      "Donne-moi le lien pour valider ma chaîne par SMS."
+     ],
+     "a_toi": "Demander ta fiche, choisir ton titre, regarder ton Short, créer ta chaîne, puis envoyer ta vidéo dans YouTube Studio. Ton mot de passe Google se tape chez Google, jamais dans notre conversation.",
+     "perdu": "[capture d'écran] Je suis perdu dans YouTube. Voici ce que je vois. Dis-moi où cliquer, une étape à la fois.",
+     "mission": {
+      "titre": "Avant de passer au bloc 4",
+      "etapes": [
+       {
+        "fait": "Demande-moi ta fiche.",
+        "aide": "Écris : « Fais-moi la miniature, trois titres, la description avec les chapitres, et un Short. » Les phrases à copier sont en dessous.",
+        "vers": "dis-moi"
+       },
+       {
+        "fait": "Choisis ton titre, et regarde ton Short.",
+        "aide": "Dis oui seulement s'il te plaît."
+       },
+       {
+        "fait": "Crée ta chaîne, et valide-la par SMS.",
+        "aide": "Sur YouTube, connecté : ta photo en haut à droite › « Paramètres » › « Ajouter ou gérer des chaînes » › « Créer une chaîne », puis un nom. Je te donne le lien pour le SMS. Ton mot de passe Google se tape chez Google, jamais dans notre conversation."
+       },
+       {
+        "fait": "Envoie ta vidéo et ton Short dans YouTube Studio.",
+        "aide": "Colle le titre et la description de ma fiche, ajoute la miniature et les sous-titres. Question sur l'IA : « Non » pour un montage, des sous-titres, un titre ou une miniature ; « Oui » si ta vidéo montre ou fait entendre une personne, un lieu ou une musique faux mais réalistes, fabriqués par une IA. Perdu ? Envoie-moi une capture de ton écran."
+       }
+      ],
+      "fini": "Ta vidéo est sur YouTube ? On passe aux suivantes."
+     },
+     "video": "YOUTUBE-B3-Je-prepare-tout-pour-YouTube-v1.mp4",
+     "affiche": "YOUTUBE-B3-Je-prepare-tout-pour-YouTube-v1.jpg",
+     "soustitres": "YOUTUBE-B3-Je-prepare-tout-pour-YouTube-v1.srt",
+     "duree": 153
     },
     {
-     "titre": ""
+     "titre": "Chaque vidéo, c'est moi aussi",
+     "phrase": "Tu filmes, tu mets ta vidéo dans Documents, tu m'écris « Monte ma nouvelle vidéo. » Je relis mon carnet de bord et je fais pareil.",
+     "cartes": [
+      {
+       "titre": "Nouvelle vidéo",
+       "phrase": "Monte ma nouvelle vidéo. Elle est dans Documents."
+      },
+      {
+       "titre": "Un autre rythme",
+       "phrase": "Fais pareil que la dernière fois, mais plus [rythmé / posé]."
+      },
+      {
+       "titre": "Des Shorts",
+       "phrase": "Tire [nombre] Shorts de ma vidéo « [titre] ». Son fichier est dans Documents."
+      },
+      {
+       "titre": "Mes statistiques",
+       "phrase": "[capture de YouTube Studio] Voici mes statistiques. Qu'est-ce que tu y vois ? Que dois-je essayer pour ma prochaine vidéo ?"
+      },
+      {
+       "titre": "Une autre miniature",
+       "phrase": "Propose-moi une autre miniature pour « [titre] »."
+      },
+      {
+       "titre": "Une faute",
+       "phrase": "Dans ma vidéo « [titre] », il y a une faute dans [les sous-titres / la description] : [la faute]. Corrige, et dis-moi où remplacer le texte dans YouTube Studio."
+      },
+      {
+       "titre": "De la musique",
+       "phrase": "J'ai mis un morceau de la bibliothèque audio de YouTube dans Documents : [nom du fichier]. Mets-le sous ma voix. La mention à citer : [mention donnée par YouTube]."
+      },
+      {
+       "titre": "De la place",
+       "phrase": "Range mes vidéos, et dis-moi ce qu'on peut effacer. N'efface rien sans mon oui."
+      }
+     ],
+     "a_toi": "Filmer, mettre ta vidéo dans Documents, puis l'envoyer sur YouTube avec ma fiche. Rien de plus à ouvrir ni à payer : l'abonnement Claude Pro suffit.",
+     "perdu": "On reprend mes vidéos. Relis ton carnet de bord, et dis-moi où on en est.",
+     "mission": {
+      "titre": "Pour finir",
+      "etapes": [
+       {
+        "fait": "Filme ta deuxième vidéo, et écris-moi « Monte ma nouvelle vidéo. »",
+        "aide": "Mets-la d'abord dans « Documents ». Je relis mon carnet, et je fais pareil. Choisis une carte en dessous.",
+        "vers": "dis-moi"
+       },
+       {
+        "fait": "Envoie-moi une capture de tes statistiques.",
+        "aide": "Dans YouTube Studio. Je te dis ce que j'y vois, et je te propose un essai pour ta prochaine vidéo."
+       },
+       {
+        "fait": "Demande-moi des Shorts tirés d'une ancienne vidéo.",
+        "aide": "Remets son fichier dans « Documents ». Un Short par moment fort."
+       }
+      ],
+      "fini": "Bravo. Tu filmes, je monte, et ta chaîne avance."
+     },
+     "video": "YOUTUBE-B4-Chaque-video-c-est-moi-aussi-v1.mp4",
+     "affiche": "YOUTUBE-B4-Chaque-video-c-est-moi-aussi-v1.jpg",
+     "soustitres": "YOUTUBE-B4-Chaque-video-c-est-moi-aussi-v1.srt",
+     "duree": 123
     }
    ]
   },
