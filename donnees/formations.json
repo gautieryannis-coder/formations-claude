@@ -395,20 +395,369 @@
   {
    "slug": "appli",
    "titre": "Crée ton application avec Claude",
-   "phrase": "",
-   "etat": "preparation",
+   "phrase": "Tu parles de ton idée. Claude fabrique ton application et la met en ligne ; tu l'installes sur ton téléphone.",
+   "etat": "ouvert",
+   "fin": "Tu as parlé, Claude a fait le reste. Et quand ton application change, tu sais quoi lui dire.",
    "blocs": [
     {
-     "titre": ""
+     "titre": "Regarde ce que je vais faire pour toi",
+     "phrase": "Ce n'est pas toi qui vas faire ton application, c'est moi. Regarde comment.",
+     "video": "APPLI-B1-Regarde-ce-que-je-vais-faire-pour-toi-v6.mp4",
+     "affiche": "APPLI-B1-Regarde-ce-que-je-vais-faire-pour-toi-v6.jpg",
+     "soustitres": "APPLI-B1-Regarde-ce-que-je-vais-faire-pour-toi-v6.srt",
+     "duree": 136,
+     "dis_moi": [],
+     "a_toi": "Rien pour l'instant : regarde. Il te faudra l'application Claude avec l'abonnement Pro (20 dollars par mois hors taxes) : si tu as suivi le cours Site, tu as déjà les deux.",
+     "perdu": "Je ne sais pas par où commencer. Guide-moi, une seule question à la fois.",
+     "mission": {
+      "titre": "Avant de passer au bloc 2",
+      "etapes": [
+       {
+        "fait": "Dis en une phrase à quoi sert ton application, et pour qui.",
+        "aide": "Par exemple : « Mes clients notent leurs séances de sport. » Note-la, tu me la donneras au bloc 2."
+       },
+       {
+        "fait": "Mets ton logo et tes photos dans un seul dossier, si tu en as.",
+        "aide": "Tu n'as rien ? Ce n'est pas grave, je m'en occupe."
+       },
+       {
+        "fait": "Vérifie ton abonnement Claude Pro.",
+        "aide": "Et l'application Claude sur ton ordinateur. Tu as suivi le cours Site ? Tu as déjà les deux. Sinon, regarde le début du bloc 2 du cours Site."
+       }
+      ],
+      "fini": "C'est fait ? Tu es prêt. On construit ton application."
+     }
     },
     {
-     "titre": ""
+     "titre": "Parle-moi de ton idée, je construis ton application",
+     "phrase": "Tu me dis à quoi elle sert et pour qui. Je pose les questions, je dessine l'icône et je fabrique les écrans.",
+     "video": "APPLI-B2-Parle-moi-de-ton-idee-v6.mp4",
+     "affiche": "APPLI-B2-Parle-moi-de-ton-idee-v6.jpg",
+     "soustitres": "APPLI-B2-Parle-moi-de-ton-idee-v6.srt",
+     "duree": 159,
+     "dis_moi": [
+      "Rends mon appli responsive : belle et facile à utiliser sur les petits et les grands téléphones, iPhone et Android. Vérifie chaque écran en petit et en grand, corrige, puis montre-moi.",
+      "Ajoute [ce que tu veux], et montre-moi.",
+      "Remets la version d'avant."
+     ],
+     "a_toi": "Remplis ton panier, copie ton message, colle-le dans l'application Claude. Ensuite, tu réponds à mes questions, tu regardes, tu dis oui ou non.",
+     "perdu": "Je ne m'y retrouve plus. Reprends depuis le début et pose-moi une seule question.",
+     "demande": {
+      "titre": "La demande de départ",
+      "texte": "Bonjour Claude. Je ne connais rien à l'informatique. Je veux une petite application pour le téléphone. C'est toi qui fais tout : l'appli, son icône, la mise en ligne chez IONOS, puis l'entretien.\n\nTes règles avec moi :\n1. Tu me tutoies. Phrases courtes. Aucun mot technique sans une image de tous les jours.\n2. Une question à la fois. Si je dis « je ne sais pas » ou « choisis pour moi » sur un goût (couleurs, nom, icône), tu choisis, tu me le dis en une phrase, et tu continues. Sur un fait (prix, horaires), tu laisses une case à remplir.\n3. Tu annonces toujours : « Voilà ce que je fais », « Voilà ce que tu vois » quand il y a quelque chose à voir, puis « Maintenant, à toi : … » ou « Tu n'as rien à faire, regarde ».\n4. Tu ranges tout dans le dossier « mon-appli » (crée-le s'il n'existe pas). Très vite, tu me montres une première version comme sur un téléphone. Mon appli doit être responsive : belle et facile à utiliser sur les petits et les grands téléphones, iPhone et Android. Tu la vérifies en petit et en grand écran, au début et après chaque changement, et tu me montres. Sur mon vrai téléphone, c'est moi qui regarde.\n5. L'appli fait une seule chose, bien. Trois écrans au plus. Elle s'utilise au pouce.\n6. Elle s'installe sur l'écran d'accueil d'un iPhone et d'un Android, avec son icône et son nom.\n7. Ce qu'on note dedans reste dans le téléphone de celui qui s'en sert. Explique-moi ce que ça veut dire. Ajoute « Sauvegarder » et « Remettre ma sauvegarde ». Une mise à jour ne doit jamais effacer ces notes.\n8. Si mes clients doivent m'écrire, ajoute un formulaire qui m'arrive par e-mail, avec la phrase obligatoire sur leurs données.\n9. Rien ne part en ligne, rien ne se paie, aucun compte ne s'ouvre sans mon oui. Je tape moi-même mes mots de passe et mes paiements, jamais ici. Avant la mise en ligne, vérifie mon adresse. Si j'ai déjà un site chez IONOS, range l'appli à côté, avec le même accès de mise en ligne. Sinon, vérifie sur ionos.fr le prix TTC du jour et guide-moi clic par clic.\n10. Une fois en ligne, vérifie qu'elle s'installe, puis explique-moi comment l'installer sur iPhone et sur Android, geste par geste. Ensuite, on ne change plus jamais son adresse.\n11. Tu gardes chaque version et tu tiens un carnet de bord dans le dossier (jamais un mot de passe). Quand je dirai « On reprend mon appli », relis-le.\n12. Dès le début, dis-moi en quelques lignes simples ce que tu crées toi-même pour mon appli : icône, logo, textes, couleurs, dessins, recadrage de mes photos sur une copie, petite animation à l'ouverture, boutons (m'appeler, venir me voir), formulaire. Dis-moi aussi franchement ce que tu ne fais pas seul : une newsletter, la prise de rendez-vous, le paiement en ligne, une image qui a l'air vraie. Pour ça, il faut un outil en plus : un compte chez un service, ou un connecteur que j'ajoute moi-même avec le « + » à côté de la zone où j'écris (pour une image, par exemple Canva). Pour chaque outil, dis-moi lequel et son prix du jour, vérifié sur son site, puis attends mon oui. Ce que j'ai déjà, demande-le-moi au fil de tes questions.\n\nCommence par cette présentation, puis pose ta première question."
+     },
+     "panier": {
+      "titre": "Remplis ton panier",
+      "intro": "Voici tout ce que je peux mettre dans ton application. Coche ce que tu veux. Je m'occupe du reste.",
+      "couleurs": {
+       "titre": "Tes couleurs",
+       "choix": [
+        {
+         "nom": "Chaleur",
+         "phrase": "des couleurs chaudes : terre cuite, crème et brun",
+         "teintes": [
+          "#B5532A",
+          "#F2E3CC",
+          "#4A2A1A"
+         ]
+        },
+        {
+         "nom": "Nature",
+         "phrase": "des couleurs nature : vert, sable et blanc",
+         "teintes": [
+          "#2E6B4A",
+          "#E9DFC7",
+          "#FFFFFF"
+         ]
+        },
+        {
+         "nom": "Océan",
+         "phrase": "des couleurs océan : bleu nuit, bleu clair et blanc",
+         "teintes": [
+          "#12355B",
+          "#8FC1E3",
+          "#FFFFFF"
+         ]
+        },
+        {
+         "nom": "Douceur",
+         "phrase": "des couleurs douces : rose poudré, beige et prune",
+         "teintes": [
+          "#E3A6A1",
+          "#F6EBE4",
+          "#5E3A4E"
+         ]
+        },
+        {
+         "nom": "Énergie",
+         "phrase": "des couleurs vives : rouge, jaune et noir",
+         "teintes": [
+          "#D8342B",
+          "#F7C531",
+          "#1A1A1A"
+         ]
+        },
+        {
+         "nom": "Élégance",
+         "phrase": "des couleurs élégantes : noir, blanc et gris",
+         "teintes": [
+          "#111111",
+          "#FFFFFF",
+          "#9A9A9A"
+         ]
+        }
+       ]
+      },
+      "groupes": [
+       {
+        "titre": "Ton image",
+        "items": [
+         {
+          "nom": "Une icône",
+          "phrase": "une icône pour l'écran d'accueil : montre-moi trois idées, et je choisis"
+         },
+         {
+          "nom": "Un logo",
+          "phrase": "un logo : montre-moi trois idées, et je choisis"
+         },
+         {
+          "nom": "Mes photos",
+          "phrase": "mes photos, recadrées et bien placées : je te dirai dans quel dossier elles sont"
+         },
+         {
+          "nom": "Des dessins",
+          "phrase": "des dessins pour mes écrans"
+         },
+         {
+          "nom": "Une animation à l'ouverture",
+          "phrase": "une petite animation de mon logo quand on ouvre l'appli"
+         },
+         {
+          "nom": "Une image réaliste",
+          "phrase": "une image qui a l'air vraie",
+          "outil": true
+         }
+        ]
+       },
+       {
+        "titre": "Tes écrans",
+        "items": [
+         {
+          "nom": "Une appli belle sur tous les téléphones",
+          "phrase": "une appli responsive : belle et facile à utiliser sur les petits et les grands téléphones, iPhone et Android"
+         },
+         {
+          "nom": "Tous les textes",
+          "phrase": "tous les textes, écrits par toi avec mes réponses"
+         },
+         {
+          "nom": "Mes tarifs",
+          "phrase": "un écran avec mes tarifs"
+         },
+         {
+          "nom": "Les questions fréquentes",
+          "phrase": "un écran de questions fréquentes"
+         },
+         {
+          "nom": "Un mode sombre",
+          "phrase": "un mode sombre, plus doux le soir"
+         },
+         {
+          "nom": "Une autre langue",
+          "phrase": "mon appli dans une autre langue aussi"
+         }
+        ]
+       },
+       {
+        "titre": "Garder le contact",
+        "items": [
+         {
+          "nom": "Une newsletter",
+          "phrase": "une newsletter : un endroit où on laisse son e-mail pour recevoir mes nouvelles",
+          "outil": true
+         },
+         {
+          "nom": "Un formulaire pour m'écrire",
+          "phrase": "un formulaire pour m'écrire, qui m'arrive par e-mail"
+         },
+         {
+          "nom": "Un bouton pour m'appeler",
+          "phrase": "un bouton pour m'appeler en un geste"
+         },
+         {
+          "nom": "Un bouton WhatsApp",
+          "phrase": "un bouton WhatsApp"
+         },
+         {
+          "nom": "Mes réseaux sociaux",
+          "phrase": "les liens vers mes réseaux sociaux"
+         }
+        ]
+       },
+       {
+        "titre": "Vendre et accueillir",
+        "items": [
+         {
+          "nom": "La prise de rendez-vous",
+          "phrase": "la prise de rendez-vous en ligne",
+          "outil": true
+         },
+         {
+          "nom": "Le paiement en ligne",
+          "phrase": "le paiement en ligne",
+          "outil": true
+         },
+         {
+          "nom": "Mon adresse et mes horaires",
+          "phrase": "mon adresse, un bouton pour venir me voir, et mes horaires"
+         }
+        ]
+       }
+      ],
+      "note": "Avec un outil en plus. Je te dis lequel, et son prix, avant. Tu décides.",
+      "demande_titre": "Ton message est prêt",
+      "demande_intro": "Copie-le, colle-le dans l'application Claude, et appuie sur Entrée. Ton panier est dedans.",
+      "entete": "Mon panier, ce que je veux dans mon application :"
+     },
+     "mission": {
+      "titre": "Avant de passer au bloc 3",
+      "etapes": [
+       {
+        "fait": "Remplis ton panier, juste en dessous.",
+        "aide": "Sur ton ordinateur, coche tout ce que tu veux dans ton application.",
+        "vers": "dis-moi"
+       },
+       {
+        "fait": "Copie ton message et colle-le dans l'application Claude.",
+        "aide": "Clique sur « Code », choisis « Documents », colle, puis Entrée. Je commence tout de suite.",
+        "vers": "message"
+       },
+       {
+        "fait": "Réponds à mes questions.",
+        "aide": "Avec tes mots. Si tu ne sais pas, écris : « Choisis pour moi. »"
+       },
+       {
+        "fait": "Regarde ton application, et dis-moi ce qu'il faut changer.",
+        "aide": "Autant de fois que tu veux, jusqu'à ce qu'elle te plaise."
+       },
+       {
+        "fait": "Demande-moi : « Rends mon appli responsive. »",
+        "aide": "Ça veut dire : belle et facile à utiliser sur les petits et les grands téléphones, iPhone et Android. La phrase à copier est en dessous.",
+        "vers": "phrases"
+       }
+      ],
+      "fini": "Ton application est prête et elle te plaît ? On la met en ligne."
+     }
     },
     {
-     "titre": ""
+     "titre": "Je la mets en ligne, tu l'installes sur ton téléphone",
+     "phrase": "Je range ton application à côté de ton site chez IONOS. Toi, tu l'installes en quelques gestes, et tes clients aussi.",
+     "video": "APPLI-B3-Je-la-mets-en-ligne-v6.mp4",
+     "affiche": "APPLI-B3-Je-la-mets-en-ligne-v6.jpg",
+     "soustitres": "APPLI-B3-Je-la-mets-en-ligne-v6.srt",
+     "duree": 147,
+     "dis_moi": [
+      "C'est bon, elle me plaît. Mets mon application en ligne, à côté de mon site.",
+      "C'est fait.",
+      "Écris-moi le message pour mes clients, avec le lien et les étapes pour installer l'application."
+     ],
+     "a_toi": "Pas encore de compte IONOS ? Ouvre-le et paie l'hébergement, comme au bloc 3 du cours Site. Ensuite, installe ton application sur ton téléphone : les gestes sont dans ta mission, juste au-dessus. Installe d'abord, note ensuite.",
+     "perdu": "Je bloque à l'installation. Voici ce que je vois sur mon téléphone : [ce que tu vois]. Dis-moi la prochaine étape, une seule.",
+     "mission": {
+      "titre": "Avant de passer au bloc 4",
+      "etapes": [
+       {
+        "fait": "Dans l'application Claude, écris-moi : « Mets mon application en ligne. »",
+        "aide": "Les phrases à copier sont en dessous.",
+        "vers": "dis-moi"
+       },
+       {
+        "fait": "Pas de compte IONOS ? Ouvre-le, et paie.",
+        "aide": "Comme au bloc 3 du cours Site : je te guide clic par clic. Tes mots de passe, c'est toi qui les tapes, jamais dans notre conversation. Ton site est déjà chez IONOS ? Rien à payer en plus."
+       },
+       {
+        "fait": "Installe ton application sur ton téléphone.",
+        "aide": "iPhone : Safari › « ••• » (ou directement « Partager ») › « Sur l'écran d'accueil » › « Ouvrir comme app web » activé › « Ajouter ». Android : Chrome › « ⋮ » › « Installer et créer un raccourci » › « Installer » (Chrome plus ancien : « Ajouter à l'écran d'accueil »)."
+       },
+       {
+        "fait": "Note quelque chose dedans.",
+        "aide": "Installe d'abord, note ensuite : tes notes sont au bon endroit dès le départ."
+       },
+       {
+        "fait": "Envoie le lien à tes clients, avec mon petit message.",
+        "aide": "Demande-le-moi : le lien et les étapes pour installer ton application.",
+        "vers": "dis-moi"
+       }
+      ],
+      "fini": "L'icône est sur ton téléphone, et ton application s'ouvre ? Elle est en ligne."
+     }
     },
     {
-     "titre": ""
+     "titre": "Les mises à jour et l'entretien, c'est moi aussi",
+     "phrase": "Ton application change ? Tu me le dis, je m'en occupe. Les notes de chacun restent.",
+     "video": "APPLI-B4-Les-mises-a-jour-c-est-moi-aussi-v6.mp4",
+     "affiche": "APPLI-B4-Les-mises-a-jour-c-est-moi-aussi-v6.jpg",
+     "soustitres": "APPLI-B4-Les-mises-a-jour-c-est-moi-aussi-v6.srt",
+     "duree": 136,
+     "cartes": [
+      {
+       "titre": "Reprendre",
+       "phrase": "On reprend mon appli."
+      },
+      {
+       "titre": "Un ajout",
+       "phrase": "Ajoute [un bouton, une case] pour [ce qu'il doit faire]."
+      },
+      {
+       "titre": "Un changement",
+       "phrase": "Change [la couleur, un texte] : [ce que tu veux]."
+      },
+      {
+       "titre": "Revenir en arrière",
+       "phrase": "Remets la version d'avant."
+      },
+      {
+       "titre": "L'entretien",
+       "phrase": "Fais la visite d'entretien de mon appli."
+      },
+      {
+       "titre": "Une panne",
+       "phrase": "Quelque chose ne marche plus sur [iPhone / Android] : [ce que je vois]. Répare."
+      },
+      {
+       "titre": "Nouveau téléphone",
+       "phrase": "Un client a changé de téléphone. Écris-moi le message pour l'aider à remettre sa sauvegarde."
+      },
+      {
+       "titre": "Une sauvegarde",
+       "phrase": "Ma clé USB est branchée. Fais une copie de sauvegarde de mon appli dessus."
+      }
+     ],
+     "a_toi": "Payer IONOS (l'hébergement chaque mois et le nom de domaine chaque année, prélevés tout seuls) et garder l'abonnement Claude Pro (20 dollars par mois hors taxes) quand tu veux une mise à jour. Rappeler à tes clients de toucher « Sauvegarder ».",
+     "perdu": "Je veux changer [ce que tu veux changer] dans mon appli, mais je ne sais pas comment te le dire. Aide-moi.",
+     "mission": {
+      "titre": "Pour finir",
+      "etapes": [
+       {
+        "fait": "Demande-moi un premier changement.",
+        "aide": "Un bouton, une couleur, une phrase. Choisis une carte en dessous.",
+        "vers": "dis-moi"
+       },
+       {
+        "fait": "Rappelle à tes clients de toucher « Sauvegarder ».",
+        "aide": "C'est leur bouton qui protège leurs notes. Moi, je ne les vois pas."
+       },
+       {
+        "fait": "Branche une clé USB, et demande-moi une copie de ton application.",
+        "aide": "Écris-moi : « Fais une copie de sauvegarde de mon appli sur ma clé. »"
+       },
+       {
+        "fait": "Note la visite d'entretien dans ton agenda, chaque mois.",
+        "aide": "Ce jour-là, écris-moi : « Fais la visite d'entretien de mon appli. »"
+       }
+      ],
+      "fini": "Bravo. Tu as ton application, sur ton téléphone, et tu sais la faire vivre."
+     }
     }
    ]
   },
