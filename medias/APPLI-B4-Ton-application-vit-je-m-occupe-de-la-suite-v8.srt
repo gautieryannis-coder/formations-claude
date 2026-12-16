@@ -1,0 +1,233 @@
+1
+00:00:01,590 --> 00:00:03,296
+Ton application est en ligne.
+
+2
+00:00:03,340 --> 00:00:06,869
+Elle va vivre : un bouton qui manque,
+une couleur à changer.
+
+3
+00:00:07,100 --> 00:00:09,220
+Tu me le demandes, et je m'en occupe.
+
+4
+00:00:09,260 --> 00:00:11,910
+Je travaille quand tu me parles, pas
+tout seul.
+
+5
+00:00:11,950 --> 00:00:14,020
+Pour me retrouver, même dans 6 mois,
+
+6
+00:00:14,060 --> 00:00:16,680
+ouvre l'application
+Claude sur ton ordinateur.
+
+7
+00:00:16,720 --> 00:00:17,980
+Clique sur « Code ».
+
+8
+00:00:18,400 --> 00:00:20,400
+Choisis ton dossier « Documents ».
+
+9
+00:00:20,540 --> 00:00:23,128
+Puis écris :
+« On reprend mon application. »
+
+10
+00:00:23,750 --> 00:00:26,670
+Je relis mon carnet de bord,
+et je sais où on en est.
+
+11
+00:00:26,710 --> 00:00:28,270
+Dis-moi ce que tu veux changer.
+
+12
+00:00:28,310 --> 00:00:30,010
+Je fais le changement, je te le montre,
+
+13
+00:00:30,050 --> 00:00:32,403
+et je le mets en ligne quand tu dis oui.
+
+14
+00:00:32,500 --> 00:00:36,029
+Ça ne te plaît plus ?
+Écris : « Remets la version d'avant. »
+
+15
+00:00:36,160 --> 00:00:37,870
+Sur le web, la nouvelle version arrive
+
+16
+00:00:37,910 --> 00:00:40,616
+quand on rouvre
+ton application avec internet.
+
+17
+00:00:40,810 --> 00:00:44,640
+Dans les magasins, je fabrique
+la nouvelle version, et je l'envoie.
+
+18
+00:00:44,680 --> 00:00:47,510
+Apple et Google la relisent,
+comme la première fois.
+
+19
+00:00:47,550 --> 00:00:49,470
+Puis les téléphones la reçoivent.
+
+20
+00:00:49,510 --> 00:00:52,230
+Dans les deux cas,
+les notes de chacun restent.
+
+21
+00:00:52,270 --> 00:00:54,035
+Je ne touche jamais au carnet.
+
+22
+00:00:54,180 --> 00:00:55,940
+Ton application vient de ton site ?
+
+23
+00:00:55,980 --> 00:00:58,430
+Elle ne change pas toute
+seule quand ton site change.
+
+24
+00:00:58,470 --> 00:01:00,999
+Dis-moi ce qui est nouveau :
+je le reporte.
+
+25
+00:01:01,060 --> 00:01:04,460
+Apple ou Google refuse une version ?
+Copie-moi leur message.
+
+26
+00:01:04,500 --> 00:01:07,735
+Je te l'explique simplement,
+je corrige, et on renvoie.
+
+27
+00:01:08,100 --> 00:01:09,790
+Un avis arrive dans un magasin ?
+
+28
+00:01:09,830 --> 00:01:11,320
+Je te prépare une réponse.
+
+29
+00:01:11,360 --> 00:01:14,270
+Tu la lis, et elle part
+seulement quand tu dis oui.
+
+30
+00:01:14,310 --> 00:01:17,070
+Une fois par mois,
+demande-moi la visite d'entretien.
+
+31
+00:01:17,110 --> 00:01:18,463
+J'essaie chaque bouton.
+
+32
+00:01:18,660 --> 00:01:22,060
+Je vérifie que tout s'ouvre,
+sur iPhone et sur Android.
+
+33
+00:01:22,270 --> 00:01:24,910
+Je regarde ce qu'Apple
+et Google demandent de nouveau.
+
+34
+00:01:24,950 --> 00:01:27,690
+Par exemple, chaque année,
+Google veut que l'application
+
+35
+00:01:27,730 --> 00:01:30,530
+suive les nouveaux Android :
+je m'en occupe.
+
+36
+00:01:30,640 --> 00:01:32,360
+Et je te dis ce que j'ai trouvé.
+
+37
+00:01:32,400 --> 00:01:33,871
+Ce qui reste à ta charge.
+
+38
+00:01:34,010 --> 00:01:36,970
+Pour le web : chez IONOS,
+l'hébergement chaque mois,
+
+39
+00:01:37,010 --> 00:01:39,069
+et ton nom de domaine chaque année.
+
+40
+00:01:39,370 --> 00:01:43,000
+Pour les magasins : Apple,
+99 dollars chaque année.
+
+41
+00:01:43,250 --> 00:01:46,180
+Si tu arrêtes, plus personne
+ne peut la télécharger.
+
+42
+00:01:46,220 --> 00:01:47,660
+Google, rien de plus.
+
+43
+00:01:48,000 --> 00:01:49,430
+Expo reste gratuit.
+
+44
+00:01:49,550 --> 00:01:52,400
+Et pour que je travaille,
+l'abonnement Claude Pro.
+
+45
+00:01:52,440 --> 00:01:53,440
+À toi de jouer.
+
+46
+00:01:53,950 --> 00:01:57,850
+Pour finir, tu vas faire ça :
+demande-moi un premier changement.
+
+47
+00:01:58,300 --> 00:02:01,740
+Rappelle à ceux qui s'en
+servent de toucher « Sauvegarder ».
+
+48
+00:02:01,780 --> 00:02:04,990
+Note la visite d'entretien
+dans ton agenda, chaque mois.
+
+49
+00:02:05,030 --> 00:02:09,260
+Et si tu es dans les magasins, note
+aussi la date de renouvellement d'Apple.
+
+50
+00:02:09,300 --> 00:02:11,660
+Quand c'est fait, bravo :
+tu as ton application,
+
+51
+00:02:11,700 --> 00:02:13,570
+et tu sais la faire vivre.
+

@@ -60,6 +60,7 @@
 
   // ---------- Données ----------
   let F = [];            // les formations, dans l'ordre
+  let GUIDES = {};       // les pas à pas (Claude, IONOS…), répétés dans chaque formation qui en a besoin
   const parSlug = {};
   const ouverte = f => f.etat === "ouvert" && f.blocs.length > 0;
 
@@ -117,7 +118,7 @@
     if (p.length === 1 || !ouverte(f)) return { vue: "formation", f };
     if (p[1] === "fin") return { vue: "fin", f };
     const n = parseInt(p[1], 10);
-    if (n >= 1 && n <= f.blocs.length && String(n) === p[1]) return { vue: "bloc", f, n };
+    if (n >= 1 && n <= f.blocs.length && String(n) === p[1]) return { vue: "bloc", f, n, porte: (f.blocs[n - 1].portes || []).find(x => x.slug === p[2]) };
     return { vue: "formation", f };
   }
 
@@ -127,7 +128,7 @@
     hashAffiche = location.hash;
     const r = lisAdresse();
     let page;
-    if (r.vue === "bloc") page = vueBloc(r.f, r.n);
+    if (r.vue === "bloc") page = r.f.blocs[r.n - 1].portes && !r.porte ? vuePortes(r.f, r.n) : vueBloc(r.f, r.n, r.porte);
     else if (r.vue === "fin") page = vueFin(r.f);
     else if (r.vue === "formation") page = vueFormation(r.f);
     else page = vueAccueil();
@@ -246,7 +247,7 @@
       const n = i + 1, ok = ouverte(f) && b.titre;
       const meta = h("div", { class: "meta" });
       if (estFait(f.slug, n)) meta.append(h("span", { class: "coche" }, icone("coche")), h("span", { text: "Fait" }));
-      else meta.append(h("span", { text: !ok ? "En préparation" : b.video ? `Vidéo · ${duree(b.duree)}` : "Vidéo en préparation" }));
+      else meta.append(h("span", { text: !ok ? "En préparation" : b.portes ? (b.portes.every(x => x.video) ? `${b.portes.length} vidéos, au choix` : "Vidéos en préparation") : b.video ? `Vidéo · ${duree(b.duree)}` : "Vidéo en préparation" }));
       const corps = [h("span", { class: "n", "aria-hidden": "true", text: String(n) }),
         h("h2", { class: "titre" }, h("span", { class: "vh", text: `Bloc ${n} : ` }), t(b.titre || "Titre à venir")),
         b.phrase ? h("p", { text: t(b.phrase) }) : null, meta];
@@ -262,8 +263,36 @@
   }
 
   // ---------- Page d'un bloc ----------
-  function vueBloc(f, n) {
-    const b = f.blocs[n - 1], N = f.blocs.length;
+  // Un bloc peut avoir plusieurs portes (« portes » : le web, les magasins) : l'élève choisit d'abord, puis chaque porte a sa vidéo et sa mission.
+  function vuePortes(f, n) {
+    const b = f.blocs[n - 1], N = f.blocs.length, tab = b.tableau;
+    marqueVu(f.slug, n);
+    document.title = `Bloc ${n} · ${t(b.titre)} · ${t(f.titre)}`;
+    const page = h("div", { class: "page bloc-page" });
+    page.append(h("div", { class: "bloc-nav" },
+      h("a", { class: "retour", href: "#/" + f.slug }, icone("retour"), h("span", { text: `Voir les ${N} blocs` })),
+      h("div", { class: "ou" }, h("span", { class: "etiquette" }, "Bloc ", h("b", { text: String(n) }), ` sur ${N}`), etapes(f, n))));
+    page.append(h("header", { class: "bloc-tete" }, h("h1", { class: "titre", text: t(b.titre) }), b.phrase ? h("p", { text: t(b.phrase) }) : null));
+    page.append(h("div", { class: "portes" }, ...b.portes.map(x => h("a", { class: "porte", href: `#/${f.slug}/${n}/${x.slug}` },
+      h("h2", { class: "titre", text: t(x.titre) }), h("p", { text: t(x.phrase) }),
+      h("span", { class: "porte-pied" }, h("span", { text: x.video ? `Vidéo · ${duree(x.duree)}` : "Vidéo en préparation" }), h("span", { class: "fleche" }, icone("fleche")))))));
+    if (tab) page.append(blocTableau(tab));
+    page.append(barreSuite({ href: `#/${f.slug}/${n}/${b.portes[0].slug}`, haut: "Commencer", bas: t(b.portes[0].titre) }));
+    return page;
+  }
+  // Deux choix côte à côte, en mots simples ; au téléphone, chaque ligne s'empile.
+  function blocTableau(tab) {
+    const [, a, z] = tab.colonnes;
+    return h("section", { class: "choix", id: "choix", "aria-labelledby": "titre-choix" },
+      h("h2", { class: "titre dis-titre", id: "titre-choix", text: t(tab.titre) }), h("p", { class: "dis-sous", text: t(tab.intro) }),
+      h("ul", { class: "choix-conseils" }, ...tab.conseils.map(c => h("li", {}, icone("main"), h("span", { text: t(c) })))),
+      h("div", { class: "choix-lignes" }, ...tab.lignes.map(l => h("div", { class: "choix-ligne" }, h("h3", { text: t(l[0]) }),
+        h("div", {}, h("span", { class: "etiquette", text: t(a) }), h("p", { text: t(l[1]) })),
+        h("div", {}, h("span", { class: "etiquette", text: t(z) }), h("p", { text: t(l[2]) }))))));
+
+  }
+  function vueBloc(f, n, porte) {
+    const b = porte ? Object.assign({ cle: `${n}-${porte.slug}`, autres: f.blocs[n - 1].portes.filter(x => x !== porte) }, porte) : f.blocs[n - 1], N = f.blocs.length;
     marqueVu(f.slug, n);
     document.title = `Bloc ${n} · ${t(b.titre)} · ${t(f.titre)}`;
     const page = h("div", { class: "page bloc-page" });
@@ -275,6 +304,7 @@
       b.phrase ? h("p", { text: t(b.phrase) }) : null));
     page.append(ecran(f, b, n));
     const finMission = b.mission ? blocMission(f, b, n, page) : null;
+    if ((b.guides || []).length) page.append(blocGuides(b.guides));
 
     const phrases = (b.dis_moi || []).filter(Boolean).slice(0, 3);
     const cartes = (b.cartes || []).filter(c => c && c.phrase);
@@ -304,6 +334,8 @@
     if (finMission) page.append(finMission);
     if (b.perdu) page.append(blocPerdu(b.perdu));
 
+    if (b.autres) page.append(h("div", { class: "portes autres" }, ...b.autres.map(x => h("a", { class: "porte", href: `#/${f.slug}/${n}/${x.slug}` },
+      h("span", { class: "etiquette", text: "L’autre choix" }), h("h2", { class: "titre", text: t(x.titre) }), h("span", { class: "porte-pied" }, h("span", { text: "Voir l’autre vidéo" }), h("span", { class: "fleche" }, icone("fleche")))))));
     const suivant = n < N
       ? { href: `#/${f.slug}/${n + 1}`, haut: "Bloc suivant", bas: `Bloc ${n + 1} · ${t(f.blocs[n].titre)}` }
       : { href: `#/${f.slug}/fin`, haut: "J’ai fini", bas: "La fin de la formation" };
@@ -330,7 +362,7 @@
   function blocMission(f, b, n, page) {
     const m = b.mission, N = f.blocs.length, pr = prog(f.slug);
     if (!pr.mission) pr.mission = {};
-    const coches = pr.mission[n] = pr.mission[n] || [];
+    const coches = pr.mission[b.cle || n] = pr.mission[b.cle || n] || [];
     const va = id => { const e = document.getElementById(id); if (e) e.scrollIntoView({ behavior: MOINS_DE_MOUVEMENT.matches ? "auto" : "smooth" }); };
     const liste = h("ol", { class: "mission-liste" });
     const reste = h("p", { class: "mission-reste", role: "status" });
@@ -417,6 +449,14 @@
     return [h("p", { class: "dis-sous", text: t(pa.intro) }), boite,
       h("h2", { class: "titre cartes-titre", id: "message", text: t(pa.demande_titre) }), h("p", { class: "dis-sous", text: t(pa.demande_intro) }), carte];
   }
+  // Les pas à pas, écrits en entier dans CHAQUE formation (elles se vendent séparément) : on touche un titre, les étapes s'ouvrent.
+  function blocGuides(cles) {
+    const sec = h("section", { class: "guides", id: "guides", "aria-labelledby": "titre-guides" }, h("h2", { class: "titre dis-titre", id: "titre-guides", text: t("Pas à pas :") }));
+    cles.map(c => GUIDES[c]).filter(Boolean).forEach((g, i) => sec.append(h("details", { class: "guide", open: i === 0 && cles.length === 1 ? "" : null },
+      h("summary", {}, h("span", { class: "guide-titre" }, h("b", { text: t(g.titre) }), h("small", { text: t(g.duree) })), icone("bas")),
+      h("ol", {}, ...g.etapes.map(e => h("li", {}, h("span", { text: t(e) })))))));
+    return sec;
+  }
   function blocPerdu(phrase) {
     const boite = h("div", { class: "perdu-boite", id: "perdu-boite", hidden: true },
       h("p", { text: "Dis-moi simplement :" }), h("p", { class: "citation", html: "« " + avecTrous(phrase) + " »" }), boutonCopier(t(phrase)));
@@ -447,6 +487,7 @@
   let videoActive = null;
   function arreteVideo() { if (videoActive) { try { videoActive.pause(); } catch (e) {} videoActive = null; } document.body.classList.remove("en-lecture"); }
   function ecran(f, b, n) {
+    const cle = b.cle || n;
     const box = h("div", { class: "ecran", id: "video" });
     if (!b.video) {
       box.append(h("div", { class: "ecran-prepa", role: "img", "aria-label": "Cette vidéo arrive bientôt" },
@@ -454,7 +495,7 @@
         h("div", { class: "contenu", "aria-hidden": "true" }, h("span", { class: "etiquette", text: "Cette vidéo arrive bientôt" }))));
       return box;
     }
-    const pos = prog(f.slug).pos[n] || 0;
+    const pos = prog(f.slug).pos[cle] || 0;
     const v = h("video", { preload: "none", playsinline: true, poster: url(b.affiche) || null, src: url(b.video) });
     if (b.soustitres) {
       const piste = h("track", { kind: "subtitles", srclang: "fr", label: "Français" });
@@ -468,9 +509,9 @@
     v.addEventListener("pause", () => document.body.classList.remove("en-lecture"));
     v.addEventListener("ended", () => document.body.classList.remove("en-lecture"));
     let dernier = 0;
-    v.addEventListener("timeupdate", () => { if (Math.abs(v.currentTime - dernier) > 3) { dernier = v.currentTime; prog(f.slug).pos[n] = Math.floor(dernier); sauve(); } });
+    v.addEventListener("timeupdate", () => { if (Math.abs(v.currentTime - dernier) > 3) { dernier = v.currentTime; prog(f.slug).pos[cle] = Math.floor(dernier); sauve(); } });
     v.addEventListener("ended", () => {
-      prog(f.slug).pos[n] = 0; sauve();
+      prog(f.slug).pos[cle] = 0; sauve();
       // En plein écran, on en sort : la suite se choisit sur la page.
       try { if (document.fullscreenElement) document.exitFullscreen(); else if (v.webkitDisplayingFullscreen) v.webkitExitFullscreen(); } catch (e) {}
       const voir = document.getElementById("mission") || document.getElementById("dis-moi");
@@ -525,6 +566,7 @@
   // ---------- Démarrage ----------
   document.querySelector(".saut").addEventListener("click", e => { e.preventDefault(); const m = $("#contenu"); m.focus(); });
   fetch("donnees/formations.json?v=" + encodeURIComponent(CFG.version || "")).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+    GUIDES = d.guides || {};
     F = (d.formations || []).filter(f => f && f.slug && f.titre).map(f => Object.assign({ blocs: [] }, f));
     F.forEach(f => { parSlug[f.slug] = f; });
     affiche({ y: history.state && typeof history.state.y === "number" ? history.state.y : 0 });

@@ -1,0 +1,217 @@
+1
+00:00:01,590 --> 00:00:05,472
+Cette vidéo est pour toi si tu choisis
+l'App Store et Google Play.
+
+2
+00:00:05,700 --> 00:00:06,700
+Le web aussi ?
+
+3
+00:00:06,920 --> 00:00:09,979
+Fais d'abord l'autre vidéo :
+tu l'auras aujourd'hui.
+
+4
+00:00:10,110 --> 00:00:13,404
+Je fabrique ton application
+pour iPhone et pour Android.
+
+5
+00:00:13,590 --> 00:00:16,960
+Je prépare l'icône, les images,
+les textes de la fiche.
+
+6
+00:00:17,440 --> 00:00:21,734
+J'écris ta page de confidentialité :
+ce que ton application garde, et où.
+
+7
+00:00:22,220 --> 00:00:25,985
+Et je prépare chaque réponse
+aux questions d'Apple et de Google.
+
+8
+00:00:26,050 --> 00:00:29,815
+Toi, tu fais seulement ce que personne
+ne peut faire à ta place.
+
+9
+00:00:29,980 --> 00:00:31,190
+Tu ouvres tes trois comptes.
+
+10
+00:00:31,230 --> 00:00:34,090
+Tu tapes tes mots de passe, et ta carte.
+
+11
+00:00:34,310 --> 00:00:35,781
+Tu acceptes les contrats.
+
+12
+00:00:35,990 --> 00:00:37,780
+Je t'accompagne clic par clic.
+
+13
+00:00:38,700 --> 00:00:42,140
+Expo, gratuit : l'atelier
+qui fabrique ton application,
+
+14
+00:00:42,270 --> 00:00:44,300
+même si ton ordinateur est un PC.
+
+15
+00:00:45,160 --> 00:00:47,720
+Apple : 99 dollars par an,
+
+16
+00:00:47,760 --> 00:00:50,113
+et ton vrai nom s'affiche comme vendeur.
+
+17
+00:00:50,480 --> 00:00:54,720
+Google : 25 dollars une fois ;
+il peut demander ta pièce d'identité.
+
+18
+00:00:55,180 --> 00:00:58,709
+Ton nom, ton pays et ton e-mail
+s'affichent dans le magasin.
+
+19
+00:00:58,960 --> 00:01:02,901
+Google vérifie aussi que tu as
+un téléphone Android, même emprunté.
+
+20
+00:01:03,430 --> 00:01:07,610
+Ensuite, tu crées 2 clés,
+une chez Apple, une chez Google.
+
+21
+00:01:07,880 --> 00:01:12,409
+Comme des clés de facteur : avec elles,
+je dépose ton application à ta place.
+
+22
+00:01:12,610 --> 00:01:14,630
+Tu les déposes toi-même
+sur ton compte Expo,
+
+23
+00:01:14,670 --> 00:01:16,494
+jamais dans notre conversation.
+
+24
+00:01:17,470 --> 00:01:21,058
+Chez Google, il faut 12 testeurs,
+avec un téléphone Android :
+
+25
+00:01:21,450 --> 00:01:23,620
+famille, amis, collègues.
+
+26
+00:01:23,840 --> 00:01:25,428
+Jamais de testeurs achetés.
+
+27
+00:01:26,040 --> 00:01:27,452
+Je t'écris l'invitation.
+
+28
+00:01:27,590 --> 00:01:30,820
+Tu ajoutes leurs adresses chez
+Google, et tu envoies le lien.
+
+29
+00:01:30,860 --> 00:01:34,978
+Ils installent ton application,
+et restent inscrits 14 jours de suite.
+
+30
+00:01:35,100 --> 00:01:38,924
+Pendant ces 14 jours, ton application
+est déjà sur ton téléphone.
+
+31
+00:01:39,150 --> 00:01:41,860
+Sers-t'en. Demande l'avis de tes testeurs.
+
+32
+00:01:42,190 --> 00:01:44,308
+Je corrige, et j'envoie la suivante.
+
+33
+00:01:44,880 --> 00:01:48,762
+Google posera des questions sur ce test :
+je prépare tes réponses.
+
+34
+00:01:48,920 --> 00:01:51,410
+Puis tu demandes à sortir :
+Google examine,
+
+35
+00:01:51,450 --> 00:01:53,340
+en général une semaine ou moins.
+
+36
+00:01:54,200 --> 00:01:56,612
+Chez Apple, pas de testeurs obligatoires.
+
+37
+00:01:56,940 --> 00:01:59,270
+Tu installes l'application
+TestFlight sur ton iPhone,
+
+38
+00:01:59,310 --> 00:02:00,960
+pour essayer la tienne.
+
+39
+00:02:01,420 --> 00:02:05,220
+Apple te demande si tu es commerçant :
+je t'explique, tu réponds.
+
+40
+00:02:05,260 --> 00:02:08,554
+Puis tu l'envoies à l'examen :
+souvent moins de 2 jours.
+
+41
+00:02:09,010 --> 00:02:10,010
+À toi de jouer.
+
+42
+00:02:10,560 --> 00:02:13,148
+Avant de passer au bloc 4,
+tu vas faire ça :
+
+43
+00:02:13,470 --> 00:02:15,030
+ouvre tes trois comptes.
+
+44
+00:02:15,350 --> 00:02:17,821
+Vérifie ton téléphone Android chez Google.
+
+45
+00:02:18,120 --> 00:02:19,870
+Crée tes 2 clés avec moi.
+
+46
+00:02:20,360 --> 00:02:22,210
+Invite tes 12 testeurs.
+
+47
+00:02:22,520 --> 00:02:25,226
+Et installe ton application
+sur ton téléphone.
+
+48
+00:02:25,390 --> 00:02:27,802
+Une fois que tu as fini, viens au bloc 4.
+
