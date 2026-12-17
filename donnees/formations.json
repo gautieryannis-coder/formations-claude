@@ -408,11 +408,11 @@
    "blocs": [
     {
      "titre": "Regarde ce que je vais faire pour toi",
-     "phrase": "Je crée une application devant toi, pour l'exemple : un carnet que j'appelle « Mes moments ». Puis je te montre les deux façons de la mettre en ligne.",
-     "video": "APPLI-B1-Regarde-ce-que-je-vais-faire-pour-toi-v8.mp4",
-     "affiche": "APPLI-B1-Regarde-ce-que-je-vais-faire-pour-toi-v8.jpg",
-     "soustitres": "APPLI-B1-Regarde-ce-que-je-vais-faire-pour-toi-v8.srt",
-     "duree": 170,
+     "phrase": "Coach, agent immobilier, influenceur, restaurant… Je crée une application devant toi : celle de Alex, coach sportif. Puis je te montre les deux façons de la mettre en ligne.",
+     "video": "APPLI-B1-Regarde-ce-que-je-vais-faire-pour-toi-v9.mp4",
+     "affiche": "APPLI-B1-Regarde-ce-que-je-vais-faire-pour-toi-v9.jpg",
+     "soustitres": "APPLI-B1-Regarde-ce-que-je-vais-faire-pour-toi-v9.srt",
+     "duree": 186,
      "dis_moi": [],
      "a_toi": "Regarde, puis prends l'abonnement Claude Pro (20 dollars par mois hors taxes) et installe l'application Claude. Les étapes sont en dessous.",
      "perdu": "Je ne sais pas par où commencer. Guide-moi, une seule question à la fois.",
@@ -420,8 +420,8 @@
       "titre": "Avant de passer au bloc 2",
       "etapes": [
        {
-        "fait": "Dis en une phrase à quoi sert ton application, et pour qui.",
-        "aide": "Par exemple : « Je garde mes souvenirs de famille. » Ton sujet à toi, pas une copie de l'exemple. Tu as déjà un site ? Note son adresse : on partira de lui. Tu me donneras tout ça au bloc 2."
+        "fait": "Dis en une phrase ton métier, et ce que tes clients feront dans ton application.",
+        "aide": "Par exemple : « Je suis agent immobilier. Mes clients voient mes biens et demandent une visite. » Tu as déjà un site ? Note son adresse : on partira de lui. Tu me donneras tout ça au bloc 2."
        },
        {
         "fait": "Si tu as un logo et des photos, mets-les dans un seul dossier.",
@@ -441,11 +441,11 @@
     },
     {
      "titre": "On construit ton application",
-     "phrase": "Tu choisis ton sujet et tes morceaux. Je pose les questions, je dessine l'icône, je fabrique les écrans, et tu corriges.",
-     "video": "APPLI-B2-On-construit-ton-application-v8.mp4",
-     "affiche": "APPLI-B2-On-construit-ton-application-v8.jpg",
-     "soustitres": "APPLI-B2-On-construit-ton-application-v8.srt",
-     "duree": 160,
+     "phrase": "Tu choisis ton métier et tes morceaux. Je pose les questions, je dessine l'icône, je fabrique les écrans, et tu corriges.",
+     "video": "APPLI-B2-On-construit-ton-application-v9.mp4",
+     "affiche": "APPLI-B2-On-construit-ton-application-v9.jpg",
+     "soustitres": "APPLI-B2-On-construit-ton-application-v9.srt",
+     "duree": 163,
      "dis_moi": [
       "Rends mon application responsive : belle et facile au pouce sur les petits et les grands téléphones, iPhone et Android. Vérifie chaque écran en petit et en grand, corrige, puis montre-moi.",
       "Ajoute [ce que tu veux], et montre-moi.",
@@ -455,11 +455,11 @@
      "perdu": "Je ne m'y retrouve plus. Reprends depuis le début et pose-moi une seule question.",
      "demande": {
       "titre": "La demande de départ",
-      "texte": "Bonjour Claude. Je ne connais rien à l'informatique. Je veux une vraie application pour le téléphone. C'est toi qui fais tout : l'application, son icône, sa mise en ligne, puis l'entretien. Moi, je te donne mes infos, et je fais seulement ce que personne ne peut faire à ma place.\n\nTes règles avec moi :\n1. Tu me tutoies. Phrases courtes. Aucun mot technique sans une image de tous les jours.\n2. Une question à la fois. Si je dis « je ne sais pas » ou « choisis pour moi » sur un goût (nom, couleurs, icône), tu choisis, tu me le dis en une phrase, et tu continues. Sur un fait (prix, horaires, adresse), tu laisses une case à remplir.\n3. Tu annonces toujours : « Voilà ce que je fais », « Voilà ce que tu vois » quand il y a quelque chose à voir, puis « Maintenant, à toi : … » ou « Tu n'as rien à faire, regarde ».\n4. Tu ranges tout dans le dossier « mon-appli » (crée-le s'il n'existe pas). Tu écris UNE seule application, avec un seul code qui sert au web, à l'iPhone et à Android (Expo). Très vite, tu me la montres sur mon écran, dans un cadre de téléphone. Elle doit être responsive : belle et facile au pouce sur les petits et les grands téléphones, iPhone et Android. Tu la vérifies en petit et en grand, au début et après chaque changement.\n5. Mon sujet et mes morceaux sont à moi : ne recopie pas l'exemple « Mes moments ». Apple refuse les applications qui se ressemblent trop. Trois ou quatre écrans au plus, une chose faite bien.\n6. Ce qu'on garde dedans reste dans le téléphone de celui qui s'en sert. Explique-moi ce que ça veut dire. Ajoute « Sauvegarder » et « Remettre ma sauvegarde ». Une mise à jour ne doit jamais effacer ces notes. Si tu dois ajouter un outil sur mon ordinateur, préviens-moi : mon ordinateur me demandera mon code, je le tape moi-même.\n7. Si quelqu'un doit m'écrire, ajoute un formulaire qui m'arrive par e-mail, avec la phrase obligatoire sur ses données, et dis-moi ce que ça change pour les déclarations d'Apple et de Google.\n8. Avant la mise en ligne, explique-moi en mots simples le choix : le web, les magasins (App Store et Google Play), ou les deux. Prix du jour, délai, ce que la version web ne fait pas. Puis conseille-moi, et attends mon choix. Si je prends les deux, on fait le web d'abord.\n9. Le web : chez IONOS. Vérifie sur ionos.fr le prix TTC du jour, puis guide-moi clic par clic pour ouvrir mon compte, choisir mon adresse, créer mon accès de mise en ligne et activer le cadenas. Si je te dis que j'ai déjà un hébergement, regarde d'abord s'il suffit, pour ne pas me faire payer deux fois. Une fois en ligne, vérifie qu'elle s'installe, puis montre-moi les gestes sur iPhone et sur Android. Ensuite, on ne change plus jamais son adresse.\n10. Les magasins : tu fabriques et tu envoies avec Expo. Tu prépares l'icône, les images de la fiche, les textes, la page de confidentialité (tu me proposes l'endroit le plus simple, vérifié), le lien vers cette page dans l'application, et chaque réponse aux questionnaires d'Apple et de Google, une par une. J'ouvre moi-même mes comptes (Expo, Apple, Google), je paie, j'accepte les contrats, je fais vérifier mon identité et mon téléphone Android. Tu ne crées jamais un compte et tu ne paies jamais à ma place. Les clés qui te permettent d'envoyer, je les crée avec toi et je les dépose moi-même sur mon compte Expo. Au statut de commerçant d'Apple, tu m'expliques, je réponds.\n11. Les testeurs de Google : douze personnes de mon entourage, inscrites quatorze jours de suite. Jamais de testeurs achetés, jamais d'astuce. Tu m'écris l'invitation. Pendant ces jours-là, tu me dis chaque jour quoi faire, tu corriges d'après leurs avis, et tu prépares mes réponses pour la demande de sortie.\n12. Rien ne part en ligne, rien ne se paie, aucun compte ne s'ouvre sans mon oui. Mes mots de passe, mes codes reçus par SMS ou par mail, ma carte et mes clés ne vont jamais dans notre conversation. Avant de me donner un chemin chez Apple, Google, Expo ou IONOS, vérifie-le sur leur aide officielle. Si un bouton n'est pas où tu le dis, je t'envoie une capture de mon écran.\n13. Tu gardes chaque version et tu tiens un carnet de bord dans le dossier (jamais un code ni une clé dedans). Quand je dirai « On reprend mon application », relis-le.\n14. Dès le début, dis-moi en quelques lignes simples tout ce que tu peux mettre dans mon application : pensées, voix, vidéos, photos, rendez-vous et rappels, calendrier, recherche, « il y a un an », ouverture par code ou visage, sauvegarde, icône, logo, couleurs, textes, mode sombre, boutons pour m'appeler ou m'écrire. Dis-moi aussi franchement ce qui demande un outil en plus (une image qui a l'air vraie, le paiement en ligne) : lequel, son prix du jour vérifié sur son site, puis attends mon oui.\n15. Si j'ai déjà un site, demande-moi son adresse et s'il est bien à moi. Lis-le, reprends mes textes, mes couleurs et mes photos, et fais-en une vraie application : pas une simple copie, parce qu'Apple la refuse. Mon site ne bouge pas. Si je veux seulement une icône qui ouvre mon site, dis-moi franchement si mon hébergeur le permet, et fais-le sur le web seulement. Explique-moi aussi que l'application ne change pas toute seule quand mon site change.\n\nCommence par cette présentation, puis pose ta première question."
+      "texte": "Bonjour Claude. Je ne connais rien à l'informatique. Je veux une vraie application pour le téléphone, pour mon métier et pour mes clients. C'est toi qui fais tout : l'application, son icône, sa mise en ligne, puis l'entretien. Moi, je te donne mes infos, et je fais seulement ce que personne ne peut faire à ma place.\n\nTes règles avec moi :\n1. Tu me tutoies. Phrases courtes. Aucun mot technique sans une image de tous les jours.\n2. Une question à la fois. Si je dis « je ne sais pas » ou « choisis pour moi » sur un goût (nom, couleurs, icône), tu choisis, tu me le dis en une phrase, et tu continues. Sur un fait (prix, horaires, adresse), tu laisses une case à remplir.\n3. Tu annonces toujours : « Voilà ce que je fais », « Voilà ce que tu vois » quand il y a quelque chose à voir, puis « Maintenant, à toi : … » ou « Tu n'as rien à faire, regarde ».\n4. Tu ranges tout dans le dossier « mon-appli » (crée-le s'il n'existe pas). Tu écris UNE seule application, avec un seul code qui sert au web, à l'iPhone et à Android (Expo). Très vite, tu me la montres sur mon écran, dans un cadre de téléphone. Elle doit être responsive : belle et facile au pouce sur les petits et les grands téléphones, iPhone et Android. Tu la vérifies en petit et en grand, au début et après chaque changement.\n5. Mon métier, mes services, mes prix et mes photos sont à moi : ne recopie pas l'exemple « Coach Alex », et n'invente jamais un prix, un avis de client ou un résultat. Apple refuse les applications qui se ressemblent trop. Trois ou quatre écrans au plus, une chose faite bien.\n6. Ce que mes clients notent dedans (leurs progrès, leurs favoris) reste dans leur téléphone. Explique-moi ce que ça veut dire. Ajoute « Sauvegarder » et « Remettre ma sauvegarde ». Une mise à jour ne doit jamais effacer ce qu'ils ont noté. Si tu dois ajouter un outil sur mon ordinateur, préviens-moi : mon ordinateur me demandera mon code, je le tape moi-même.\n7. Réserver, demander une visite ou un devis : c'est un formulaire qui m'arrive par e-mail, et je réponds moi-même. Ajoute-le avec la phrase obligatoire sur ses données, et dis-moi ce que ça change pour les déclarations d'Apple et de Google.\n8. Avant la mise en ligne, explique-moi en mots simples le choix : le web, les magasins (App Store et Google Play), ou les deux. Prix du jour, délai, ce que la version web ne fait pas. Puis conseille-moi, et attends mon choix. Si je prends les deux, on fait le web d'abord.\n9. Le web : chez IONOS. Vérifie sur ionos.fr le prix TTC du jour, puis guide-moi clic par clic pour ouvrir mon compte, choisir mon adresse, créer mon accès de mise en ligne et activer le cadenas. Si je te dis que j'ai déjà un hébergement, regarde d'abord s'il suffit, pour ne pas me faire payer deux fois. Une fois en ligne, vérifie qu'elle s'installe, puis montre-moi les gestes sur iPhone et sur Android. Ensuite, on ne change plus jamais son adresse.\n10. Les magasins : tu fabriques et tu envoies avec Expo. Tu prépares l'icône, les images de la fiche, les textes, la page de confidentialité (tu me proposes l'endroit le plus simple, vérifié), le lien vers cette page dans l'application, et chaque réponse aux questionnaires d'Apple et de Google, une par une. J'ouvre moi-même mes comptes (Expo, Apple, Google), je paie, j'accepte les contrats, je fais vérifier mon identité et mon téléphone Android. Tu ne crées jamais un compte et tu ne paies jamais à ma place. Les clés qui te permettent d'envoyer, je les crée avec toi et je les dépose moi-même sur mon compte Expo. Au statut de commerçant d'Apple, tu m'expliques, je réponds.\n11. Les testeurs de Google : douze personnes de mon entourage, inscrites quatorze jours de suite. Jamais de testeurs achetés, jamais d'astuce. Tu m'écris l'invitation. Pendant ces jours-là, tu me dis chaque jour quoi faire, tu corriges d'après leurs avis, et tu prépares mes réponses pour la demande de sortie.\n12. Le paiement : une séance, un repas ou une visite en vrai se paient en dehors du paiement d'Apple et de Google. Mais une vidéo, un programme ou un abonnement vendus et regardés dans l'application doivent en général passer par leur paiement, avec leur commission. Vérifie leurs règles du jour, explique-moi simplement, et attends mon choix.\n13. Si j'ai une société, dis-le-moi avant d'ouvrir les comptes Apple et Google : ils peuvent être à son nom, avec des papiers et des règles différentes. Vérifie sur leur aide officielle.\n14. Rien ne part en ligne, rien ne se paie, aucun compte ne s'ouvre sans mon oui. Mes mots de passe, mes codes reçus par SMS ou par mail, ma carte et mes clés ne vont jamais dans notre conversation. Avant de me donner un chemin chez Apple, Google, Expo ou IONOS, vérifie-le sur leur aide officielle. Si un bouton n'est pas où tu le dis, je t'envoie une capture de mon écran.\n15. Tu gardes chaque version et tu tiens un carnet de bord dans le dossier (jamais un code ni une clé dedans). Quand je dirai « On reprend mon application », relis-le.\n16. Dès le début, dis-moi en quelques lignes simples tout ce que tu peux mettre dans mon application : mes vidéos, mes photos, mes services et leurs prix, réservation ou demande de visite par e-mail, rappel, programme, suivi des progrès, codes promo, favoris, sauvegarde, icône, logo, couleurs, textes, mode sombre, boutons pour m'appeler ou m'écrire. Dis-moi aussi franchement ce qui demande un outil en plus (un agenda qui se remplit tout seul, un espace pour chaque client, des messages envoyés à tous, une image qui a l'air vraie, le paiement en ligne) : lequel, son prix du jour vérifié sur son site, puis attends mon oui.\n17. Si j'ai déjà un site, demande-moi son adresse et s'il est bien à moi. Lis-le, reprends mes textes, mes couleurs et mes photos, et fais-en une vraie application : pas une simple copie, parce qu'Apple la refuse. Mon site ne bouge pas. Si je veux seulement une icône qui ouvre mon site, dis-moi franchement si mon hébergeur le permet, et fais-le sur le web seulement. Explique-moi aussi que l'application ne change pas toute seule quand mon site change.\n18. Si mon contenu change souvent (séances, biens, carte, tarifs), propose-moi de le ranger à un endroit en ligne que l'application relit, pour ne pas repasser par l'examen d'Apple et de Google à chaque fois. Dis-moi ce que ça demande, et ce que ça coûte.\n\nCommence par cette présentation, puis pose ta première question."
      },
      "panier": {
       "titre": "Remplis ton panier",
-      "intro": "Voici tout ce que je peux mettre dans ton application. Coche ce que tu veux, pour ton sujet à toi. Je m'occupe du reste.",
+      "intro": "Choisis d'abord ton métier : je coche pour toi ce qui lui va bien. Puis ajoute ou enlève ce que tu veux. Je m'occupe du reste.",
       "couleurs": {
        "titre": "Tes couleurs",
        "choix": [
@@ -521,6 +521,221 @@
       },
       "groupes": [
        {
+        "titre": "Ton métier",
+        "metier": true,
+        "items": [
+         {
+          "nom": "Coach, sport, bien-être",
+          "phrase": "mon métier : coach (sport ou bien-être)",
+          "coche": [
+           "Mes vidéos",
+           "Mes services avec leurs prix",
+           "Réserver",
+           "Un rappel avant l'heure",
+           "Un programme",
+           "Le suivi des progrès",
+           "Un bouton pour m'appeler"
+          ]
+         },
+         {
+          "nom": "Agent immobilier",
+          "phrase": "mon métier : agent immobilier",
+          "coche": [
+           "Mes photos",
+           "Mon catalogue",
+           "Demander une visite",
+           "Une recherche",
+           "Des favoris",
+           "Un bouton pour m'appeler"
+          ]
+         },
+         {
+          "nom": "Influenceur, créateur",
+          "phrase": "mon métier : influenceur, créateur de contenu",
+          "coche": [
+           "Mes vidéos",
+           "Mes photos",
+           "Mes bons plans et codes promo",
+           "Mes réseaux sociaux",
+           "Des favoris"
+          ]
+         },
+         {
+          "nom": "Restaurant, traiteur",
+          "phrase": "mon métier : restaurant ou traiteur",
+          "coche": [
+           "Mes photos",
+           "Mes services avec leurs prix",
+           "Réserver",
+           "Mes horaires et le plan",
+           "Un bouton pour m'appeler"
+          ]
+         },
+         {
+          "nom": "Boutique",
+          "phrase": "mon métier : boutique",
+          "coche": [
+           "Mes photos",
+           "Mon catalogue",
+           "Mes bons plans et codes promo",
+           "Des favoris",
+           "Mes horaires et le plan",
+           "Un bouton WhatsApp"
+          ]
+         },
+         {
+          "nom": "Coiffure, beauté",
+          "phrase": "mon métier : coiffure ou beauté",
+          "coche": [
+           "Mes photos",
+           "Mes services avec leurs prix",
+           "Réserver",
+           "Un rappel avant l'heure",
+           "Mes horaires et le plan",
+           "Un bouton pour m'appeler"
+          ]
+         },
+         {
+          "nom": "Artisan, dépannage",
+          "phrase": "mon métier : artisan",
+          "coche": [
+           "Mes photos",
+           "Mes services avec leurs prix",
+           "Demander un devis",
+           "Un bouton pour m'appeler",
+           "Un bouton WhatsApp"
+          ]
+         },
+         {
+          "nom": "Formateur, association",
+          "phrase": "mon métier : formateur, école ou association",
+          "coche": [
+           "Mes vidéos",
+           "Un programme",
+           "Réserver",
+           "Un rappel avant l'heure",
+           "Un formulaire pour m'écrire"
+          ]
+         },
+         {
+          "nom": "Un autre métier",
+          "phrase": "mon métier : [écris ton métier]",
+          "coche": [
+           "Mes photos",
+           "Mes services avec leurs prix",
+           "Un bouton pour m'appeler",
+           "Un formulaire pour m'écrire"
+          ]
+         }
+        ]
+       },
+       {
+        "titre": "Ce que tu montres",
+        "items": [
+         {
+          "nom": "Mes vidéos",
+          "phrase": "mes vidéos, à regarder dans l'application"
+         },
+         {
+          "nom": "Mes photos",
+          "phrase": "mes photos, recadrées et bien placées : je te dirai dans quel dossier elles sont"
+         },
+         {
+          "nom": "Mes services avec leurs prix",
+          "phrase": "mes services, avec leurs prix"
+         },
+         {
+          "nom": "Mon catalogue",
+          "phrase": "mon catalogue : mes biens ou mes produits, chacun avec ses photos et sa fiche"
+         },
+         {
+          "nom": "Mes bons plans et codes promo",
+          "phrase": "mes bons plans et mes codes promo, à copier en un geste"
+         },
+         {
+          "nom": "Mes horaires et le plan",
+          "phrase": "mes horaires, mon adresse et le plan pour venir"
+         }
+        ]
+       },
+       {
+        "titre": "Ce que tes clients font",
+        "items": [
+         {
+          "nom": "Réserver",
+          "phrase": "réserver : le client choisit un service et un horaire, je reçois sa demande par e-mail, et je lui réponds"
+         },
+         {
+          "nom": "Demander une visite",
+          "phrase": "demander une visite : la demande m'arrive par e-mail"
+         },
+         {
+          "nom": "Demander un devis",
+          "phrase": "demander un devis, avec une photo si besoin : la demande m'arrive par e-mail"
+         },
+         {
+          "nom": "Un rappel avant l'heure",
+          "phrase": "un rappel avant le rendez-vous (dans les magasins seulement : sur le web, pas de rappel quand l'application est fermée)"
+         },
+         {
+          "nom": "Un programme",
+          "phrase": "un programme à suivre, jour par jour"
+         },
+         {
+          "nom": "Le suivi des progrès",
+          "phrase": "le suivi de leurs progrès, gardé dans leur téléphone"
+         },
+         {
+          "nom": "Des favoris",
+          "phrase": "des favoris, pour retrouver ce qui leur plaît"
+         },
+         {
+          "nom": "Une recherche",
+          "phrase": "une recherche, pour tout retrouver avec un mot"
+         },
+         {
+          "nom": "Sauvegarder",
+          "phrase": "les boutons « Sauvegarder » et « Remettre ma sauvegarde », pour ce que mes clients ont noté"
+         },
+         {
+          "nom": "Un agenda qui se remplit tout seul",
+          "phrase": "un agenda en ligne, où le client prend lui-même un créneau libre",
+          "outil": true
+         },
+         {
+          "nom": "Un espace pour chaque client",
+          "phrase": "un espace pour chaque client, avec son propre accès",
+          "outil": true
+         },
+         {
+          "nom": "Le paiement en ligne",
+          "phrase": "le paiement en ligne",
+          "outil": true
+         }
+        ]
+       },
+       {
+        "titre": "Garder le contact",
+        "items": [
+         {
+          "nom": "Un formulaire pour m'écrire",
+          "phrase": "un formulaire pour m'écrire, qui m'arrive par e-mail"
+         },
+         {
+          "nom": "Un bouton pour m'appeler",
+          "phrase": "un bouton pour m'appeler en un geste"
+         },
+         {
+          "nom": "Un bouton WhatsApp",
+          "phrase": "un bouton WhatsApp"
+         },
+         {
+          "nom": "Mes réseaux sociaux",
+          "phrase": "les liens vers mes réseaux sociaux"
+         }
+        ]
+       },
+       {
         "titre": "Tu as déjà un site ?",
         "items": [
          {
@@ -534,69 +749,6 @@
         ]
        },
        {
-        "titre": "Ce qu'on garde",
-        "items": [
-         {
-          "nom": "Une pensée",
-          "phrase": "écrire une pensée, une note"
-         },
-         {
-          "nom": "Une voix",
-          "phrase": "garder une voix : on parle, l'application enregistre"
-         },
-         {
-          "nom": "Une vidéo",
-          "phrase": "garder une petite vidéo"
-         },
-         {
-          "nom": "Une photo",
-          "phrase": "garder une photo"
-         }
-        ]
-       },
-       {
-        "titre": "Pour s'organiser et retrouver",
-        "items": [
-         {
-          "nom": "Des rendez-vous avec un rappel",
-          "phrase": "des rendez-vous avec un rappel avant l'heure (dans les magasins seulement : sur le web, pas de rappel quand l'application est fermée)"
-         },
-         {
-          "nom": "Un calendrier",
-          "phrase": "un calendrier, pour voir chaque jour ce que j'ai gardé"
-         },
-         {
-          "nom": "Une recherche",
-          "phrase": "une recherche, pour tout retrouver avec un mot"
-         },
-         {
-          "nom": "« Il y a un an »",
-          "phrase": "« Il y a un an, ce jour-là » : ce que j'ai gardé à la même date"
-         },
-         {
-          "nom": "Des catégories",
-          "phrase": "des catégories, par exemple famille, travail, santé"
-         }
-        ]
-       },
-       {
-        "titre": "Pour protéger",
-        "items": [
-         {
-          "nom": "Un code",
-          "phrase": "un code pour ouvrir l'application"
-         },
-         {
-          "nom": "Le visage ou l'empreinte",
-          "phrase": "l'ouverture par le visage ou l'empreinte (dans les magasins seulement)"
-         },
-         {
-          "nom": "Sauvegarder",
-          "phrase": "les boutons « Sauvegarder » et « Remettre ma sauvegarde »"
-         }
-        ]
-       },
-       {
         "titre": "Ton image",
         "items": [
          {
@@ -606,10 +758,6 @@
          {
           "nom": "Un logo",
           "phrase": "un logo : montre-moi trois idées, et je choisis"
-         },
-         {
-          "nom": "Mes photos",
-          "phrase": "mes photos, recadrées et bien placées : je te dirai dans quel dossier elles sont"
          },
          {
           "nom": "Des dessins",
@@ -646,32 +794,6 @@
           "phrase": "mon application dans une autre langue aussi"
          }
         ]
-       },
-       {
-        "titre": "Garder le contact",
-        "items": [
-         {
-          "nom": "Un formulaire pour m'écrire",
-          "phrase": "un formulaire pour m'écrire, qui m'arrive par e-mail"
-         },
-         {
-          "nom": "Un bouton pour m'appeler",
-          "phrase": "un bouton pour m'appeler en un geste"
-         },
-         {
-          "nom": "Un bouton WhatsApp",
-          "phrase": "un bouton WhatsApp"
-         },
-         {
-          "nom": "Mes réseaux sociaux",
-          "phrase": "les liens vers mes réseaux sociaux"
-         },
-         {
-          "nom": "Le paiement en ligne",
-          "phrase": "le paiement en ligne",
-          "outil": true
-         }
-        ]
        }
       ],
       "note": "Avec un outil en plus. Je te dis lequel, et son prix, avant. Tu décides.",
@@ -684,7 +806,7 @@
       "etapes": [
        {
         "fait": "Remplis ton panier, juste en dessous.",
-        "aide": "Sur ton ordinateur, coche les morceaux que tu veux. Ton sujet à toi : Apple refuse une application qui ressemble trop aux autres.",
+        "aide": "Sur ton ordinateur, choisis ton métier, puis coche les morceaux que tu veux. Tes services et tes photos à toi : Apple refuse une application qui ressemble trop aux autres.",
         "vers": "dis-moi"
        },
        {
@@ -717,14 +839,14 @@
        "slug": "web",
        "titre": "Sur le web, le jour même",
        "phrase": "Tu ouvres ton compte IONOS, je te guide. Je mets ton application en ligne, et tu l'installes en trois gestes. Tu veux aussi les magasins ? Commence par ici.",
-       "video": "APPLI-B3-WEB-Sur-le-web-le-jour-meme-v8.mp4",
-       "affiche": "APPLI-B3-WEB-Sur-le-web-le-jour-meme-v8.jpg",
-       "soustitres": "APPLI-B3-WEB-Sur-le-web-le-jour-meme-v8.srt",
-       "duree": 170,
+       "video": "APPLI-B3-WEB-Sur-le-web-le-jour-meme-v9.mp4",
+       "affiche": "APPLI-B3-WEB-Sur-le-web-le-jour-meme-v9.jpg",
+       "soustitres": "APPLI-B3-WEB-Sur-le-web-le-jour-meme-v9.srt",
+       "duree": 172,
        "dis_moi": [
         "C'est bon, elle me plaît. Mets mon application sur le web.",
         "C'est fait.",
-        "Écris-moi le message pour partager mon application, avec le lien et les gestes pour l'installer."
+        "Écris-moi le message pour mes clients, avec le lien et les gestes pour installer mon application."
        ],
        "a_toi": "Ouvre ton compte IONOS et paie le premier mois : 3,60 € (prix de décembre 2026). Crée ton accès et active le cadenas. Puis installe ton application sur ton téléphone.",
        "perdu": "Je bloque à l'installation. Voici ce que je vois sur mon téléphone : [ce que tu vois]. Dis-moi la prochaine étape, une seule.",
@@ -751,8 +873,8 @@
           "aide": "iPhone : Safari › « ••• » (ou directement « Partager ») › « Sur l'écran d'accueil » › « Ouvrir comme app web » activé › « Ajouter ». Android : Chrome › « ⋮ » › « Installer et créer un raccourci » › « Installer »."
          },
          {
-          "fait": "Note quelque chose dedans.",
-          "aide": "Installe d'abord, note ensuite : tes notes sont au bon endroit dès le départ."
+          "fait": "Essaie chaque bouton, comme un client.",
+          "aide": "Envoie-toi une demande de réservation, et regarde si elle arrive bien dans ta boîte mail. Tes clients, eux, installent d'abord, et notent ensuite."
          },
          {
           "fait": "Tu veux aussi les magasins ? Regarde l'autre vidéo du bloc 3.",
@@ -770,16 +892,16 @@
        "slug": "magasins",
        "titre": "Dans l'App Store et Google Play",
        "phrase": "Je fabrique, je prépare et j'envoie. Toi, tu ouvres tes comptes, tu paies, tu acceptes, tu invites tes testeurs. Je t'accompagne clic par clic.",
-       "video": "APPLI-B3-MAGASINS-Dans-l-App-Store-et-Google-Play-v8.mp4",
-       "affiche": "APPLI-B3-MAGASINS-Dans-l-App-Store-et-Google-Play-v8.jpg",
-       "soustitres": "APPLI-B3-MAGASINS-Dans-l-App-Store-et-Google-Play-v8.srt",
-       "duree": 150,
+       "video": "APPLI-B3-MAGASINS-Dans-l-App-Store-et-Google-Play-v9.mp4",
+       "affiche": "APPLI-B3-MAGASINS-Dans-l-App-Store-et-Google-Play-v9.jpg",
+       "soustitres": "APPLI-B3-MAGASINS-Dans-l-App-Store-et-Google-Play-v9.srt",
+       "duree": 147,
        "dis_moi": [
         "Je choisis les magasins. Dis-moi par quel compte je commence, et guide-moi clic par clic.",
         "Mon compte [Expo, Apple ou Google] est ouvert. Quelle est l'étape suivante ?",
         "Écris-moi le message pour inviter mes douze testeurs."
        ],
-       "a_toi": "Ouvrir et payer tes comptes (Apple 99 dollars par an, Google 25 dollars une fois, Expo gratuit), accepter les contrats, vérifier un téléphone Android, créer tes 2 clés avec moi, inviter 12 proches. Jamais de mot de passe ici.",
+       "a_toi": "Ouvrir et payer tes comptes (Apple 99 dollars par an, Google 25 dollars une fois, Expo gratuit), accepter les contrats, vérifier un téléphone Android, créer tes 2 clés avec moi, inviter 12 testeurs. Jamais de mot de passe ici.",
        "perdu": "Je suis chez [Apple, Google ou Expo] et je ne sais pas quoi faire. Voici ce que je vois : [ce que tu vois]. Dis-moi la prochaine étape, une seule.",
        "mission": {
         "titre": "Avant de passer au bloc 4",
@@ -790,11 +912,11 @@
          },
          {
           "fait": "Ouvre ton compte Apple Developer.",
-          "aide": "99 dollars par an, affichés dans ta monnaie au moment de payer. Ton vrai nom s'affiche comme vendeur : pas de surnom. Ton identifiant Apple doit avoir la double vérification."
+          "aide": "99 dollars par an, affichés dans ta monnaie au moment de payer. Ton vrai nom s'affiche comme vendeur : pas de surnom. Ton identifiant Apple doit avoir la double vérification. Tu as une société ? Dis-le-moi avant : le compte peut être à son nom."
          },
          {
           "fait": "Ouvre ton compte Google Play Console.",
-          "aide": "25 dollars une seule fois, compte personnel, 18 ans au moins. Google peut demander ta pièce d'identité. Ton nom, ton pays et ton e-mail s'affichent dans le magasin."
+          "aide": "25 dollars une seule fois. Ici, c'est un compte personnel, 18 ans au moins. Tu as une société ? Dis-le-moi avant. Google peut demander ta pièce d'identité. Ton nom, ton pays et ton e-mail s'affichent dans le magasin."
          },
          {
           "fait": "Vérifie ton téléphone Android chez Google.",
@@ -806,7 +928,7 @@
          },
          {
           "fait": "Invite tes douze testeurs.",
-          "aide": "Famille, amis, collègues, avec un téléphone Android et un compte Google. Jamais de testeurs achetés. Ils restent inscrits 14 jours de suite. Demande-moi le message d'invitation : la phrase est en dessous.",
+          "aide": "Famille, amis, clients, avec un téléphone Android et un compte Google. Jamais de testeurs achetés. Ils restent inscrits 14 jours de suite. Demande-moi le message d'invitation : la phrase est en dessous.",
           "vers": "dis-moi"
          },
          {
@@ -853,12 +975,7 @@
         "Oui."
        ],
        [
-        "Ouvrir par le visage ou l'empreinte",
-        "Non : on l'ouvre avec un code.",
-        "Oui."
-       ],
-       [
-        "Les notes de chacun",
+        "Ce que tes clients notent",
         "Gardées par le navigateur du téléphone. Il peut les effacer si l'application ne sert plus ou si le téléphone manque de place : « Sauvegarder » est indispensable.",
         "Gardées dans le téléphone tant que l'application y est. « Sauvegarder » sert pour changer de téléphone."
        ],
@@ -874,19 +991,19 @@
        ]
       ],
       "conseils": [
-       "Tu la veux aujourd'hui, pour toi et quelques proches ? Le web.",
-       "Tu veux qu'on la trouve en cherchant son nom, avec les rappels et le visage ? Les magasins, et le web d'abord pour l'avoir tout de suite.",
+       "Tu la veux aujourd'hui, et tu donneras le lien toi-même à tes clients ? Le web.",
+       "Tu veux que de nouveaux clients la trouvent en cherchant son nom, avec les rappels ? Les magasins, et le web d'abord pour l'avoir tout de suite.",
        "Tu hésites ? Commence par le web. Les magasins pourront venir plus tard, avec la même application."
       ]
      }
     },
     {
      "titre": "Ton application vit, je m'occupe de la suite",
-     "phrase": "Un changement, un refus, un avis, l'entretien : tu me le dis, je m'en occupe. Les notes de chacun restent.",
-     "video": "APPLI-B4-Ton-application-vit-je-m-occupe-de-la-suite-v8.mp4",
-     "affiche": "APPLI-B4-Ton-application-vit-je-m-occupe-de-la-suite-v8.jpg",
-     "soustitres": "APPLI-B4-Ton-application-vit-je-m-occupe-de-la-suite-v8.srt",
-     "duree": 136,
+     "phrase": "Un prix qui change, un service à ajouter, un refus, un avis, l'entretien : tu me le dis, je m'en occupe. Ce que tes clients ont noté reste là.",
+     "video": "APPLI-B4-Ton-application-vit-je-m-occupe-de-la-suite-v9.mp4",
+     "affiche": "APPLI-B4-Ton-application-vit-je-m-occupe-de-la-suite-v9.jpg",
+     "soustitres": "APPLI-B4-Ton-application-vit-je-m-occupe-de-la-suite-v9.srt",
+     "duree": 146,
      "cartes": [
       {
        "titre": "Reprendre",
@@ -894,11 +1011,11 @@
       },
       {
        "titre": "Un ajout",
-       "phrase": "Ajoute [un bouton, un écran] pour [ce qu'il doit faire]."
+       "phrase": "Ajoute [un service, une séance, un bien] : [ce que c'est, et son prix]."
       },
       {
        "titre": "Un changement",
-       "phrase": "Change [la couleur, un texte] : [ce que tu veux]."
+       "phrase": "Change [un prix, un horaire, une photo] : [ce que tu veux]."
       },
       {
        "titre": "Revenir en arrière",
@@ -918,7 +1035,7 @@
       },
       {
        "titre": "Nouveau téléphone",
-       "phrase": "Quelqu'un a changé de téléphone. Écris-moi le message pour l'aider à remettre sa sauvegarde."
+       "phrase": "Un client a changé de téléphone. Écris-moi le message pour l'aider à remettre sa sauvegarde."
       },
       {
        "titre": "Mon site a changé",
@@ -932,12 +1049,12 @@
       "etapes": [
        {
         "fait": "Demande-moi un premier changement.",
-        "aide": "Un bouton, une couleur, une phrase. Choisis une carte en dessous.",
+        "aide": "Un prix, un service, une photo. Choisis une carte en dessous.",
         "vers": "dis-moi"
        },
        {
-        "fait": "Rappelle à ceux qui s'en servent de toucher « Sauvegarder ».",
-        "aide": "C'est ce bouton qui protège leurs notes. Moi, je ne les vois pas."
+        "fait": "Rappelle à tes clients de toucher « Sauvegarder ».",
+        "aide": "C'est ce bouton qui protège ce qu'ils ont noté. Moi, je ne le vois pas."
        },
        {
         "fait": "Note la visite d'entretien dans ton agenda, chaque mois.",

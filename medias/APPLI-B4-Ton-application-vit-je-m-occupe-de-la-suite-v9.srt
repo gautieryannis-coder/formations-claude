@@ -3,231 +3,226 @@
 Ton application est en ligne.
 
 2
-00:00:03,340 --> 00:00:06,869
-Elle va vivre : un bouton qui manque,
-une couleur à changer.
+00:00:03,480 --> 00:00:06,970
+Elle va vivre : un prix qui change,
+un service à ajouter.
 
 3
-00:00:07,100 --> 00:00:09,220
+00:00:07,530 --> 00:00:09,706
 Tu me le demandes, et je m'en occupe.
 
 4
-00:00:09,260 --> 00:00:11,910
+00:00:09,860 --> 00:00:12,625
 Je travaille quand tu me parles, pas
 tout seul.
 
 5
-00:00:11,950 --> 00:00:14,020
+00:00:12,730 --> 00:00:14,910
 Pour me retrouver, même dans 6 mois,
 
 6
-00:00:14,060 --> 00:00:16,680
+00:00:15,020 --> 00:00:17,726
 ouvre l'application
 Claude sur ton ordinateur.
 
 7
-00:00:16,720 --> 00:00:17,980
+00:00:17,970 --> 00:00:21,570
 Clique sur « Code ».
-
-8
-00:00:18,400 --> 00:00:20,400
 Choisis ton dossier « Documents ».
 
-9
-00:00:20,540 --> 00:00:23,128
+8
+00:00:21,970 --> 00:00:24,558
 Puis écris :
 « On reprend mon application. »
 
-10
-00:00:23,750 --> 00:00:26,670
+9
+00:00:25,150 --> 00:00:28,200
 Je relis mon carnet de bord,
 et je sais où on en est.
 
-11
-00:00:26,710 --> 00:00:28,270
+10
+00:00:28,240 --> 00:00:29,900
 Dis-moi ce que tu veux changer.
 
+11
+00:00:29,940 --> 00:00:34,210
+Par exemple, Alex m'écrit :
+« Ajoute un cours de yoga, le mardi. »
+
 12
-00:00:28,310 --> 00:00:30,010
+00:00:34,820 --> 00:00:36,880
 Je fais le changement, je te le montre,
 
 13
-00:00:30,050 --> 00:00:32,403
+00:00:36,920 --> 00:00:38,950
 et je le mets en ligne quand tu dis oui.
 
 14
-00:00:32,500 --> 00:00:36,029
+00:00:38,990 --> 00:00:42,519
 Ça ne te plaît plus ?
 Écris : « Remets la version d'avant. »
 
 15
-00:00:36,160 --> 00:00:37,870
+00:00:42,930 --> 00:00:44,640
 Sur le web, la nouvelle version arrive
 
 16
-00:00:37,910 --> 00:00:40,616
+00:00:44,680 --> 00:00:47,386
 quand on rouvre
 ton application avec internet.
 
 17
-00:00:40,810 --> 00:00:44,640
+00:00:47,790 --> 00:00:51,630
 Dans les magasins, je fabrique
 la nouvelle version, et je l'envoie.
 
 18
-00:00:44,680 --> 00:00:47,510
+00:00:51,670 --> 00:00:54,729
 Apple et Google la relisent,
 comme la première fois.
 
 19
-00:00:47,550 --> 00:00:49,470
+00:00:54,820 --> 00:00:56,760
 Puis les téléphones la reçoivent.
 
 20
-00:00:49,510 --> 00:00:52,230
+00:00:56,800 --> 00:01:00,030
 Dans les deux cas,
-les notes de chacun restent.
+ce que tes clients ont noté reste là.
 
 21
-00:00:52,270 --> 00:00:54,035
-Je ne touche jamais au carnet.
+00:01:00,070 --> 00:01:01,305
+Je n'y touche jamais.
 
 22
-00:00:54,180 --> 00:00:55,940
+00:01:01,620 --> 00:01:03,570
 Ton application vient de ton site ?
 
 23
-00:00:55,980 --> 00:00:58,430
+00:01:03,610 --> 00:01:06,180
 Elle ne change pas toute
 seule quand ton site change.
 
 24
-00:00:58,470 --> 00:01:00,999
+00:01:06,220 --> 00:01:08,749
 Dis-moi ce qui est nouveau :
 je le reporte.
 
 25
-00:01:01,060 --> 00:01:04,460
+00:01:08,800 --> 00:01:12,329
 Apple ou Google refuse une version ?
 Copie-moi leur message.
 
 26
-00:01:04,500 --> 00:01:07,735
+00:01:12,490 --> 00:01:15,750
 Je te l'explique simplement,
 je corrige, et on renvoie.
 
 27
-00:01:08,100 --> 00:01:09,790
+00:01:16,240 --> 00:01:19,711
 Un avis arrive dans un magasin ?
-
-28
-00:01:09,830 --> 00:01:11,320
 Je te prépare une réponse.
 
-29
-00:01:11,360 --> 00:01:14,270
+28
+00:01:19,810 --> 00:01:22,810
 Tu la lis, et elle part
 seulement quand tu dis oui.
 
-30
-00:01:14,310 --> 00:01:17,070
+29
+00:01:22,970 --> 00:01:25,940
 Une fois par mois,
 demande-moi la visite d'entretien.
 
-31
-00:01:17,110 --> 00:01:18,463
+30
+00:01:25,980 --> 00:01:27,350
 J'essaie chaque bouton.
 
-32
-00:01:18,660 --> 00:01:22,060
+31
+00:01:27,540 --> 00:01:30,775
 Je vérifie que tout s'ouvre,
 sur iPhone et sur Android.
 
-33
-00:01:22,270 --> 00:01:24,910
+32
+00:01:31,270 --> 00:01:34,040
 Je regarde ce qu'Apple
 et Google demandent de nouveau.
 
-34
-00:01:24,950 --> 00:01:27,690
+33
+00:01:34,080 --> 00:01:36,960
 Par exemple, chaque année,
 Google veut que l'application
 
-35
-00:01:27,730 --> 00:01:30,530
+34
+00:01:37,000 --> 00:01:39,890
 suive les nouveaux Android :
 je m'en occupe.
 
-36
-00:01:30,640 --> 00:01:32,360
+35
+00:01:40,150 --> 00:01:41,900
 Et je te dis ce que j'ai trouvé.
 
-37
-00:01:32,400 --> 00:01:33,871
+36
+00:01:41,940 --> 00:01:43,411
 Ce qui reste à ta charge.
 
-38
-00:01:34,010 --> 00:01:36,970
+37
+00:01:43,780 --> 00:01:47,430
 Pour le web : chez IONOS,
 l'hébergement chaque mois,
 
-39
-00:01:37,010 --> 00:01:39,069
+38
+00:01:47,470 --> 00:01:49,529
 et ton nom de domaine chaque année.
 
-40
-00:01:39,370 --> 00:01:43,000
+39
+00:01:49,620 --> 00:01:53,490
 Pour les magasins : Apple,
 99 dollars chaque année.
 
-41
-00:01:43,250 --> 00:01:46,180
+40
+00:01:53,930 --> 00:01:56,989
 Si tu arrêtes, plus personne
 ne peut la télécharger.
 
+41
+00:01:57,140 --> 00:02:00,170
+Google, rien de plus. Expo reste gratuit.
+
 42
-00:01:46,220 --> 00:01:47,660
-Google, rien de plus.
-
-43
-00:01:48,000 --> 00:01:49,430
-Expo reste gratuit.
-
-44
-00:01:49,550 --> 00:01:52,400
+00:02:00,450 --> 00:02:03,360
 Et pour que je travaille,
 l'abonnement Claude Pro.
 
-45
-00:01:52,440 --> 00:01:53,440
+43
+00:02:03,400 --> 00:02:04,400
 À toi de jouer.
 
-46
-00:01:53,950 --> 00:01:57,850
+44
+00:02:04,730 --> 00:02:08,730
 Pour finir, tu vas faire ça :
 demande-moi un premier changement.
 
-47
-00:01:58,300 --> 00:02:01,740
-Rappelle à ceux qui s'en
-servent de toucher « Sauvegarder ».
+45
+00:02:09,120 --> 00:02:12,050
+Rappelle à tes clients de toucher
+« Sauvegarder ».
 
-48
-00:02:01,780 --> 00:02:04,990
+46
+00:02:12,090 --> 00:02:15,290
 Note la visite d'entretien
 dans ton agenda, chaque mois.
 
-49
-00:02:05,030 --> 00:02:09,260
+47
+00:02:15,330 --> 00:02:19,630
 Et si tu es dans les magasins, note
 aussi la date de renouvellement d'Apple.
 
-50
-00:02:09,300 --> 00:02:11,660
+48
+00:02:19,670 --> 00:02:22,060
 Quand c'est fait, bravo :
 tu as ton application,
 
-51
-00:02:11,700 --> 00:02:13,570
+49
+00:02:22,100 --> 00:02:24,010
 et tu sais la faire vivre.
 

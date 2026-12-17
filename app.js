@@ -424,19 +424,26 @@
       });
       teintes.append(b);
     }
-    boite.append(h("h3", { class: "panier-rayon", text: t(pa.couleurs.titre) }), teintes);
+    const poseCouleurs = () => boite.append(h("h3", { class: "panier-rayon", text: t(pa.couleurs.titre) }), teintes);
+    if (!pa.groupes[0].metier) poseCouleurs();   // le métier d'abord, quand la formation en propose un
     for (const g of pa.groupes) {
       const rangee = h("div", { class: "articles" });
       for (const it of g.items) {
-        const b = h("button", { type: "button", class: "article", "aria-pressed": String(choix.items.includes(it.nom)) },
+        const b = h("button", { type: "button", class: "article", "data-nom": it.nom, "aria-pressed": String(choix.items.includes(it.nom)) },
           h("span", { class: "case", "aria-hidden": "true" }, icone("coche")), h("span", { class: "nom" }, t(it.nom), it.outil ? h("span", { class: "outil", text: "outil en plus" }) : null));
         b.addEventListener("click", () => {
-          const i = choix.items.indexOf(it.nom); if (i < 0) choix.items.push(it.nom); else choix.items.splice(i, 1);
-          b.setAttribute("aria-pressed", String(i < 0)); maj();
+          const i = choix.items.indexOf(it.nom);
+          if (g.metier) {   // un seul métier à la fois : ses morceaux conseillés se cochent, ceux de l'ancien métier s'en vont
+            const vieux = g.items.filter(x => choix.items.includes(x.nom)).flatMap(x => [x.nom, ...x.coche]);
+            choix.items = choix.items.filter(x => !vieux.includes(x));
+            if (i < 0) for (const x of [it.nom, ...it.coche]) if (!choix.items.includes(x)) choix.items.push(x);
+          } else if (i < 0) choix.items.push(it.nom); else choix.items.splice(i, 1);
+          boite.querySelectorAll(".article").forEach(e => e.setAttribute("aria-pressed", String(choix.items.includes(e.dataset.nom)))); maj();
         });
         rangee.append(b);
       }
       boite.append(h("h3", { class: "panier-rayon", text: t(g.titre) }), rangee);
+      if (g.metier) poseCouleurs();
     }
     const autre = h("input", { type: "text", id: "panier-autre", maxlength: "300", placeholder: "Écris-le avec tes mots", autocomplete: "off" });
     autre.value = choix.autre; autre.addEventListener("input", () => { choix.autre = autre.value; maj(); });

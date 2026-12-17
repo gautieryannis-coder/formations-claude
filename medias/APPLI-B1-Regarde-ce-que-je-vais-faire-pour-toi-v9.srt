@@ -1,0 +1,305 @@
+1
+00:00:01,590 --> 00:00:03,490
+Bonjour, moi c'est Claude.
+
+2
+00:00:03,780 --> 00:00:07,030
+Dans cette formation, ce n'est pas
+toi qui vas faire ton application.
+
+3
+00:00:07,070 --> 00:00:09,129
+C'est moi. Et je te montre comment.
+
+4
+00:00:09,630 --> 00:00:11,571
+Avant, il fallait un développeur.
+
+5
+00:00:11,710 --> 00:00:13,130
+Maintenant, tu parles.
+
+6
+00:00:13,860 --> 00:00:15,095
+Tu es coach sportif ?
+
+7
+00:00:15,400 --> 00:00:19,280
+Tes clients suivent leur séance en vidéo,
+et réservent la prochaine.
+
+8
+00:00:19,320 --> 00:00:20,732
+Tu es agent immobilier ?
+
+9
+00:00:20,930 --> 00:00:24,283
+On voit tes biens en photos,
+et on te demande une visite.
+
+10
+00:00:24,430 --> 00:00:25,548
+Tu es influenceur ?
+
+11
+00:00:25,890 --> 00:00:29,478
+Tes vidéos, tes bons plans,
+tes codes promo, au même endroit.
+
+12
+00:00:30,130 --> 00:00:31,365
+Tu as un restaurant ?
+
+13
+00:00:31,490 --> 00:00:34,255
+Ta carte, et un bouton
+pour réserver une table.
+
+14
+00:00:34,670 --> 00:00:36,611
+Regarde, je te montre un exemple.
+
+15
+00:00:37,170 --> 00:00:38,320
+Alex est coach sportif.
+
+16
+00:00:38,360 --> 00:00:40,831
+Je suis en train de créer son application.
+
+17
+00:00:41,370 --> 00:00:43,135
+Elle s'appelle « Coach Alex ».
+
+18
+00:00:43,950 --> 00:00:46,170
+Ses clients l'ouvrent sur leur téléphone.
+
+19
+00:00:46,210 --> 00:00:48,504
+Ils voient la séance du jour, en vidéo.
+
+20
+00:00:48,760 --> 00:00:50,348
+Le programme de la semaine.
+
+21
+00:00:50,450 --> 00:00:52,570
+Un bouton, pour réserver une séance.
+
+22
+00:00:52,850 --> 00:00:54,580
+Un rappel, une heure avant.
+
+23
+00:00:54,910 --> 00:00:57,263
+Et leurs progrès, semaine après semaine.
+
+24
+00:00:57,740 --> 00:01:00,860
+Une question ?
+Ils appellent Alex, en un geste.
+
+25
+00:01:01,490 --> 00:01:03,000
+Tout ça, je l'écris.
+
+26
+00:01:03,260 --> 00:01:06,440
+Je dessine l'icône et le logo.
+J'écris les textes.
+
+27
+00:01:06,990 --> 00:01:08,284
+Ça, c'est mon exemple.
+
+28
+00:01:08,810 --> 00:01:12,634
+Toi, tu choisis ton métier, ton nom,
+et les morceaux que tu veux.
+
+29
+00:01:12,850 --> 00:01:15,556
+Ton application sera
+la tienne, pas une copie.
+
+30
+00:01:16,130 --> 00:01:18,659
+Tu as déjà un site ?
+Donne-moi son adresse.
+
+31
+00:01:18,830 --> 00:01:22,120
+Je pars de lui : tes textes,
+tes couleurs, tes photos.
+
+32
+00:01:22,610 --> 00:01:25,669
+J'en fais une application,
+et ton site ne bouge pas.
+
+33
+00:01:25,890 --> 00:01:28,490
+Ensuite, il y a 2
+façons de la mettre en ligne.
+
+34
+00:01:28,530 --> 00:01:29,883
+Tu choisiras plus tard.
+
+35
+00:01:30,260 --> 00:01:32,040
+La première : sur le web.
+
+36
+00:01:32,510 --> 00:01:34,920
+C'est une adresse internet, comme un site.
+
+37
+00:01:34,960 --> 00:01:37,470
+On ouvre l'adresse,
+et en trois gestes, ton application
+
+38
+00:01:37,510 --> 00:01:41,000
+se pose sur l'écran d'accueil
+du téléphone, avec son icône.
+
+39
+00:01:41,310 --> 00:01:42,722
+C'est prêt le jour même.
+
+40
+00:01:42,860 --> 00:01:46,460
+Il te faut un hébergement,
+le local où ton application est rangée :
+
+41
+00:01:46,500 --> 00:01:47,912
+quelques euros par mois.
+
+42
+00:01:48,420 --> 00:01:51,008
+La 2ième :
+dans les magasins d'applications.
+
+43
+00:01:51,300 --> 00:01:53,006
+L'App Store, pour les iPhone.
+
+44
+00:01:53,290 --> 00:01:55,055
+Google Play, pour les Android.
+
+45
+00:01:55,390 --> 00:01:57,210
+On la trouve en cherchant son nom.
+
+46
+00:01:57,250 --> 00:01:59,580
+Apple demande 99 dollars par an.
+
+47
+00:01:59,860 --> 00:02:03,940
+Google, 25 dollars, une seule fois.
+Et il faut de la patience.
+
+48
+00:02:04,270 --> 00:02:07,670
+Chez Google, 12 personnes de ton entourage
+l'essaient d'abord,
+
+49
+00:02:07,710 --> 00:02:08,860
+pendant 14 jours.
+
+50
+00:02:09,400 --> 00:02:13,150
+Puis Apple et Google la relisent :
+souvent 2 jours chez Apple,
+
+51
+00:02:13,450 --> 00:02:15,391
+une semaine ou moins chez Google.
+
+52
+00:02:15,500 --> 00:02:18,490
+Tu peux aussi faire les 2,
+avec la même application.
+
+53
+00:02:18,530 --> 00:02:20,648
+Pour commencer, il te faut 2 choses.
+
+54
+00:02:20,980 --> 00:02:24,470
+L'abonnement Claude Pro :
+20 dollars par mois, hors taxes.
+
+55
+00:02:24,690 --> 00:02:27,280
+Et l'application Claude,
+sur ton ordinateur :
+
+56
+00:02:27,320 --> 00:02:31,730
+va sur claude.com, télécharge-la,
+installe-la, et connecte-toi.
+
+57
+00:02:32,240 --> 00:02:34,710
+Quatre blocs : celui-ci, pour regarder.
+
+58
+00:02:35,240 --> 00:02:37,240
+Puis on construit ton application.
+
+59
+00:02:37,410 --> 00:02:39,116
+Ensuite, je la mets en ligne.
+
+60
+00:02:39,300 --> 00:02:41,124
+Enfin, je m'occupe de la suite.
+
+61
+00:02:41,470 --> 00:02:42,470
+À toi de jouer.
+
+62
+00:02:42,750 --> 00:02:45,230
+Avant de passer au bloc 2,
+tu vas faire ça :
+
+63
+00:02:45,270 --> 00:02:49,550
+dis en une phrase ton métier, et ce que
+tes clients feront dans ton application.
+
+64
+00:02:49,590 --> 00:02:53,030
+Si tu as un logo et des photos,
+mets-les dans un seul dossier.
+
+65
+00:02:53,070 --> 00:02:53,890
+Tu n'as rien ?
+
+66
+00:02:53,930 --> 00:02:57,080
+Ne t'inquiète pas : le logo,
+les couleurs, les dessins,
+
+67
+00:02:57,120 --> 00:02:58,238
+je te fais tout ça.
+
+68
+00:02:58,620 --> 00:03:02,330
+Et prends l'abonnement Claude Pro,
+puis installe l'application Claude.
+
+69
+00:03:02,370 --> 00:03:04,782
+Une fois que tu as fini, viens au bloc 2.
+

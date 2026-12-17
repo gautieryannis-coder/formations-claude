@@ -1,0 +1,286 @@
+1
+00:00:01,590 --> 00:00:05,414
+Cette vidéo est pour toi si tu choisis
+le web. Tu veux les deux ?
+
+2
+00:00:05,600 --> 00:00:08,470
+Commence ici :
+tu as ton application aujourd'hui,
+
+3
+00:00:08,510 --> 00:00:11,216
+pendant que Google
+et Apple examinent l'autre.
+
+4
+00:00:11,320 --> 00:00:13,673
+Ton application a besoin de deux choses.
+
+5
+00:00:13,930 --> 00:00:17,459
+Un hébergement : le local
+qui la garde ouverte jour et nuit.
+
+6
+00:00:17,770 --> 00:00:19,410
+Et une adresse internet.
+
+7
+00:00:19,550 --> 00:00:21,040
+On les prend chez IONOS.
+
+8
+00:00:21,210 --> 00:00:23,975
+Tu ouvres le compte,
+je te guide clic par clic.
+
+9
+00:00:24,370 --> 00:00:25,770
+Prends le pack Standard.
+
+10
+00:00:25,810 --> 00:00:28,730
+Prix de décembre 2026, taxes comprises :
+
+11
+00:00:28,800 --> 00:00:31,180
+3,60 € par mois pendant 6 mois,
+
+12
+00:00:31,220 --> 00:00:32,550
+puis 7,20 €.
+
+13
+00:00:32,810 --> 00:00:34,222
+Tu t'engages pour un an.
+
+14
+00:00:34,480 --> 00:00:36,360
+L'adresse est offerte la première année,
+
+15
+00:00:36,400 --> 00:00:38,580
+puis elle coûte 13,20 € par an.
+
+16
+00:00:38,840 --> 00:00:40,016
+Choisis ton adresse.
+
+17
+00:00:40,200 --> 00:00:42,530
+Si une fenêtre propose
+une offre plus chère,
+
+18
+00:00:42,570 --> 00:00:44,864
+clique sur « Garder le pack Standard ».
+
+19
+00:00:45,140 --> 00:00:48,520
+Aux options, clique sur « Continuer »,
+sans rien ajouter.
+
+20
+00:00:48,890 --> 00:00:52,650
+Puis crée ton compte,
+et paie : 3,60 € aujourd'hui.
+
+21
+00:00:53,150 --> 00:00:56,820
+Ton mot de passe et ta carte,
+tu les tapes toi-même, chez IONOS.
+
+22
+00:00:56,860 --> 00:00:59,448
+Ensuite, deux étapes
+dans ton espace client.
+
+23
+00:00:59,610 --> 00:01:01,480
+Tu crées ton accès de mise en ligne,
+
+24
+00:01:01,520 --> 00:01:04,290
+la clé qui me permet de déposer
+ton application.
+
+25
+00:01:04,330 --> 00:01:07,790
+Et tu actives le cadenas,
+qui montre que ton adresse est sûre.
+
+26
+00:01:07,830 --> 00:01:09,065
+Je te dis où cliquer.
+
+27
+00:01:09,380 --> 00:01:12,840
+Je dépose ton application,
+et je vérifie qu'elle s'installe bien.
+
+28
+00:01:12,880 --> 00:01:15,490
+Tu as déjà un site ailleurs ?
+Il reste où il est.
+
+29
+00:01:15,530 --> 00:01:18,310
+On y ajoute seulement
+un bouton vers ton application.
+
+30
+00:01:18,350 --> 00:01:19,938
+Une chose, pour être clair.
+
+31
+00:01:20,250 --> 00:01:24,640
+Sur le web, ton application ne sonne pas
+quand elle est fermée : pas de rappel.
+
+32
+00:01:24,680 --> 00:01:26,327
+Tout le reste marche pareil.
+
+33
+00:01:26,510 --> 00:01:27,900
+Maintenant, à toi.
+
+34
+00:01:28,020 --> 00:01:30,844
+Je te donne le lien.
+Ouvre-le sur ton téléphone.
+
+35
+00:01:31,170 --> 00:01:33,600
+Sur un iPhone, ouvre le lien dans Safari.
+
+36
+00:01:34,040 --> 00:01:38,010
+Touche le bouton aux trois petits points,
+ou directement « Partager ».
+
+37
+00:01:38,050 --> 00:01:39,874
+Puis « Sur l'écran d'accueil ».
+
+38
+00:01:40,110 --> 00:01:42,760
+Laisse « Ouvrir comme app web » activé.
+
+39
+00:01:42,980 --> 00:01:44,274
+Et touche « Ajouter ».
+
+40
+00:01:44,760 --> 00:01:47,819
+Sur un téléphone Android,
+ouvre le lien dans Chrome.
+
+41
+00:01:48,010 --> 00:01:50,500
+Touche les trois petits
+points, en haut à droite.
+
+42
+00:01:50,540 --> 00:01:53,260
+Puis « Installer et créer un raccourci ».
+
+43
+00:01:53,470 --> 00:01:54,720
+Et « Installer ».
+
+44
+00:01:54,860 --> 00:01:57,154
+Voilà ton icône, sur l'écran d'accueil.
+
+45
+00:01:57,320 --> 00:01:59,480
+Touche-la : ton application s'ouvre.
+
+46
+00:01:59,560 --> 00:02:01,950
+Un conseil pour tes clients :
+installer d'abord,
+
+47
+00:02:01,990 --> 00:02:03,880
+et noter leurs progrès ensuite.
+
+48
+00:02:04,830 --> 00:02:06,536
+Le lien arrive par WhatsApp ?
+
+49
+00:02:06,640 --> 00:02:10,070
+Il s'ouvre parfois
+dans une petite fenêtre, sans ces boutons.
+
+50
+00:02:10,110 --> 00:02:14,169
+Appuie longtemps sur le lien,
+et ouvre-le dans Safari ou dans Chrome.
+
+51
+00:02:14,660 --> 00:02:17,810
+Pour la partager, je t'écris
+un petit message pour tes clients,
+
+52
+00:02:17,850 --> 00:02:19,440
+avec le lien et les gestes.
+
+53
+00:02:19,820 --> 00:02:21,900
+On ne change plus jamais cette adresse.
+
+54
+00:02:21,940 --> 00:02:24,400
+Ce que chaque client a noté y est attaché,
+
+55
+00:02:24,440 --> 00:02:26,290
+comme le courrier à une boîte aux lettres.
+
+56
+00:02:26,330 --> 00:02:27,330
+À toi de jouer.
+
+57
+00:02:27,910 --> 00:02:30,498
+Avant de passer au bloc 4,
+tu vas faire ça :
+
+58
+00:02:30,610 --> 00:02:33,316
+écris-moi « Mets mon application
+sur le web. »
+
+59
+00:02:33,790 --> 00:02:36,614
+Ouvre ton compte IONOS,
+et paie le premier mois.
+
+60
+00:02:36,710 --> 00:02:39,820
+Crée ton accès de mise en ligne,
+et active le cadenas.
+
+61
+00:02:39,860 --> 00:02:41,910
+Puis installe ton application
+sur ton téléphone,
+
+62
+00:02:41,950 --> 00:02:44,480
+et essaie chaque bouton, comme un client.
+
+63
+00:02:45,050 --> 00:02:48,560
+Tu veux aussi les magasins ?
+Regarde l'autre vidéo du bloc 3.
+
+64
+00:02:48,600 --> 00:02:50,190
+Sinon, viens au bloc 4.
+
