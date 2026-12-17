@@ -491,8 +491,9 @@
   }
 
   // ---------- La vidéo ----------
+  // Quitter un bloc DÉBRANCHE sa vidéo : sinon elle garde sa connexion, et après 5 ou 6 blocs la suivante ne démarre plus (vu le 17/12/2026).
   let videoActive = null;
-  function arreteVideo() { if (videoActive) { try { videoActive.pause(); } catch (e) {} videoActive = null; } document.body.classList.remove("en-lecture"); }
+  function arreteVideo() { if (videoActive) { const v = videoActive; videoActive = null; v.dataset.libere = "1"; try { v.pause(); v.removeAttribute("src"); v.load(); } catch (e) {} } document.body.classList.remove("en-lecture"); }
   function ecran(f, b, n) {
     const cle = b.cle || n;
     const box = h("div", { class: "ecran", id: "video" });
@@ -541,7 +542,17 @@
       const p = v.play(); if (p && p.catch) p.catch(() => {});
       v.focus();
     });
-    v.addEventListener("error", () => { box.replaceChildren(h("div", { class: "ecran-prepa" }, h("div", { class: "contenu" }, h("span", { class: "etiquette", text: "La vidéo ne se charge pas. Recharge la page." })))); });
+    // Une vidéo en panne : la page ouverte est peut-être ancienne (vidéo remplacée depuis) → on recharge une fois tout seul ; sinon un bouton « Réessayer ».
+    v.addEventListener("error", () => {
+      if (v.dataset.libere || !v.getAttribute("src")) return;
+      videoActive = null; document.body.classList.remove("en-lecture");
+      box.replaceChildren(h("div", { class: "ecran-prepa" }, h("div", { class: "contenu" }, h("span", { class: "etiquette", text: "La vidéo ne se charge pas." }),
+        h("button", { type: "button", class: "btn", onclick: () => box.replaceWith(ecran(f, b, n)) }, icone("revoir"), h("span", { text: "Réessayer" })))));
+      fetch("config.js?x=" + Date.now(), { cache: "no-store" }).then(r => r.text()).then(x => {
+        const m = /version:\s*"([^"]+)"/.exec(x); let deja = ""; try { deja = sessionStorage.getItem("crea-recharge") || ""; } catch (e) { return; }
+        if (m && m[1] !== CFG.version && deja !== m[1]) { sessionStorage.setItem("crea-recharge", m[1]); location.reload(); }
+      }).catch(() => {});
+    });
     box.append(v, jouer);
     return box;
   }
