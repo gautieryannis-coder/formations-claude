@@ -304,7 +304,9 @@
       b.phrase ? h("p", { text: t(b.phrase) }) : null));
     page.append(ecran(f, b, n));
     const finMission = b.mission ? blocMission(f, b, n, page) : null;
-    if ((b.guides || []).length) page.append(blocGuides(b.guides));
+    // Un pas à pas facultatif (Higgsfield) se range sous le panier, fermé : il ne barre pas la route à ceux qui n'en veulent pas.
+    const guides = b.guides || [], facultatifs = guides.filter(c => (GUIDES[c] || {}).facultatif), utiles = guides.filter(c => !facultatifs.includes(c));
+    if (utiles.length) page.append(blocGuides(utiles));
 
     const phrases = (b.dis_moi || []).filter(Boolean).slice(0, 3);
     const cartes = (b.cartes || []).filter(c => c && c.phrase);
@@ -330,6 +332,7 @@
       });
       page.append(dis);
     }
+    if (facultatifs.length) page.append(blocGuides(facultatifs));
     if (b.a_toi && !b.mission) page.append(h("p", { class: "a-toi" }, icone("main"), h("span", {}, h("b", { text: t("À toi : ") }), t(b.a_toi))));
     if (finMission) page.append(finMission);
     if (b.perdu) page.append(blocPerdu(b.perdu));
@@ -459,7 +462,7 @@
   // Les pas à pas, écrits en entier dans CHAQUE formation (elles se vendent séparément) : on touche un titre, les étapes s'ouvrent.
   function blocGuides(cles) {
     const sec = h("section", { class: "guides", id: "guides", "aria-labelledby": "titre-guides" }, h("h2", { class: "titre dis-titre", id: "titre-guides", text: t("Pas à pas :") }));
-    cles.map(c => GUIDES[c]).filter(Boolean).forEach((g, i) => sec.append(h("details", { class: "guide", open: i === 0 && cles.length === 1 ? "" : null },
+    cles.map(c => GUIDES[c]).filter(Boolean).forEach((g, i) => sec.append(h("details", { class: "guide", open: i === 0 && cles.length === 1 && !g.facultatif ? "" : null },
       h("summary", {}, h("span", { class: "guide-titre" }, h("b", { text: t(g.titre) }), h("small", { text: t(g.duree) })), icone("bas")),
       h("ol", {}, ...g.etapes.map(e => h("li", {}, h("span", { text: t(e) })))))));
     return sec;

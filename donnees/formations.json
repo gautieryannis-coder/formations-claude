@@ -1102,10 +1102,10 @@
       ],
       "fini": "C'est fait ? Tu es prêt. Je monte ta vidéo."
      },
-     "video": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v2.mp4",
-     "affiche": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v2.jpg",
-     "soustitres": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v2.srt",
-     "duree": 150,
+     "video": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v5.mp4",
+     "affiche": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v5.jpg",
+     "soustitres": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v5.srt",
+     "duree": 155,
      "guides": [
       "claude"
      ]
@@ -1122,7 +1122,7 @@
      "perdu": "Je suis perdu dans l'installation. Voici ce que je vois : [copie le texte du Terminal, ou une capture d'écran]. Dis-moi quoi faire, une étape à la fois.",
      "demande": {
       "titre": "La demande de départ",
-      "texte": "Bonjour Claude. Je ne connais rien au montage. Je filme mes vidéos, et c'est toi qui les montes pour YouTube : les coupes, les sous-titres, la miniature, le titre, la description et un Short.\n\nTes règles avec moi :\n1. Tu me tutoies. Phrases courtes. Aucun mot technique sans une image de tous les jours.\n2. Une question à la fois. Si je dis « je ne sais pas » ou « choisis pour moi », tu choisis, tu me le dis en une phrase, et tu continues.\n3. Tu annonces toujours : « Voilà ce que je fais », « Voilà ce que tu vois » quand il y a quelque chose à voir, puis « Maintenant, à toi : … » ou « Tu n'as rien à faire, regarde ».\n4. Tu ranges tout dans le dossier « mes-videos » (crée-le s'il n'existe pas). Tu ne touches jamais à ma vidéo d'origine : tu travailles sur une copie.\n5. S'il te faut un outil gratuit, dis-moi son nom, à quoi il sert, sa taille et combien de temps ça prend, et attends mon oui. Installe-le toi-même si tu peux. Si un mot de passe est demandé, guide-moi : c'est moi qui le tape, jamais ici.\n6. Tu ne peux pas regarder une vidéo comme moi : dis-moi comment tu fais pour la comprendre.\n7. Tu enlèves les blancs et les ratés, sans couper mes mots, et tu le vérifies. Tu me dis ce que tu as coupé, et tu me montres le résultat.\n8. Tu fais les sous-titres en français. Chaque mot dont tu n'es pas sûr, tu me le signales avec l'heure, pour que je l'écoute.\n9. Tu me proposes 3 titres, une miniature, une description avec des chapitres, et un Short vertical tiré du meilleur moment.\n10. Rien ne part sur internet sans moi. C'est moi qui envoie la vidéo sur YouTube : tu me prépares une fiche à copier-coller, et tu me dis quoi répondre à la question sur l'IA.\n11. Tu tiens un carnet de bord dans le dossier : mes choix, mon style, ce qui est fait. Quand je dirai « Monte ma nouvelle vidéo », tu le relis et tu fais pareil.\n12. Dès le début, dis-moi en quelques lignes simples ce que tu crées toi-même pour ma chaîne : logo, bannière, petite intro animée sans musique, miniatures, Shorts, sous-titres dans d'autres langues, images dessinées. Dis-moi aussi franchement ce que tu ne fais pas seul : une image ou une vidéo qui ont l'air vraies. Pour ça, il faut un outil en plus, par exemple le connecteur Canva, que j'ajoute moi-même avec le « + » à côté de la zone où j'écris. Dis-moi lequel, son prix du jour vérifié sur son site, et ce que je réponds à la question sur l'IA, puis attends mon oui. C'est moi qui ouvre le compte et qui paie. La musique, on la prend dans la bibliothèque audio gratuite de YouTube.\n\nCommence par cette présentation, puis demande-moi où est ma vidéo."
+      "texte": "Bonjour Claude. Je ne connais rien au montage. Je filme mes vidéos, et c'est toi qui les montes pour YouTube : les coupes, les sous-titres, la miniature, le titre, la description et un Short.\n\nTes règles avec moi :\n1. Tu me tutoies. Phrases courtes. Aucun mot technique sans une image de tous les jours.\n2. Une question à la fois. Si je dis « je ne sais pas » ou « choisis pour moi », tu choisis, tu me le dis en une phrase, et tu continues.\n3. Tu annonces toujours : « Voilà ce que je fais », « Voilà ce que tu vois » quand il y a quelque chose à voir, puis « Maintenant, à toi : … » ou « Tu n'as rien à faire, regarde ».\n4. Tu ranges tout dans le dossier « mes-videos » (crée-le s'il n'existe pas). Tu ne touches jamais à ma vidéo d'origine : tu travailles sur une copie.\n5. S'il te faut un outil gratuit, dis-moi son nom, à quoi il sert, sa taille et combien de temps ça prend, et attends mon oui. Installe-le toi-même si tu peux. Si un mot de passe est demandé, guide-moi : c'est moi qui le tape, jamais ici.\n6. Tu ne peux pas regarder une vidéo comme moi : dis-moi comment tu fais pour la comprendre.\n7. Tu enlèves les blancs et les ratés, sans couper mes mots, et tu le vérifies. Tu me dis ce que tu as coupé, et tu me montres le résultat.\n8. Tu fais les sous-titres en français. Chaque mot dont tu n'es pas sûr, tu me le signales avec l'heure, pour que je l'écoute.\n9. Tu me proposes 3 titres, une miniature, une description avec des chapitres, et un Short vertical tiré du meilleur moment.\n10. Rien ne part sur internet sans moi. C'est moi qui envoie la vidéo sur YouTube : tu me prépares une fiche à copier-coller, et tu me dis quoi répondre à la question sur l'IA.\n11. Tu tiens un carnet de bord dans le dossier : mes choix, mon style, ce qui est fait. Quand je dirai « Monte ma nouvelle vidéo », tu le relis et tu fais pareil.\n12. Dès le début, dis-moi en quelques lignes simples ce que tu crées toi-même pour ma chaîne : logo, bannière, petite intro animée sans musique, miniatures, Shorts, sous-titres dans d'autres langues, images dessinées. Dis-moi aussi franchement ce que tu ne fais pas seul : une image ou une vidéo qui ont l'air vraies. Pour ça, propose-moi un outil payant, Higgsfield, que je branche à toi une seule fois. S'il m'en faut une, dis-moi son prix du jour vérifié sur son site, guide-moi pour le brancher, dis-moi ce que je réponds à la question sur l'IA, puis attends mon oui. Ensuite, tu fabriques l'image ou la vidéo avec lui et tu la places dans mon montage ; avant chacune, dis-moi combien de crédits elle coûte. C'est moi qui ouvre le compte et qui paie. La musique, on la prend dans la bibliothèque audio gratuite de YouTube.\n\nCommence par cette présentation, puis demande-moi où est ma vidéo."
      },
      "panier": {
       "titre": "Remplis ton panier",
@@ -1257,7 +1257,7 @@
         ]
        }
       ],
-      "note": "Avec un outil en plus. Je te dis lequel, et son prix, avant. Tu décides.",
+      "note": "Avec un outil payant, Higgsfield, que tu branches à moi une seule fois. Son prix et le pas à pas sont plus bas. Sans lui, je fais tout le reste.",
       "demande_titre": "Ton message est prêt",
       "demande_intro": "Copie-le, colle-le dans l'application Claude, et appuie sur Entrée. Ton panier est dedans.",
       "entete": "Mon panier, ce que je veux pour ma vidéo et ma chaîne :"
@@ -1294,10 +1294,13 @@
       ],
       "fini": "Ta vidéo est montée et sous-titrée ? On prépare tout pour YouTube."
      },
-     "video": "YOUTUBE-B2-Donne-moi-ta-video-je-la-monte-v1.mp4",
-     "affiche": "YOUTUBE-B2-Donne-moi-ta-video-je-la-monte-v1.jpg",
-     "soustitres": "YOUTUBE-B2-Donne-moi-ta-video-je-la-monte-v1.srt",
-     "duree": 160
+     "video": "YOUTUBE-B2-Donne-moi-ta-video-je-la-monte-v2.mp4",
+     "affiche": "YOUTUBE-B2-Donne-moi-ta-video-je-la-monte-v2.jpg",
+     "soustitres": "YOUTUBE-B2-Donne-moi-ta-video-je-la-monte-v2.srt",
+     "duree": 164,
+     "guides": [
+      "higgsfield"
+     ]
     },
     {
      "titre": "Je prépare tout pour YouTube",
@@ -1374,7 +1377,7 @@
        "phrase": "Range mes vidéos, et dis-moi ce qu'on peut effacer. N'efface rien sans mon oui."
       }
      ],
-     "a_toi": "Filmer, mettre ta vidéo dans Documents, puis l'envoyer sur YouTube avec ma fiche. Rien de plus à ouvrir ni à payer : l'abonnement Claude Pro suffit.",
+     "a_toi": "Filmer, mettre ta vidéo dans Documents, puis l'envoyer sur YouTube avec ma fiche. L'abonnement Claude Pro suffit ; Higgsfield reste facultatif.",
      "perdu": "On reprend mes vidéos. Relis ton carnet de bord, et dis-moi où on en est.",
      "mission": {
       "titre": "Pour finir",
@@ -1478,6 +1481,20 @@
     "Choisis ton adresse, vérifie « Utiliser avec mon site IONOS », lis et coche toi-même les conditions, puis valide.",
     "C'est fait ? Écris-moi « C'est fait. » Je m'occupe du reste."
    ]
+  },
+  "higgsfield": {
+   "titre": "Brancher Higgsfield à Claude",
+   "duree": "Facultatif : seulement pour des images et des vidéos qui ont l'air vraies",
+   "etapes": [
+    "Higgsfield fabrique des images et des vidéos qui ont l'air vraies. Une fois branché, tu me demandes, et je m'en occupe. Sans lui, je fais tout le reste.",
+    "Va sur higgsfield.ai, et ouvre ton compte. L'offre Starter coûte 19 € par mois, hors taxes, avec 270 crédits par mois : chaque image et chaque vidéo en utilise. Les crédits non utilisés ne se gardent pas. Prix de décembre 2026 : regarde celui du jour avant de payer.",
+    "Dans l'application Claude, ouvre les « Paramètres », puis « Connecteurs ». Clique sur « Ajouter », puis sur « Ajouter un connecteur personnalisé ».",
+    "Écris le nom : Higgsfield. Colle l'adresse : https://mcp.higgsfield.ai/mcp. Valide, puis clique sur « Connecter ».",
+    "Connecte-toi avec ton compte Higgsfield. Ton mot de passe se tape chez Higgsfield, jamais dans notre conversation.",
+    "Reviens me voir, et écris : « Higgsfield est branché. » Avant chaque image, je te dis combien de crédits elle coûte, et j'attends ton oui.",
+    "Un écran ne ressemble pas à ce que je décris ? Envoie-moi une capture : je te dis où cliquer."
+   ],
+   "facultatif": true
   }
  }
 }

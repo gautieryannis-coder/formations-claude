@@ -1,240 +1,251 @@
 1
-00:00:01,590 --> 00:00:03,790
+00:00:01,590 --> 00:00:03,708
 Maintenant, je monte ta vraie vidéo.
 
 2
-00:00:04,380 --> 00:00:07,220
+00:00:04,120 --> 00:00:06,850
 Avant tout, mets ta vidéo
 sur ton ordinateur,
 
 3
-00:00:07,260 --> 00:00:09,084
+00:00:06,890 --> 00:00:08,714
 dans ton dossier « Documents ».
 
 4
-00:00:09,440 --> 00:00:11,675
+00:00:09,010 --> 00:00:11,245
 Tu ne sais pas faire ? Demande-le-moi.
 
 5
-00:00:11,910 --> 00:00:14,028
+00:00:11,650 --> 00:00:13,768
 Sous cette vidéo, il y a ton panier.
 
 6
-00:00:14,280 --> 00:00:16,770
+00:00:13,870 --> 00:00:16,420
 Coche tout ce que tu veux. Tes couleurs.
 
 7
-00:00:17,050 --> 00:00:19,874
+00:00:16,570 --> 00:00:19,394
 Un logo, une bannière
 pour le haut de ta chaîne,
 
 8
-00:00:19,980 --> 00:00:22,039
+00:00:19,470 --> 00:00:21,529
 une intro avec ton nom qui s'anime.
 
 9
-00:00:22,370 --> 00:00:25,090
+00:00:21,810 --> 00:00:24,550
 La miniature, trois titres,
 la description.
 
 10
-00:00:25,840 --> 00:00:27,910
+00:00:25,200 --> 00:00:27,320
 Des sous-titres dans une autre langue.
 
 11
-00:00:27,950 --> 00:00:31,080
+00:00:27,360 --> 00:00:30,460
 Un Short.
 Une musique sous ta voix : tu la choisis
 
 12
-00:00:31,120 --> 00:00:33,944
+00:00:30,500 --> 00:00:33,324
 dans la bibliothèque de YouTube,
 et je la place.
 
 13
-00:00:34,420 --> 00:00:36,890
+00:00:33,560 --> 00:00:36,020
 Une image ou une vidéo
 qui ont l'air vraies ?
 
 14
-00:00:36,930 --> 00:00:38,880
-Là, il faut un outil en plus.
+00:00:36,060 --> 00:00:38,830
+Là, je te propose un outil : Higgsfield.
 
 15
-00:00:39,040 --> 00:00:41,850
-Je te dis lequel, et son prix. Tu décides.
+00:00:39,300 --> 00:00:41,476
+Tu le branches à moi, une seule fois.
 
 16
-00:00:42,590 --> 00:00:45,180
+00:00:41,710 --> 00:00:45,357
+Après, tu me demandes une image,
+et je la place dans ta vidéo.
+
+17
+00:00:45,490 --> 00:00:48,196
+Il est payant :
+son prix est sous cette vidéo.
+
+18
+00:00:48,420 --> 00:00:50,302
+Sans lui, je fais tout le reste.
+
+19
+00:00:50,890 --> 00:00:53,280
 Ton panier se met tout
 seul dans ton message.
 
-17
-00:00:45,220 --> 00:00:47,770
+20
+00:00:53,320 --> 00:00:55,750
 Copie-le. Ouvre l'application Claude.
 
-18
-00:00:48,240 --> 00:00:49,510
+21
+00:00:56,220 --> 00:00:59,710
 Clique sur « Code ».
-
-19
-00:00:50,110 --> 00:00:52,110
 Choisis ton dossier « Documents ».
 
-20
-00:00:52,430 --> 00:00:54,450
+22
+00:01:00,180 --> 00:01:02,270
 Colle le message, puis Entrée.
 
-21
-00:00:55,120 --> 00:00:58,510
+23
+00:01:02,900 --> 00:01:06,076
 Je te demande où est ta vidéo :
 réponds « Documents ».
 
-22
-00:00:59,380 --> 00:01:01,262
+24
+00:01:07,040 --> 00:01:08,922
 Il me faut deux outils gratuits.
 
-23
-00:01:01,320 --> 00:01:03,614
+25
+00:01:09,040 --> 00:01:11,334
 L'un coupe ta vidéo, comme des ciseaux.
 
-24
-00:01:03,940 --> 00:01:07,881
+26
+00:01:11,660 --> 00:01:15,601
 L'autre écrit tout ce que tu dis,
 comme un sténographe au tribunal.
 
-25
-00:01:08,130 --> 00:01:10,718
+27
+00:01:15,860 --> 00:01:18,448
 Je te dis leur taille,
 et j'attends ton oui.
 
-26
-00:01:11,060 --> 00:01:15,295
+28
+00:01:18,800 --> 00:01:23,035
 Ils travaillent sur ton ordinateur :
 le fichier de ta vidéo ne part pas.
 
-27
-00:01:15,710 --> 00:01:18,300
+29
+00:01:23,360 --> 00:01:25,900
 Pour les installer sur un Mac,
 ouvre le Terminal,
 
-28
-00:01:18,340 --> 00:01:19,990
+30
+00:01:25,940 --> 00:01:27,587
 l'application des commandes.
 
-29
-00:01:20,410 --> 00:01:25,090
+31
+00:01:27,910 --> 00:01:32,910
 Appuie sur Commande et Espace,
 tape « Terminal », puis Entrée.
 
-30
-00:01:25,700 --> 00:01:28,171
+32
+00:01:33,530 --> 00:01:36,001
 Colle la ligne que je te donne, et Entrée.
 
-31
-00:01:28,910 --> 00:01:32,439
+33
+00:01:36,490 --> 00:01:39,840
 Ton Mac demande alors son mot de passe,
 celui de ta session.
 
-32
-00:01:32,580 --> 00:01:36,168
+34
+00:01:39,880 --> 00:01:43,310
 Tu le tapes dans le Terminal, jamais
 dans notre conversation.
 
-33
-00:01:36,260 --> 00:01:38,201
+35
+00:01:43,350 --> 00:01:45,291
 Rien ne s'affiche : c'est normal.
 
-34
-00:01:38,590 --> 00:01:41,390
+36
+00:01:45,570 --> 00:01:48,370
 Puis Entrée, à chaque demande,
 et tu attends.
 
-35
-00:01:42,330 --> 00:01:45,090
+37
+00:01:49,380 --> 00:01:51,970
 Sur un PC Windows, je te guide pas à pas.
 
-36
-00:01:45,600 --> 00:01:48,600
+38
+00:01:52,460 --> 00:01:55,380
 Je ne regarde pas ta vidéo
 comme toi : je reçois tes mots,
 
-37
-00:01:48,640 --> 00:01:51,610
+39
+00:01:55,420 --> 00:01:58,310
 écrits, et une photo
 toutes les deux secondes.
 
-38
-00:01:52,040 --> 00:01:55,981
+40
+00:01:58,630 --> 00:02:02,571
 Puis je coupe les blancs,
 les phrases recommencées, et les « euh ».
 
-39
-00:01:56,430 --> 00:02:00,018
+41
+00:02:03,050 --> 00:02:06,638
 Je travaille sur une copie :
 ta vidéo d'origine ne bouge pas.
 
-40
-00:02:00,350 --> 00:02:02,526
+42
+00:02:06,800 --> 00:02:08,820
 Et je vérifie qu'aucun mot ne manque.
 
-41
-00:02:03,010 --> 00:02:06,186
+43
+00:02:08,860 --> 00:02:12,036
 Voilà ce que tu vois,
 dans le dossier « mes-videos » :
 
-42
-00:02:06,270 --> 00:02:09,094
+44
+00:02:12,120 --> 00:02:14,900
 ta vidéo plus courte,
 et la liste de mes coupes.
 
-43
-00:02:09,390 --> 00:02:11,740
+45
+00:02:14,940 --> 00:02:17,570
 Puis j'écris les sous-titres,
 et je les relis.
 
-44
-00:02:11,780 --> 00:02:15,110
+46
+00:02:17,610 --> 00:02:20,660
 Quand je doute d'un mot,
 je te dis à quel moment il tombe.
 
-45
-00:02:15,150 --> 00:02:17,268
+47
+00:02:20,700 --> 00:02:22,818
 Tu écoutes, et tu me dis le bon mot.
 
-46
-00:02:17,520 --> 00:02:18,520
+48
+00:02:22,930 --> 00:02:23,930
 À toi de jouer.
 
-47
-00:02:18,850 --> 00:02:21,430
+49
+00:02:24,050 --> 00:02:26,560
 Avant de passer au bloc 3,
 tu vas faire ça :
 
-48
-00:02:21,470 --> 00:02:24,530
+50
+00:02:26,600 --> 00:02:29,510
 mets ta vidéo dans Documents.
 Remplis ton panier.
 
-49
-00:02:24,860 --> 00:02:27,730
+51
+00:02:29,820 --> 00:02:32,660
 Copie ton message,
 et colle-le dans l'application.
 
-50
-00:02:27,770 --> 00:02:29,750
+52
+00:02:32,700 --> 00:02:34,641
 Dis oui aux deux outils gratuits.
 
-51
-00:02:30,070 --> 00:02:32,350
+53
+00:02:34,940 --> 00:02:37,210
 Écoute chaque passage que je te signale.
 
-52
-00:02:32,390 --> 00:02:34,950
+54
+00:02:37,250 --> 00:02:39,779
 Et regarde ta vidéo
 sous-titrée, en entier.
 
-53
-00:02:35,250 --> 00:02:37,662
+55
+00:02:40,080 --> 00:02:42,492
 Une fois que tu as fini, viens au bloc 3.
 

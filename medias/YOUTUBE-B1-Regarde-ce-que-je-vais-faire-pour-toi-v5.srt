@@ -1,236 +1,248 @@
 1
-00:00:01,590 --> 00:00:03,119
+00:00:01,590 --> 00:00:03,400
 Bonjour, moi c'est Claude.
 
 2
-00:00:03,410 --> 00:00:06,640
+00:00:03,790 --> 00:00:07,040
 Dans cette formation, ce n'est pas
 toi qui vas monter tes vidéos.
 
 3
-00:00:06,680 --> 00:00:08,739
+00:00:07,080 --> 00:00:09,139
 C'est moi. Et je te montre comment.
 
 4
-00:00:09,370 --> 00:00:11,076
+00:00:09,780 --> 00:00:11,486
 Avant, il fallait un monteur.
 
 5
-00:00:11,420 --> 00:00:12,800
+00:00:11,850 --> 00:00:13,180
 Maintenant, tu parles.
 
 6
-00:00:13,150 --> 00:00:15,150
+00:00:13,640 --> 00:00:15,640
 Toi, tu filmes avec ton téléphone.
 
 7
-00:00:15,540 --> 00:00:18,770
+00:00:15,990 --> 00:00:19,030
 Moi, je coupe les blancs,
 ces moments où tu ne dis rien.
 
 8
-00:00:18,810 --> 00:00:21,160
+00:00:19,070 --> 00:00:21,490
 Et les ratés. J'écris les sous-titres.
 
 9
-00:00:21,440 --> 00:00:25,020
+00:00:21,620 --> 00:00:25,090
 Je prépare la miniature,
 l'image qu'on voit avant de cliquer.
 
 10
-00:00:25,060 --> 00:00:26,330
+00:00:25,130 --> 00:00:26,960
 Le titre. La description.
 
 11
-00:00:26,370 --> 00:00:30,580
+00:00:27,300 --> 00:00:30,480
 Et je tire de ta vidéo un Short :
 une vidéo courte,
 
 12
-00:00:30,620 --> 00:00:32,385
+00:00:30,520 --> 00:00:32,285
 en hauteur, pour le téléphone.
 
 13
-00:00:32,820 --> 00:00:35,938
+00:00:32,780 --> 00:00:35,898
 À la fin, c'est toi qui envoies
 ta vidéo sur YouTube.
 
 14
-00:00:36,100 --> 00:00:38,747
+00:00:36,180 --> 00:00:38,720
 Allez.
 Regarde ce que je vais faire pour toi.
 
 15
-00:00:38,980 --> 00:00:41,215
+00:00:38,760 --> 00:00:40,970
 Par exemple, tu m'écris avec tes mots.
 
 16
-00:00:41,340 --> 00:00:44,880
+00:00:41,010 --> 00:00:44,245
 Comme ceci : « Ma vidéo est
 dans mon dossier Documents.
 
 17
-00:00:45,150 --> 00:00:47,700
+00:00:44,600 --> 00:00:47,260
 Monte-la pour YouTube. » C'est un exemple.
 
 18
-00:00:48,210 --> 00:00:50,445
+00:00:47,730 --> 00:00:49,965
 Pour l'instant, tu n'as rien à écrire.
 
 19
-00:00:51,000 --> 00:00:53,880
+00:00:50,340 --> 00:00:53,060
 Un outil écrit, mot à mot,
 tout ce que tu dis.
 
 20
-00:00:54,250 --> 00:00:57,420
+00:00:53,500 --> 00:00:56,700
 J'enlève les blancs,
 et la phrase que tu as recommencée.
 
 21
-00:00:57,460 --> 00:01:00,166
+00:00:56,740 --> 00:00:59,500
 Et voilà ta vidéo, plus
 courte, sur ton écran.
 
 22
-00:01:00,800 --> 00:01:02,506
+00:01:00,030 --> 00:01:01,736
 Tu me dis : « Plus rythmée. »
 
 23
-00:01:03,100 --> 00:01:06,380
+00:01:02,220 --> 00:01:03,480
 Je refais le montage.
-Puis la miniature, et un Short.
 
 24
-00:01:07,100 --> 00:01:09,629
+00:01:03,620 --> 00:01:05,444
+Puis la miniature, et un Short.
+
+25
+00:01:06,130 --> 00:01:08,659
 Tu n'as pas appris le montage.
 Tu as parlé.
 
-25
-00:01:09,860 --> 00:01:12,154
+26
+00:01:08,820 --> 00:01:11,114
 Et tu n'as rien à chercher de ton côté.
 
-26
-00:01:12,370 --> 00:01:14,194
+27
+00:01:11,160 --> 00:01:12,984
 Pas de logo ? Je te le dessine.
 
-27
-00:01:14,720 --> 00:01:18,610
+28
+00:01:13,390 --> 00:01:17,250
 Une bannière pour le haut de ta chaîne,
 une intro avec ton nom qui s'anime ?
 
-28
-00:01:18,650 --> 00:01:19,650
+29
+00:01:17,290 --> 00:01:18,290
 Je les crée.
 
-29
-00:01:19,880 --> 00:01:22,360
+30
+00:01:18,510 --> 00:01:20,890
 Une image ou une vidéo
 qui ont l'air vraies ?
 
-30
-00:01:22,400 --> 00:01:23,871
-Il faut un outil en plus.
-
 31
-00:01:24,010 --> 00:01:25,780
-Je te dis lequel, et son prix.
+00:01:20,930 --> 00:01:22,518
+Ça, je ne le fais pas seul.
 
 32
-00:01:26,110 --> 00:01:27,800
-Tu décides. Pas d'idée ?
+00:01:23,000 --> 00:01:25,510
+Je te propose un outil : Higgsfield.
 
 33
-00:01:28,230 --> 00:01:31,660
+00:01:25,790 --> 00:01:27,966
+Tu le branches à moi, une seule fois.
+
+34
+00:01:28,090 --> 00:01:30,796
+Après, tu me demandes,
+et je m'occupe de tout.
+
+35
+00:01:31,080 --> 00:01:33,720
+Il est payant. Tu décides. Pas d'idée ?
+
+36
+00:01:34,170 --> 00:01:37,590
 Demande-moi : « Qu'est-ce que tu peux
 créer pour ma chaîne ? »
 
-34
-00:01:31,700 --> 00:01:35,465
+37
+00:01:37,630 --> 00:01:41,395
 Mais les vues, elles,
 dépendent de tes sujets et de ta patience.
 
-35
-00:01:36,200 --> 00:01:38,494
+38
+00:01:42,120 --> 00:01:44,414
 Pour commencer, il te faut deux choses.
 
-36
-00:01:38,730 --> 00:01:42,320
+39
+00:01:44,640 --> 00:01:48,260
 L'abonnement Claude Pro :
 20 dollars par mois, hors taxes.
 
-37
-00:01:42,660 --> 00:01:45,307
+40
+00:01:48,520 --> 00:01:51,167
 Et l'application Claude,
 sur ton ordinateur :
 
-38
-00:01:45,530 --> 00:01:49,940
+41
+00:01:51,330 --> 00:01:55,700
 va sur claude.com, télécharge-la,
 installe-la, et connecte-toi.
 
-39
-00:01:50,680 --> 00:01:53,350
+42
+00:01:56,350 --> 00:01:59,090
 C'est sur ton ordinateur
 que je monte ta vidéo.
 
-40
-00:01:53,390 --> 00:01:57,720
+43
+00:01:59,130 --> 00:02:03,360
 Il te faut un Mac avec une puce Apple,
 et macOS 15 ou plus récent.
 
-41
-00:01:58,100 --> 00:01:59,394
+44
+00:02:03,680 --> 00:02:04,974
 Ou un PC sous Windows.
 
-42
-00:02:00,290 --> 00:02:02,160
+45
+00:02:05,940 --> 00:02:07,840
 Ce cours tient en quatre blocs.
 
-43
-00:02:02,420 --> 00:02:03,900
+46
+00:02:08,090 --> 00:02:09,580
 Celui-ci, pour regarder.
 
-44
-00:02:04,440 --> 00:02:05,920
+47
+00:02:09,880 --> 00:02:11,233
 Puis je monte ta vidéo.
 
-45
-00:02:06,460 --> 00:02:08,695
+48
+00:02:11,630 --> 00:02:13,865
 Ensuite, je prépare tout pour YouTube.
 
-46
-00:02:09,070 --> 00:02:11,300
+49
+00:02:14,100 --> 00:02:16,276
 Enfin, je monte tes vidéos suivantes.
 
-47
-00:02:11,400 --> 00:02:12,400
+50
+00:02:16,450 --> 00:02:17,450
 À toi de jouer.
 
-48
-00:02:12,590 --> 00:02:15,178
+51
+00:02:17,630 --> 00:02:20,080
 Avant de passer au bloc 2,
 tu vas faire ça :
 
-49
-00:02:15,230 --> 00:02:17,289
+52
+00:02:20,120 --> 00:02:22,179
 filme une vidéo avec ton téléphone.
 
-50
-00:02:17,330 --> 00:02:20,389
+53
+00:02:22,240 --> 00:02:25,299
 Quelques minutes suffisent.
 Les ratés, je les coupe.
 
-51
-00:02:20,500 --> 00:02:22,010
+54
+00:02:25,340 --> 00:02:26,740
 Vérifie ton ordinateur.
 
-52
-00:02:22,200 --> 00:02:26,318
+55
+00:02:26,960 --> 00:02:30,720
 Puis prends l'abonnement Claude Pro,
 et installe l'application Claude.
 
-53
-00:02:26,380 --> 00:02:28,792
+56
+00:02:30,760 --> 00:02:33,172
 Une fois que tu as fini, viens au bloc 2.
 
