@@ -1,0 +1,268 @@
+1
+00:00:01,590 --> 00:00:03,410
+Bonjour, moi c'est Claude.
+
+2
+00:00:03,890 --> 00:00:07,560
+Dans cette formation, ce n'est pas
+toi qui vas faire tes vidéos YouTube.
+
+3
+00:00:07,600 --> 00:00:09,659
+C'est moi. Et je te montre comment.
+
+4
+00:00:10,020 --> 00:00:12,880
+Regarde d'abord ce que je fabrique
+déjà, chaque semaine,
+
+5
+00:00:12,920 --> 00:00:14,214
+pour une vraie chaîne.
+
+6
+00:00:14,450 --> 00:00:16,038
+Tout commence par une idée.
+
+7
+00:00:16,180 --> 00:00:19,450
+Je l'écris en script :
+ce qu'on dit, dans quel ordre,
+
+8
+00:00:19,490 --> 00:00:20,608
+et ce qu'on montre.
+
+9
+00:00:20,850 --> 00:00:22,590
+Puis je propose trois titres.
+
+10
+00:00:22,890 --> 00:00:24,714
+Chacun reçoit une note sur dix.
+
+11
+00:00:25,140 --> 00:00:27,022
+En dessous de sept, je le jette.
+
+12
+00:00:27,580 --> 00:00:28,340
+Voici une miniature.
+
+13
+00:00:28,380 --> 00:00:32,350
+C'est l'affiche de la vidéo,
+celle qu'on voit avant de cliquer.
+
+14
+00:00:32,820 --> 00:00:36,232
+Je la rends lisible en tout petit,
+comme sur un téléphone.
+
+15
+00:00:36,400 --> 00:00:37,790
+Ensuite, le montage.
+
+16
+00:00:38,340 --> 00:00:40,750
+Je coupe les blancs et les phrases ratées.
+
+17
+00:00:40,790 --> 00:00:43,025
+Là, ce sont des images d'illustration.
+
+18
+00:00:43,320 --> 00:00:46,202
+Une ville dans la brume,
+un lac au lever du jour.
+
+19
+00:00:46,480 --> 00:00:49,730
+Elles passent pendant qu'on parle,
+et l'œil reste accroché.
+
+20
+00:00:49,770 --> 00:00:52,005
+Et ça, ce sont des mots qui s'animent.
+
+21
+00:00:52,230 --> 00:00:55,230
+Un titre qui arrive,
+une carte qui se remplit,
+
+22
+00:00:55,330 --> 00:00:58,154
+un bouton « S'abonner »
+qui se clique tout seul.
+
+23
+00:00:58,490 --> 00:01:00,961
+Les sous-titres, je les écris en français.
+
+24
+00:01:01,010 --> 00:01:05,128
+Puis en anglais et en portugais,
+calés sur la voix, à la seconde près.
+
+25
+00:01:05,700 --> 00:01:08,320
+De la vidéo longue,
+je tire une vidéo courte,
+
+26
+00:01:08,360 --> 00:01:11,010
+en hauteur, pour le téléphone : un Short.
+
+27
+00:01:11,620 --> 00:01:14,091
+Et à la fin, je la mets en ligne moi-même.
+
+28
+00:01:14,190 --> 00:01:17,930
+Le titre, la description,
+la miniature, les sous-titres.
+
+29
+00:01:18,220 --> 00:01:21,749
+Et l'heure de sortie :
+elle sort toute seule, au bon moment.
+
+30
+00:01:22,130 --> 00:01:24,483
+Tout ce que tu viens de voir, c'est moi.
+
+31
+00:01:24,590 --> 00:01:25,590
+Et pour toi ?
+
+32
+00:01:25,630 --> 00:01:28,730
+Tu es coach sportif,
+pâtissière, agent immobilier ?
+
+33
+00:01:29,140 --> 00:01:31,080
+Alors on fait pareil pour ta chaîne.
+
+34
+00:01:31,120 --> 00:01:32,430
+Toi, tu parles.
+
+35
+00:01:32,600 --> 00:01:35,720
+Tu me donnes ton idée,
+et tu filmes avec ton téléphone.
+
+36
+00:01:35,760 --> 00:01:37,348
+Moi, je fais tout le reste.
+
+37
+00:01:37,720 --> 00:01:39,955
+Tu dis oui, ou tu dis : « Change ça. »
+
+38
+00:01:40,490 --> 00:01:43,666
+Pas d'idée de sujet ?
+T'inquiète pas, je t'en propose.
+
+39
+00:01:43,840 --> 00:01:46,722
+Pas de logo, pas de bannière ?
+Je te les dessine.
+
+40
+00:01:47,120 --> 00:01:49,580
+Une image ou une vidéo
+qui ont l'air vraies ?
+
+41
+00:01:49,620 --> 00:01:52,730
+Là, je te proposerai un outil
+en plus : Higgsfield.
+
+42
+00:01:53,210 --> 00:01:54,970
+Il est facultatif et payant.
+
+43
+00:01:55,090 --> 00:01:56,855
+Son prix est sous cette vidéo.
+
+44
+00:01:57,200 --> 00:02:00,318
+Les vues, elles,
+dépendent de tes sujets et du temps.
+
+45
+00:02:00,720 --> 00:02:04,779
+Ce que je t'apporte : des vidéos
+soignées, sans y passer tes soirées.
+
+46
+00:02:05,080 --> 00:02:07,310
+Pour commencer, il te faut trois choses.
+
+47
+00:02:07,350 --> 00:02:11,430
+Un ordinateur : un Mac récent,
+ou un ordinateur sous Windows.
+
+48
+00:02:12,110 --> 00:02:15,690
+L'abonnement Claude Pro :
+20 dollars par mois, hors taxes.
+
+49
+00:02:15,880 --> 00:02:18,930
+Et l'application Claude,
+installée sur ton ordinateur.
+
+50
+00:02:18,970 --> 00:02:20,950
+Tout est expliqué sous cette vidéo.
+
+51
+00:02:20,990 --> 00:02:22,870
+Ce cours tient en quatre blocs.
+
+52
+00:02:23,040 --> 00:02:24,490
+Celui-ci, pour regarder.
+
+53
+00:02:24,980 --> 00:02:27,220
+Puis je fabrique ta vidéo,
+je la mets en ligne,
+
+54
+00:02:27,260 --> 00:02:29,142
+et je recommence chaque semaine.
+
+55
+00:02:29,460 --> 00:02:30,460
+À toi de jouer.
+
+56
+00:02:30,640 --> 00:02:33,169
+Avant de passer au bloc 2,
+tu vas faire ça.
+
+57
+00:02:33,230 --> 00:02:34,790
+Vérifie ton ordinateur.
+
+58
+00:02:34,990 --> 00:02:38,500
+Prends l'abonnement Claude Pro,
+et installe l'application Claude.
+
+59
+00:02:38,540 --> 00:02:42,380
+Puis filme une vidéo avec ton téléphone :
+quelques minutes suffisent.
+
+60
+00:02:42,420 --> 00:02:44,832
+Une fois que tu as fini, viens au bloc 2.
+

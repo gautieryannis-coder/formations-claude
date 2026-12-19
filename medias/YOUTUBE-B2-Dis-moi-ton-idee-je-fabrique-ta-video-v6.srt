@@ -1,0 +1,262 @@
+1
+00:00:01,590 --> 00:00:04,910
+Maintenant, je fabrique ta vidéo.
+Ta vraie vidéo.
+
+2
+00:00:05,490 --> 00:00:08,890
+Prenons un exemple.
+Tu es pâtissier, ou pâtissière.
+
+3
+00:00:09,420 --> 00:00:11,450
+Tu veux montrer ta tarte aux pommes.
+
+4
+00:00:11,490 --> 00:00:13,110
+Tu me le dis avec tes mots :
+
+5
+00:00:13,150 --> 00:00:16,240
+« Je veux montrer ma tarte
+aux pommes, en dix minutes. »
+
+6
+00:00:16,280 --> 00:00:19,850
+Je t'écris le script.
+L'accroche, les étapes, la fin.
+
+7
+00:00:20,350 --> 00:00:21,409
+Tu as déjà filmé ?
+
+8
+00:00:21,790 --> 00:00:24,820
+Alors je pars de ce que tu as dit,
+et je le resserre.
+
+9
+00:00:24,860 --> 00:00:26,860
+Puis tu filmes avec ton téléphone.
+
+10
+00:00:27,000 --> 00:00:28,824
+Tu te trompes, tu recommences ?
+
+11
+00:00:28,910 --> 00:00:31,330
+Aucun souci. Les ratés, je les coupe.
+
+12
+00:00:32,030 --> 00:00:34,820
+Tu mets ta vidéo
+dans ton dossier « Documents ».
+
+13
+00:00:34,860 --> 00:00:37,095
+Tu ne sais pas faire ? Demande-le-moi.
+
+14
+00:00:37,180 --> 00:00:39,298
+Sous cette vidéo, il y a ton panier.
+
+15
+00:00:39,400 --> 00:00:43,030
+Coche ce que tu veux.
+Tes couleurs, ton logo, ta bannière.
+
+16
+00:00:43,570 --> 00:00:45,688
+Trois titres notés, et la miniature.
+
+17
+00:00:46,280 --> 00:00:49,221
+Des images d'illustration,
+des mots qui s'animent.
+
+18
+00:00:49,400 --> 00:00:52,047
+Les sous-titres,
+en une ou plusieurs langues.
+
+19
+00:00:52,170 --> 00:00:55,130
+Une vidéo courte.
+Une musique douce sous ta voix.
+
+20
+00:00:55,720 --> 00:00:58,080
+Ton panier se met tout
+seul dans ton message.
+
+21
+00:00:58,120 --> 00:01:00,790
+Copie-le. Ouvre l'application Claude.
+
+22
+00:01:01,020 --> 00:01:02,560
+Clique sur « Code ».
+
+23
+00:01:02,760 --> 00:01:04,760
+Choisis ton dossier « Documents ».
+
+24
+00:01:04,920 --> 00:01:06,850
+Colle le message, puis Entrée.
+
+25
+00:01:07,490 --> 00:01:08,870
+Ensuite, je m'installe.
+
+26
+00:01:09,210 --> 00:01:10,940
+Il me faut des outils gratuits.
+
+27
+00:01:10,980 --> 00:01:12,509
+Des ciseaux pour la vidéo.
+
+28
+00:01:12,670 --> 00:01:15,494
+Et un sténographe,
+qui écrit tout ce que tu dis.
+
+29
+00:01:15,730 --> 00:01:18,810
+Je les installe moi-même,
+dans ton dossier personnel.
+
+30
+00:01:18,850 --> 00:01:21,770
+Je te dis leur taille,
+et je te demande la permission.
+
+31
+00:01:21,810 --> 00:01:23,870
+Toi, tu cliques sur « Autoriser ».
+
+32
+00:01:24,580 --> 00:01:27,404
+Le fichier de ta vidéo
+reste sur ton ordinateur.
+
+33
+00:01:27,670 --> 00:01:29,788
+Moi, je ne la regarde pas comme toi.
+
+34
+00:01:30,020 --> 00:01:34,160
+Je lis tes mots, écrits, et des photos
+prises toutes les deux secondes.
+
+35
+00:01:34,200 --> 00:01:37,553
+Puis je monte.
+Je coupe les blancs et les phrases ratées.
+
+36
+00:01:37,730 --> 00:01:41,318
+Je travaille sur une copie :
+ta vidéo d'origine ne bouge pas.
+
+37
+00:01:41,740 --> 00:01:44,564
+Sur tes mots,
+je pose des images d'illustration.
+
+38
+00:01:44,710 --> 00:01:47,298
+Un four qui chauffe,
+des pommes qu'on coupe.
+
+39
+00:01:47,420 --> 00:01:49,270
+Je les prends dans ce que tu as filmé.
+
+40
+00:01:49,310 --> 00:01:51,839
+Et s'il en manque,
+je les dessine pour toi.
+
+41
+00:01:52,090 --> 00:01:54,500
+Les titres de tes étapes
+s'animent à l'écran.
+
+42
+00:01:54,540 --> 00:01:56,128
+Et j'écris les sous-titres.
+
+43
+00:01:56,290 --> 00:01:59,850
+Une image qui a l'air vraie,
+ta tarte dans une belle cuisine ?
+
+44
+00:01:59,890 --> 00:02:03,250
+Ça, c'est avec Higgsfield,
+facultatif et payant.
+
+45
+00:02:03,580 --> 00:02:05,310
+Sans lui, je fais tout le reste.
+
+46
+00:02:05,350 --> 00:02:09,810
+Voilà ce que tu vois, dans ton dossier
+« mes vidéos » : ta vidéo finie.
+
+47
+00:02:10,190 --> 00:02:12,072
+Tu la regardes, et tu me parles.
+
+48
+00:02:12,410 --> 00:02:14,586
+« Plus rythmé. » « Change ce titre. »
+
+49
+00:02:14,720 --> 00:02:16,830
+« Enlève ce passage. » Je refais.
+
+50
+00:02:17,200 --> 00:02:20,440
+Quand je doute d'un mot,
+je te dis à quelle seconde il tombe.
+
+51
+00:02:20,480 --> 00:02:22,362
+Tu écoutes, et tu me dis le bon.
+
+52
+00:02:22,510 --> 00:02:23,510
+À toi de jouer.
+
+53
+00:02:23,580 --> 00:02:26,109
+Avant de passer au bloc 3,
+tu vas faire ça.
+
+54
+00:02:26,170 --> 00:02:28,110
+Mets ta vidéo dans « Documents ».
+
+55
+00:02:28,150 --> 00:02:32,200
+Remplis ton panier, copie ton message,
+et colle-le dans l'application.
+
+56
+00:02:32,240 --> 00:02:34,770
+Clique sur « Autoriser »
+quand je te le demande.
+
+57
+00:02:34,810 --> 00:02:38,470
+Puis regarde ta vidéo en entier,
+et dis-moi ce qu'il faut changer.
+
+58
+00:02:38,510 --> 00:02:40,922
+Une fois que tu as fini, viens au bloc 3.
+

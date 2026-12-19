@@ -1073,60 +1073,69 @@
   {
    "slug": "youtube",
    "titre": "Monte tes vidéos YouTube avec Claude",
-   "phrase": "Tu filmes avec ton téléphone. Claude monte ta vidéo, écrit les sous-titres, prépare la miniature, les titres et un Short ; tu l'envoies sur YouTube.",
+   "phrase": "Tu donnes ton idée et tu filmes avec ton téléphone. Claude écrit le script, monte, illustre, anime, sous-titre, prépare titres et miniature, puis met ta vidéo en ligne à l'heure que tu choisis.",
    "etat": "ouvert",
-   "fin": "Tu as filmé et parlé, Claude a monté. Et pour ta prochaine vidéo, tu sais quoi lui dire.",
+   "fin": "Tu as parlé et tu as dit oui. Claude a fabriqué et mis en ligne. Et chaque semaine, il recommence.",
    "blocs": [
     {
-     "titre": "Regarde ce que je vais faire pour toi",
-     "phrase": "Ce n'est pas toi qui vas monter tes vidéos, c'est moi. Regarde comment.",
-     "dis_moi": [],
-     "a_toi": "Regarde, puis filme une vidéo. Vérifie ton ordinateur, prends l'abonnement Claude Pro et installe l'application Claude.",
+     "titre": "Regarde tout ce que je fais pour toi",
+     "phrase": "Script, titres notés, miniature, montage, images d'illustration, mots qui s'animent, sous-titres en trois langues, vidéo courte, mise en ligne programmée : voilà ce que je fabrique déjà, chaque semaine.",
+     "dis_moi": [
+      "Je suis [ton métier]. Propose-moi trois idées de vidéos pour ma chaîne.",
+      "Qu'est-ce que tu peux fabriquer pour ma chaîne ? Dis-le-moi en quelques lignes."
+     ],
+     "a_toi": "Regarde, puis vérifie ton ordinateur, prends l'abonnement Claude Pro, installe l'application Claude et filme une vidéo avec ton téléphone.",
      "perdu": "Je ne sais pas par où commencer. Guide-moi, une seule question à la fois.",
      "mission": {
       "titre": "Avant de passer au bloc 2",
       "etapes": [
        {
-        "fait": "Filme une vidéo avec ton téléphone.",
-        "aide": "Quelques minutes suffisent. Parle comme à un ami. Les ratés, je les coupe."
-       },
-       {
         "fait": "Vérifie ton ordinateur.",
-        "aide": "Un Mac avec une puce Apple et macOS 15 ou plus récent (menu Pomme › « À propos de ce Mac » : tu y lis « Puce » et le numéro de macOS), ou un PC sous Windows."
+        "aide": "Un Mac avec une puce Apple (menu Pomme › « À propos de ce Mac » : tu y lis « Puce »), ou un ordinateur sous Windows 10 ou 11."
        },
        {
         "fait": "Prends l'abonnement Claude Pro, et installe l'application Claude.",
-        "aide": "20 dollars par mois, hors taxes. Toutes les étapes sont juste en dessous.",
+        "aide": "20 dollars par mois, hors taxes. Tu peux l'arrêter quand tu veux. Toutes les étapes sont juste en dessous.",
         "vers": "guides"
+       },
+       {
+        "fait": "Filme une vidéo avec ton téléphone.",
+        "aide": "Quelques minutes suffisent. Parle comme à un client. Les ratés, je les coupe. Une vidéo déjà filmée marche aussi."
+       },
+       {
+        "fait": "Pas encore d'idée ? Demande-m'en.",
+        "aide": "Écris : « Je suis [ton métier]. Propose-moi trois idées de vidéos pour ma chaîne. » La phrase est juste au-dessus.",
+        "vers": "dis-moi"
        }
       ],
-      "fini": "C'est fait ? Tu es prêt. Je monte ta vidéo."
+      "fini": "C'est fait ? Tu es prêt. Je fabrique ta vidéo."
      },
-     "video": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v5.mp4",
-     "affiche": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v5.jpg",
-     "soustitres": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v5.srt",
-     "duree": 155,
+     "video": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v6.mp4",
+     "affiche": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v6.jpg",
+     "soustitres": "YOUTUBE-B1-Regarde-ce-que-je-vais-faire-pour-toi-v6.srt",
+     "duree": 167,
      "guides": [
-      "claude"
+      "claude",
+      "higgsfield"
      ]
     },
     {
-     "titre": "Donne-moi ta vidéo, je la monte",
-     "phrase": "Tu mets ta vidéo dans Documents. J'installe deux outils gratuits avec toi, je coupe les blancs et les ratés, puis j'écris les sous-titres.",
+     "titre": "Dis-moi ton idée, je fabrique ta vidéo",
+     "phrase": "Tu me donnes ton idée et ta vidéo. J'installe mes outils moi-même, j'écris le script, je monte, j'illustre, j'anime et je sous-titre. Tu dis « plus rythmé » ou « change ce titre », et je refais.",
      "dis_moi": [
-      "Je ne sais pas mettre ma vidéo sur mon ordinateur. J'ai un [iPhone / téléphone Android] et un [Mac / PC]. Guide-moi.",
-      "À [minute : seconde], j'ai dit « [le bon mot] ». Corrige.",
-      "Montre-moi ma vidéo avec les sous-titres."
+      "Je veux faire une vidéo sur [ton sujet], en [durée]. Écris-moi le script : l'accroche, les étapes, la fin.",
+      "Je ne sais pas mettre ma vidéo sur mon ordinateur. J'ai un [iPhone / téléphone Android] et un [Mac / ordinateur Windows]. Guide-moi.",
+      "Plus rythmé. Et change le titre de l'étape [numéro]."
      ],
-     "a_toi": "Mettre ta vidéo dans Documents, remplir ton panier, copier ton message, dire oui aux deux outils gratuits, puis regarder ta vidéo sous-titrée en entier.",
-     "perdu": "Je suis perdu dans l'installation. Voici ce que je vois : [copie le texte du Terminal, ou une capture d'écran]. Dis-moi quoi faire, une étape à la fois.",
+     "a_toi": "Mettre ta vidéo dans Documents, remplir ton panier, coller ton message dans l'application, cliquer « Autoriser », puis regarder ta vidéo et dire ce qu'il faut changer.",
+     "perdu": "Je suis perdu. Voici ce que je vois : [une capture de ton écran]. Dis-moi quoi faire, une étape à la fois.",
      "demande": {
       "titre": "La demande de départ",
-      "texte": "Bonjour Claude. Je ne connais rien au montage. Je filme mes vidéos, et c'est toi qui les montes pour YouTube : les coupes, les sous-titres, la miniature, le titre, la description et un Short.\n\nTes règles avec moi :\n1. Tu me tutoies. Phrases courtes. Aucun mot technique sans une image de tous les jours.\n2. Une question à la fois. Si je dis « je ne sais pas » ou « choisis pour moi », tu choisis, tu me le dis en une phrase, et tu continues.\n3. Tu annonces toujours : « Voilà ce que je fais », « Voilà ce que tu vois » quand il y a quelque chose à voir, puis « Maintenant, à toi : … » ou « Tu n'as rien à faire, regarde ».\n4. Tu ranges tout dans le dossier « mes-videos » (crée-le s'il n'existe pas). Tu ne touches jamais à ma vidéo d'origine : tu travailles sur une copie.\n5. S'il te faut un outil gratuit, dis-moi son nom, à quoi il sert, sa taille et combien de temps ça prend, et attends mon oui. Installe-le toi-même si tu peux. Si un mot de passe est demandé, guide-moi : c'est moi qui le tape, jamais ici.\n6. Tu ne peux pas regarder une vidéo comme moi : dis-moi comment tu fais pour la comprendre.\n7. Tu enlèves les blancs et les ratés, sans couper mes mots, et tu le vérifies. Tu me dis ce que tu as coupé, et tu me montres le résultat.\n8. Tu fais les sous-titres en français. Chaque mot dont tu n'es pas sûr, tu me le signales avec l'heure, pour que je l'écoute.\n9. Tu me proposes 3 titres, une miniature, une description avec des chapitres, et un Short vertical tiré du meilleur moment.\n10. Rien ne part sur internet sans moi. C'est moi qui envoie la vidéo sur YouTube : tu me prépares une fiche à copier-coller, et tu me dis quoi répondre à la question sur l'IA.\n11. Tu tiens un carnet de bord dans le dossier : mes choix, mon style, ce qui est fait. Quand je dirai « Monte ma nouvelle vidéo », tu le relis et tu fais pareil.\n12. Dès le début, dis-moi en quelques lignes simples ce que tu crées toi-même pour ma chaîne : logo, bannière, petite intro animée sans musique, miniatures, Shorts, sous-titres dans d'autres langues, images dessinées. Dis-moi aussi franchement ce que tu ne fais pas seul : une image ou une vidéo qui ont l'air vraies. Pour ça, propose-moi un outil payant, Higgsfield, que je branche à toi une seule fois. S'il m'en faut une, dis-moi son prix du jour vérifié sur son site, guide-moi pour le brancher, dis-moi ce que je réponds à la question sur l'IA, puis attends mon oui. Ensuite, tu fabriques l'image ou la vidéo avec lui et tu la places dans mon montage ; avant chacune, dis-moi combien de crédits elle coûte. C'est moi qui ouvre le compte et qui paie. La musique, on la prend dans la bibliothèque audio gratuite de YouTube.\n\nCommence par cette présentation, puis demande-moi où est ma vidéo."
+      "texte": "Bonjour Claude. Je ne connais rien au montage ni à YouTube. Je te donne mon idée, je filme avec mon téléphone, et c'est toi qui fais tout le reste : le script, le montage, les images d'illustration, les mots qui s'animent, les sous-titres, les titres, la miniature, une vidéo courte (un Short), puis la mise en ligne programmée sur ma chaîne.\n\nTes règles avec moi :\n1. Tu me tutoies. Phrases courtes. Aucun mot technique sans une image de tous les jours.\n2. Une question à la fois. Si je dis « je ne sais pas » ou « choisis pour moi », tu choisis, tu me le dis en une phrase, et tu continues.\n3. Tu annonces toujours : « Voilà ce que je fais », « Voilà ce que tu vois » quand il y a quelque chose à voir, puis « Maintenant, à toi : … » ou « Tu n'as rien à faire, regarde ».\n4. Dès le début, dis-moi en quelques lignes ce que tu fabriques toi-même pour ma chaîne : idées de vidéos, script, montage, images d'illustration prises dans mes vidéos ou dessinées par toi, titres et cartes animés, sous-titres en plusieurs langues, trois titres notés sur dix, miniature, vidéo courte, logo, bannière, mise en ligne et programmation. Dis-moi aussi franchement ce que tu ne fais pas seul : une image ou une vidéo qui ont l'air vraies. Pour ça, propose-moi Higgsfield, un outil payant et facultatif, que je branche à toi une seule fois ; dis-moi son prix du jour vérifié sur son site, et combien de crédits coûte chaque image avant de la faire. Puis demande-moi mon idée, ou où est ma vidéo.\n5. Je ne fais moi-même que l'obligatoire : payer, créer mes comptes, cliquer « Autoriser », taper mes mots de passe chez le bon site. Tout le reste, c'est toi. Mes mots de passe et mes clés ne vont jamais dans notre conversation : si une clé est nécessaire, ouvre-moi un petit fichier dans mon dossier, je l'y colle, et tu la lis là.\n6. Tu ranges tout dans le dossier « mes-videos » (crée-le s'il n'existe pas). Tu ne touches jamais à ma vidéo d'origine : tu travailles sur une copie.\n7. Tes outils, tu les installes toi-même, dans mon dossier personnel, sans mot de passe administrateur (par exemple uv, imageio-ffmpeg et faster-whisper ; si faster-whisper plante au démarrage, installe-le avec « av » en version inférieure à 17). Avant, dis-moi leur nom, à quoi ils servent, leur taille et le temps que ça prend, et attends mon oui. Si un outil demande quand même un mot de passe, arrête-toi et propose-moi une autre voie.\n8. Tu ne peux pas regarder une vidéo comme moi : dis-moi comment tu fais pour la comprendre (mes mots écrits, et des photos de la vidéo).\n9. Tu enlèves les blancs et les ratés sans couper mes mots, et tu le vérifies. Tu ajoutes des images d'illustration qui collent à mes mots, prises dans ce que j'ai filmé ou dessinées par toi, et des titres qui s'animent. Si tu prends une image ailleurs, vérifie d'abord que sa licence permet YouTube, et dis-moi d'où elle vient. Tu me montres le résultat, et je te dis ce qu'il faut changer.\n10. Tu fais les sous-titres en français, et dans les langues que je choisis. Chaque mot dont tu n'es pas sûr, tu me le signales avec l'heure, pour que je l'écoute.\n11. Tu me proposes trois titres notés sur dix, une miniature lisible sur un téléphone, une description avec des chapitres, et une vidéo courte tirée du meilleur moment. Les vues ne sont jamais promises.\n12. La mise en ligne, c'est toi, par la porte officielle de YouTube (son interface de programmation). La première fois, guide-moi écran par écran pour créer ma chaîne si je n'en ai pas, la valider avec mon téléphone, ouvrir ma clé chez Google (en mode « production », pour qu'elle ne s'arrête pas au bout de sept jours) et cliquer « Autoriser ». Ensuite, tu envoies la vidéo en privé, avec le titre, la description, la miniature, les sous-titres et la date de sortie. Tu réponds à la question sur l'IA selon la règle de YouTube, et tu me dis ce que tu as répondu.\n13. Rien ne devient public sans mon oui écrit ici. Avant de programmer, tu me montres le titre, la miniature, le jour et l'heure, et tu attends mon oui. Ce que YouTube ne te laisse pas faire (l'écran de fin), tu me montres où cliquer.\n14. Tu tiens un carnet de bord dans le dossier : mes choix, mon style, mon jour de sortie, ce qui est fait. Quand je dirai « Monte ma nouvelle vidéo », tu le relis et tu fais pareil.\n15. Si je te donne un rendez-vous chaque semaine, tu me proposes une tâche programmée, tu me dis ses conditions (ordinateur allumé, application ouverte), et tu ne programmes jamais une sortie publique sans mon oui.\n\nCommence par cette présentation."
      },
      "panier": {
       "titre": "Remplis ton panier",
-      "intro": "Voici tout ce que je peux faire pour ta vidéo et ta chaîne. Coche ce que tu veux. Je m'occupe du reste.",
+      "intro": "Voici tout ce que je peux fabriquer pour ta vidéo et ta chaîne. Coche ce que tu veux. Je m'occupe du reste.",
       "couleurs": {
        "titre": "Tes couleurs",
        "choix": [
@@ -1188,23 +1197,48 @@
       },
       "groupes": [
        {
+        "titre": "L'idée",
+        "items": [
+         {
+          "nom": "Des idées de vidéos",
+          "phrase": "trois idées de vidéos pour mon métier, et je choisis"
+         },
+         {
+          "nom": "Le script",
+          "phrase": "le script de ma vidéo : l'accroche, les étapes, la fin"
+         }
+        ]
+       },
+       {
         "titre": "Ta vidéo",
         "items": [
+         {
+          "nom": "Un montage rythmé",
+          "phrase": "un montage rythmé : sans blancs, sans ratés, sans couper mes mots"
+         },
+         {
+          "nom": "Des images d'illustration",
+          "phrase": "des images d'illustration qui collent à mes mots, prises dans mes vidéos ou dessinées par toi"
+         },
+         {
+          "nom": "Des mots qui s'animent",
+          "phrase": "les titres de mes étapes et des cartes qui s'animent à l'écran"
+         },
          {
           "nom": "Les sous-titres",
           "phrase": "les sous-titres en français"
          },
          {
-          "nom": "Une autre langue",
-          "phrase": "des sous-titres dans une autre langue aussi"
+          "nom": "D'autres langues",
+          "phrase": "des sous-titres en [anglais / espagnol / portugais] aussi"
          },
          {
-          "nom": "Un Short",
-          "phrase": "un Short vertical, tiré du meilleur moment"
+          "nom": "Une vidéo courte",
+          "phrase": "une vidéo courte en hauteur (un Short), tirée du meilleur moment"
          },
          {
-          "nom": "Une musique sous ma voix",
-          "phrase": "une musique sous ma voix : je la choisirai dans la bibliothèque audio de YouTube Studio, une fois ma chaîne créée"
+          "nom": "Une musique douce",
+          "phrase": "une musique douce sous ma voix : tu m'aides à la choisir dans la bibliothèque audio gratuite de YouTube, je la télécharge, et tu la places"
          }
         ]
        },
@@ -1221,7 +1255,7 @@
          },
          {
           "nom": "Une intro animée",
-          "phrase": "une intro de quelques secondes, sans musique, avec mon nom qui s'anime"
+          "phrase": "une intro de quelques secondes avec mon nom qui s'anime"
          }
         ]
        },
@@ -1229,16 +1263,20 @@
         "titre": "Pour YouTube",
         "items": [
          {
-          "nom": "Une miniature lisible sur téléphone",
-          "phrase": "une miniature qui se lit en tout petit, sur téléphone : montre-moi deux idées"
+          "nom": "Trois titres notés",
+          "phrase": "trois titres notés sur dix, et je choisis"
          },
          {
-          "nom": "Trois titres",
-          "phrase": "trois titres, et je choisis"
+          "nom": "Une miniature",
+          "phrase": "une miniature qui se lit en tout petit, sur téléphone : montre-moi deux idées"
          },
          {
           "nom": "La description",
           "phrase": "une description avec des chapitres"
+         },
+         {
+          "nom": "La mise en ligne programmée",
+          "phrase": "la mise en ligne sur ma chaîne, programmée au jour et à l'heure que je choisis, après mon oui"
          }
         ]
        },
@@ -1251,13 +1289,13 @@
          },
          {
           "nom": "Une image ou une vidéo réaliste",
-          "phrase": "une image ou quelques secondes de vidéo qui ont l'air vraies, et ce que je réponds à la question de YouTube sur l'IA",
+          "phrase": "une image ou quelques secondes de vidéo qui ont l'air vraies, et ce que tu réponds à la question de YouTube sur l'IA",
           "outil": true
          }
         ]
        }
       ],
-      "note": "Avec un outil payant, Higgsfield, que tu branches à moi une seule fois. Son prix et le pas à pas sont plus bas. Sans lui, je fais tout le reste.",
+      "note": "Avec Higgsfield, un outil payant et facultatif, que tu branches à moi une seule fois. Son prix et le pas à pas sont plus bas. Sans lui, je fais tout le reste.",
       "demande_titre": "Ton message est prêt",
       "demande_intro": "Copie-le, colle-le dans l'application Claude, et appuie sur Entrée. Ton panier est dedans.",
       "entete": "Mon panier, ce que je veux pour ma vidéo et ma chaîne :"
@@ -1267,7 +1305,7 @@
       "etapes": [
        {
         "fait": "Mets ta vidéo dans ton dossier « Documents ».",
-        "aide": "Tu ne sais pas faire ? Écris-le-moi dans l'application Claude : je te guide."
+        "aide": "Tu ne sais pas faire ? Écris-le-moi dans l'application Claude : je te guide. Pas encore filmé ? Donne-moi d'abord ton idée, je t'écris le script."
        },
        {
         "fait": "Remplis ton panier, juste en dessous.",
@@ -1276,89 +1314,96 @@
        },
        {
         "fait": "Copie ton message et colle-le dans l'application.",
-        "aide": "Clique sur « Code », choisis « Documents », colle, puis Entrée. Je te demande où est ta vidéo : réponds « Documents ».",
+        "aide": "Clique sur « Code », choisis « Documents », colle, puis Entrée.",
         "vers": "message"
        },
        {
-        "fait": "Dis oui aux deux outils gratuits.",
-        "aide": "Sur Mac : ouvre le Terminal (Commande + Espace, tape « Terminal », Entrée), colle la ligne que je te donne, puis Entrée. Le Mac demande le mot de passe de ta session : tape-le dans le Terminal. Rien ne s'affiche, c'est normal. Puis Entrée à chaque demande, et attends. Ton mot de passe ne va jamais dans notre conversation."
+        "fait": "Clique sur « Autoriser » quand je te le demande.",
+        "aide": "J'installe moi-même mes outils gratuits, dans ton dossier personnel. Je te dis leur nom et leur taille avant."
        },
        {
-        "fait": "Écoute chaque passage que je te signale.",
-        "aide": "Dis-moi le bon mot, et je corrige le sous-titre."
-       },
-       {
-        "fait": "Regarde ta vidéo sous-titrée, en entier.",
-        "aide": "Rythmée ou posée ? Dis-le-moi une fois : je le note dans mon carnet."
+        "fait": "Regarde ta vidéo en entier, et dis-moi ce qu'il faut changer.",
+        "aide": "« Plus rythmé », « change ce titre », « enlève ce passage ». Je note ton goût dans mon carnet de bord."
        }
       ],
-      "fini": "Ta vidéo est montée et sous-titrée ? On prépare tout pour YouTube."
+      "fini": "Ta vidéo est finie et elle te plaît ? Je la mets en ligne."
      },
-     "video": "YOUTUBE-B2-Donne-moi-ta-video-je-la-monte-v5.mp4",
-     "affiche": "YOUTUBE-B2-Donne-moi-ta-video-je-la-monte-v5.jpg",
-     "soustitres": "YOUTUBE-B2-Donne-moi-ta-video-je-la-monte-v5.srt",
-     "duree": 164,
+     "video": "YOUTUBE-B2-Dis-moi-ton-idee-je-fabrique-ta-video-v6.mp4",
+     "affiche": "YOUTUBE-B2-Dis-moi-ton-idee-je-fabrique-ta-video-v6.jpg",
+     "soustitres": "YOUTUBE-B2-Dis-moi-ton-idee-je-fabrique-ta-video-v6.srt",
+     "duree": 163,
      "guides": [
       "higgsfield"
      ]
     },
     {
-     "titre": "Je prépare tout pour YouTube",
-     "phrase": "Miniature, trois titres, description avec chapitres, Short : je range tout dans une fiche. Toi, tu crées ta chaîne et tu envoies ta vidéo.",
+     "titre": "Je la mets en ligne pour toi",
+     "phrase": "On branche ta chaîne une seule fois. Ensuite, j'envoie ta vidéo, je pose le titre, la description, la miniature et les sous-titres, et je programme la sortie. Rien ne devient public sans ton oui.",
      "dis_moi": [
-      "Fais-moi la miniature, trois titres, la description avec les chapitres, et un Short.",
-      "Je n'ai pas encore de chaîne. Guide-moi pas à pas.",
-      "Donne-moi le lien pour valider ma chaîne par SMS."
+      "Je n'ai pas encore de chaîne. Guide-moi pas à pas, une étape à la fois.",
+      "Branche ma chaîne à toi. Montre-moi chaque écran.",
+      "Mets ma vidéo en ligne en privé, et programme-la pour [jour] à [heure]. Montre-moi tout avant."
      ],
-     "a_toi": "Demander ta fiche, choisir ton titre, regarder ton Short, créer ta chaîne, puis envoyer ta vidéo dans YouTube Studio. Ton mot de passe Google se tape chez Google, jamais dans notre conversation.",
-     "perdu": "[capture d'écran] Je suis perdu dans YouTube. Voici ce que je vois. Dis-moi où cliquer, une étape à la fois.",
+     "a_toi": "Créer ta chaîne si tu n'en as pas, la valider avec ton téléphone, ouvrir ta clé chez Google avec moi, cliquer « Autoriser », puis dire oui au titre, au jour et à l'heure.",
+     "perdu": "[capture d'écran] Je suis perdu. Voici ce que je vois. Dis-moi où cliquer, une étape à la fois.",
      "mission": {
       "titre": "Avant de passer au bloc 4",
       "etapes": [
        {
-        "fait": "Demande-moi ta fiche.",
-        "aide": "Écris : « Fais-moi la miniature, trois titres, la description avec les chapitres, et un Short. » Les phrases à copier sont en dessous.",
-        "vers": "dis-moi"
+        "fait": "Crée ta chaîne si tu n'en as pas, et valide-la avec ton téléphone.",
+        "aide": "Il te faut un compte Google (une adresse Gmail suffit). Je te guide clic par clic, et je te donne le lien pour le code reçu par message. Ton mot de passe Google se tape chez Google, jamais dans notre conversation."
        },
        {
-        "fait": "Choisis ton titre, et regarde ton Short.",
-        "aide": "Dis oui seulement s'il te plaît."
+        "fait": "Ouvre ta clé chez Google avec moi.",
+        "aide": "Je te montre chaque écran. Un avertissement « application non validée » s'affiche : c'est normal, c'est ta propre clé. Le pas à pas est plus bas.",
+        "vers": "guides"
        },
        {
-        "fait": "Crée ta chaîne, et valide-la par SMS.",
-        "aide": "Sur YouTube, connecté : ta photo en haut à droite › « Paramètres » › « Ajouter ou gérer des chaînes » › « Créer une chaîne », puis un nom. Je te donne le lien pour le SMS. Ton mot de passe Google se tape chez Google, jamais dans notre conversation."
+        "fait": "Clique sur « Autoriser ».",
+        "aide": "Sur la page de Google que j'ouvre pour toi. C'est la seule fois."
        },
        {
-        "fait": "Envoie ta vidéo et ton Short dans YouTube Studio.",
-        "aide": "Colle le titre et la description de ma fiche, ajoute la miniature et les sous-titres. Question sur l'IA : « Non » pour un montage, des sous-titres, un titre ou une miniature ; « Oui » si ta vidéo montre ou fait entendre une personne, un lieu ou une musique faux mais réalistes, fabriqués par une IA. Perdu ? Envoie-moi une capture de ton écran."
+        "fait": "Choisis ton titre, ton jour et ton heure, et dis-moi oui.",
+        "aide": "Je te montre le titre, la miniature, le jour et l'heure. Ta vidéo attend en privé jusque-là."
+       },
+       {
+        "fait": "Le jour venu, va voir ta vidéo sur ta chaîne.",
+        "aide": "L'écran de fin, ces cases qui proposent une autre vidéo à la fin : je te montre où cliquer, c'est le seul réglage à faire à la main."
        }
       ],
-      "fini": "Ta vidéo est sur YouTube ? On passe aux suivantes."
+      "fini": "Ta vidéo est programmée ? On passe aux suivantes."
      },
-     "video": "YOUTUBE-B3-Je-prepare-tout-pour-YouTube-v2.mp4",
-     "affiche": "YOUTUBE-B3-Je-prepare-tout-pour-YouTube-v2.jpg",
-     "soustitres": "YOUTUBE-B3-Je-prepare-tout-pour-YouTube-v2.srt",
-     "duree": 153
+     "video": "YOUTUBE-B3-Je-la-mets-en-ligne-pour-toi-v6.mp4",
+     "affiche": "YOUTUBE-B3-Je-la-mets-en-ligne-pour-toi-v6.jpg",
+     "soustitres": "YOUTUBE-B3-Je-la-mets-en-ligne-pour-toi-v6.srt",
+     "duree": 155,
+     "guides": [
+      "cle-google"
+     ]
     },
     {
-     "titre": "Chaque vidéo, c'est moi aussi",
-     "phrase": "Tu filmes, tu mets ta vidéo dans Documents, tu m'écris « Monte ma nouvelle vidéo. » Je relis mon carnet de bord et je fais pareil.",
+     "titre": "Chaque semaine, je recommence tout seul",
+     "phrase": "Tu filmes, tu m'écris « Monte ma nouvelle vidéo. » Je relis mon carnet de bord et je refais tout, jusqu'à la mise en ligne. Tu peux même me donner un rendez-vous chaque semaine.",
      "cartes": [
       {
        "titre": "Nouvelle vidéo",
-       "phrase": "Monte ma nouvelle vidéo. Elle est dans Documents."
+       "phrase": "Monte ma nouvelle vidéo. Elle est dans Documents. Fais comme la dernière fois, jusqu'à la mise en ligne."
+      },
+      {
+       "titre": "Mon rendez-vous",
+       "phrase": "Chaque [jour] à [heure], regarde mon dossier Documents. S'il y a une nouvelle vidéo, monte-la, envoie-la en privé, et attends mon oui pour la programmer."
       },
       {
        "titre": "Un autre rythme",
        "phrase": "Fais pareil que la dernière fois, mais plus [rythmé / posé]."
       },
       {
-       "titre": "Des Shorts",
-       "phrase": "Tire [nombre] Shorts de ma vidéo « [titre] ». Son fichier est dans Documents."
+       "titre": "Des vidéos courtes",
+       "phrase": "Tire [nombre] vidéos courtes de ma vidéo « [titre] », une par moment fort, et programme-les une par jour. Son fichier est dans Documents."
       },
       {
        "titre": "Mes statistiques",
-       "phrase": "[capture de YouTube Studio] Voici mes statistiques. Qu'est-ce que tu y vois ? Que dois-je essayer pour ma prochaine vidéo ?"
+       "phrase": "[capture de tes statistiques] Voici mes statistiques. Qu'est-ce que tu y vois ? Que dois-je essayer pour ma prochaine vidéo ?"
       },
       {
        "titre": "Une autre miniature",
@@ -1366,18 +1411,14 @@
       },
       {
        "titre": "Une faute",
-       "phrase": "Dans ma vidéo « [titre] », il y a une faute dans [les sous-titres / la description] : [la faute]. Corrige, et dis-moi où remplacer le texte dans YouTube Studio."
-      },
-      {
-       "titre": "De la musique",
-       "phrase": "J'ai mis un morceau de la bibliothèque audio de YouTube dans Documents : [nom du fichier]. Mets-le sous ma voix. La mention à citer : [mention donnée par YouTube]."
+       "phrase": "Dans ma vidéo « [titre] », il y a une faute dans [la description / les sous-titres] : [la faute]. Corrige-la directement sur ma chaîne."
       },
       {
        "titre": "De la place",
        "phrase": "Range mes vidéos, et dis-moi ce qu'on peut effacer. N'efface rien sans mon oui."
       }
      ],
-     "a_toi": "Filmer, mettre ta vidéo dans Documents, puis l'envoyer sur YouTube avec ma fiche. L'abonnement Claude Pro suffit ; Higgsfield reste facultatif.",
+     "a_toi": "Filmer, mettre ta vidéo dans Documents, écrire « Monte ma nouvelle vidéo », puis dire oui. L'abonnement Claude Pro suffit ; Higgsfield reste facultatif.",
      "perdu": "On reprend mes vidéos. Relis ton carnet de bord, et dis-moi où on en est.",
      "mission": {
       "titre": "Pour finir",
@@ -1388,20 +1429,28 @@
         "vers": "dis-moi"
        },
        {
-        "fait": "Envoie-moi une capture de tes statistiques.",
-        "aide": "Dans YouTube Studio. Je te dis ce que j'y vois, et je te propose un essai pour ta prochaine vidéo."
+        "fait": "Donne-moi ton rendez-vous de la semaine.",
+        "aide": "Un jour et une heure. Ton ordinateur doit être allumé et l'application Claude ouverte. La première fois, je lance le rendez-vous devant toi, et tu cliques « Toujours autoriser ». Le pas à pas est plus bas.",
+        "vers": "guides"
        },
        {
-        "fait": "Demande-moi des Shorts tirés d'une ancienne vidéo.",
-        "aide": "Remets son fichier dans « Documents ». Un Short par moment fort."
+        "fait": "Envoie-moi une capture de tes statistiques.",
+        "aide": "Sur ta chaîne, onglet des statistiques. Je te dis ce que j'y vois, et je te propose un essai pour ta prochaine vidéo."
+       },
+       {
+        "fait": "Demande-moi des vidéos courtes tirées d'une ancienne vidéo.",
+        "aide": "Remets son fichier dans « Documents ». Une vidéo courte par moment fort."
        }
       ],
-      "fini": "Bravo. Tu filmes, je monte, et ta chaîne avance."
+      "fini": "Bravo. Tu parles, je fabrique, et ta chaîne avance."
      },
-     "video": "YOUTUBE-B4-Chaque-video-c-est-moi-aussi-v1.mp4",
-     "affiche": "YOUTUBE-B4-Chaque-video-c-est-moi-aussi-v1.jpg",
-     "soustitres": "YOUTUBE-B4-Chaque-video-c-est-moi-aussi-v1.srt",
-     "duree": 123
+     "video": "YOUTUBE-B4-Chaque-semaine-je-recommence-tout-seul-v6.mp4",
+     "affiche": "YOUTUBE-B4-Chaque-semaine-je-recommence-tout-seul-v6.jpg",
+     "soustitres": "YOUTUBE-B4-Chaque-semaine-je-recommence-tout-seul-v6.srt",
+     "duree": 149,
+     "guides": [
+      "rendez-vous"
+     ]
     }
    ]
   },
@@ -1487,7 +1536,7 @@
    "duree": "Facultatif : seulement pour des images et des vidéos qui ont l'air vraies",
    "etapes": [
     "Higgsfield fabrique des images et des vidéos qui ont l'air vraies. Une fois branché, tu me demandes, et je m'en occupe. Sans lui, je fais tout le reste.",
-    "Va sur higgsfield.ai, et ouvre ton compte. L'offre Starter coûte 19 € par mois, hors taxes, avec 270 crédits par mois : chaque image et chaque vidéo en utilise. Les crédits non utilisés ne se gardent pas. Prix de décembre 2026 : regarde celui du jour avant de payer.",
+    "Va sur higgsfield.ai, et ouvre ton compte. L'offre Starter coûte 19 dollars par mois (prix affiché le 19 décembre 2026), avec 270 crédits par mois : chaque image et chaque vidéo en utilise. Les crédits non utilisés ne se gardent pas. Regarde le prix du jour avant de payer.",
     "Dans l'application Claude, ouvre les « Paramètres », puis « Connecteurs ». Clique sur « Ajouter », puis sur « Ajouter un connecteur personnalisé ».",
     "Écris le nom : Higgsfield. Colle l'adresse : https://mcp.higgsfield.ai/mcp. Valide, puis clique sur « Connecter ».",
     "Connecte-toi avec ton compte Higgsfield. Ton mot de passe se tape chez Higgsfield, jamais dans notre conversation.",
@@ -1495,6 +1544,32 @@
     "Un écran ne ressemble pas à ce que je décris ? Envoie-moi une capture : je te dis où cliquer."
    ],
    "facultatif": true
+  },
+  "cle-google": {
+   "titre": "Brancher ta chaîne à Claude",
+   "duree": "Une seule fois. Je te guide écran par écran.",
+   "etapes": [
+    "Pas encore de chaîne ? Sur YouTube, connecté à ton compte Google : ta photo en haut à droite › « Paramètres » › « Ajouter ou gérer des chaînes » › « Créer une chaîne », puis un nom.",
+    "Valide ta chaîne avec ton téléphone : je t'ouvre la page, tu reçois un code par message, tu le tapes chez YouTube. Sans ça, pas de miniature personnalisée ni de vidéo de plus de 15 minutes.",
+    "Ta clé chez Google : je t'ouvre la console Google Cloud. Tu crées un projet à ton nom, tu actives « YouTube Data API v3 », puis tu crées un identifiant « Application de bureau ». Je te dis où cliquer à chaque écran.",
+    "Sur l'écran de consentement, tu choisis « Externe », puis tu passes l'application « En production ». Sinon, la clé s'arrête au bout de sept jours.",
+    "Tu télécharges le petit fichier de ta clé, et tu le mets dans ton dossier « mes-videos ». Il ne va jamais dans notre conversation.",
+    "J'ouvre la page d'autorisation. Google affiche « application non validée » : c'est normal, c'est ta propre application. Je te montre le chemin pour continuer.",
+    "Tu cliques « Autoriser ». Ton mot de passe se tape chez Google, jamais dans notre conversation.",
+    "Écris-moi « C'est fait. » Je vérifie que c'est la bonne chaîne, et je ne publie rien sans ton oui.",
+    "Un écran ne ressemble pas à ce que je décris ? Envoie-moi une capture : je te dis où cliquer."
+   ]
+  },
+  "rendez-vous": {
+   "titre": "Ton rendez-vous de chaque semaine",
+   "duree": "Facultatif. Ordinateur allumé, application Claude ouverte.",
+   "etapes": [
+    "Écris-moi : « Chaque [jour] à [heure], regarde mon dossier Documents. » Je crée moi-même la tâche programmée, dans l'application Claude.",
+    "Je la lance une première fois devant toi. Quand l'application demande une permission, choisis « Toujours autoriser ». Sinon, le rendez-vous resterait bloqué en ton absence.",
+    "Active l'option qui garde l'ordinateur éveillé. Si tu fermes le capot, il s'endort quand même : laisse-le ouvert, ou branché.",
+    "Ton ordinateur dormait à l'heure dite ? Je rattrape le rendez-vous à son réveil.",
+    "Je monte et j'envoie en privé. La sortie publique attend toujours ton oui."
+   ]
   }
  }
 }
